@@ -1,0 +1,34 @@
+axis_mask=33554432 initial_core=563 core_rank=10 pool=130172
+progress 25 best 643 elite 11 nodes 473303
+progress 50 best 643 elite 20 nodes 1046031
+progress 75 best 643 elite 28 nodes 1642092
+progress 100 best 643 elite 38 nodes 2153055
+progress 125 best 643 elite 45 nodes 2674373
+progress 150 best 643 elite 51 nodes 3258322
+progress 175 best 643 elite 64 nodes 3737760
+progress 200 best 643 elite 64 nodes 4292058
+progress 225 best 643 elite 64 nodes 4863688
+progress 250 best 643 elite 64 nodes 5401374
+progress 275 best 643 elite 64 nodes 5958181
+progress 300 best 643 elite 64 nodes 6431845
+progress 325 best 643 elite 64 nodes 6955344
+progress 350 best 643 elite 64 nodes 7439846
+progress 375 best 643 elite 64 nodes 7958571
+progress 400 best 643 elite 64 nodes 8452313
+progress 425 best 643 elite 64 nodes 9025052
+progress 450 best 643 elite 64 nodes 9513205
+progress 475 best 643 elite 64 nodes 10060827
+progress 500 best 643 elite 64 nodes 10495324
+progress 525 best 643 elite 64 nodes 10997498
+progress 550 best 643 elite 64 nodes 11464979
+progress 575 best 643 elite 64 nodes 12003027
+progress 600 best 643 elite 64 nodes 12622701
+progress 625 best 643 elite 64 nodes 13094383
+progress 650 best 643 elite 64 nodes 13585205
+progress 675 best 643 elite 64 nodes 14186240
+progress 700 best 643 elite 64 nodes 14690559
+progress 725 best 643 elite 64 nodes 15187729
+progress 750 best 643 elite 64 nodes 15676480
+progress 775 best 643 elite 64 nodes 16122060
+progress 800 best 643 elite 64 nodes 16676656
+complete best 643 elite 58 nodes 16676656

@@ -1,0 +1,18 @@
+axis_mask=262144 initial_core=562 core_rank=10 pool=130172
+switchbest 635 axis 5 epoch 0 pivot 635 switched 5 eligible 338
+switchbest 639 axis 5 epoch 1 pivot 639 switched 3 eligible 632
+switchbest 640 axis 5 epoch 4 pivot 640 switched 2 eligible 412
+axis 5 catalog 130454 maxswitch 8 maxpivot 640 bestfit 640 pivots 633=11 634=7 635=5 636=4 637=8 639=13 640=8 fits 633=6 634=6 635=8 636=6 637=8 638=1 639=13 640=8
+axis 23 catalog 130454 maxswitch 8 maxpivot 640 bestfit 640 pivots 633=9 634=8 635=2 636=6 637=4 639=20 640=7 fits 633=5 634=9 635=4 636=4 637=7 639=19 640=8
+switchbest 641 axis 31 epoch 2 pivot 640 switched 1 eligible 600
+axis 31 catalog 130448 maxswitch 6 maxpivot 640 bestfit 641 pivots 633=4 634=7 635=9 636=3 637=3 638=12 640=18 fits 634=4 635=11 636=8 637=1 638=7 639=7 640=12 641=6
+axis 17 catalog 130454 maxswitch 6 maxpivot 640 bestfit 640 pivots 633=4 634=8 635=5 636=1 637=4 638=16 640=18 fits 633=4 634=6 635=6 636=2 637=4 638=16 640=18
+axis 13 catalog 130448 maxswitch 6 maxpivot 640 bestfit 641 pivots 633=4 634=6 635=9 636=5 637=2 638=14 640=16 fits 634=7 635=8 636=5 637=3 638=13 639=4 640=12 641=4
+axis 19 catalog 130448 maxswitch 7 maxpivot 640 bestfit 641 pivots 633=6 634=3 635=8 636=12 637=1 638=8 640=18 fits 633=4 634=3 635=7 636=11 637=4 638=6 639=3 640=14 641=4
+axis 29 catalog 130442 maxswitch 6 maxpivot 640 bestfit 640 pivots 633=7 634=2 635=8 636=1 637=9 638=4 639=11 640=14 fits 633=3 634=3 635=7 636=4 637=10 638=4 639=11 640=14
+axis 3 catalog 130442 maxswitch 6 maxpivot 640 bestfit 640 pivots 633=8 634=1 635=8 636=5 637=14 638=3 639=6 640=11 fits 633=7 634=2 635=5 636=8 637=13 638=4 639=6 640=11
+axis 22 catalog 130448 maxswitch 5 maxpivot 640 bestfit 640 pivots 633=5 634=12 635=4 636=13 637=1 638=8 640=13 fits 634=6 635=9 636=15 637=4 638=7 639=2 640=13
+axis 20 catalog 130448 maxswitch 5 maxpivot 640 bestfit 640 pivots 633=11 634=11 635=4 636=8 638=12 640=10 fits 633=5 634=10 635=9 636=5 637=4 638=8 639=5 640=10
+axis 4 catalog 130448 maxswitch 7 maxpivot 640 bestfit 641 pivots 633=2 634=16 635=3 636=9 638=10 640=16 fits 634=6 635=9 636=9 637=5 638=11 640=14 641=2
+axis 27 catalog 130448 maxswitch 6 maxpivot 640 bestfit 641 pivots 633=6 634=8 635=7 636=2 637=9 638=3 639=7 640=14 fits 633=3 634=7 635=8 636=4 637=7 638=6 639=7 640=13 641=1
+complete incumbent 642 largest_switched 641

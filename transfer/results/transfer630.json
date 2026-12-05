@@ -1,0 +1,1344 @@
+{
+  "seed_size": 630,
+  "seed_sha256": "35726e47f7d7afaa2b81a4dd0d61f7ee9ff54c025fba104f147f2a4f76360324",
+  "near_sha256": "bf9e64db2716a2ece637cd6d0354ff04244318df42465498e15e9e6f9a43df2c",
+  "per_trial_observations": 1440,
+  "per_trial_candidate_pair_distance_calls": 86400,
+  "trials": [
+    {
+      "run": 83101,
+      "arm": "private",
+      "best": 631,
+      "first": 344,
+      "actions": [
+        724,
+        716
+      ],
+      "gain_events": [
+        2,
+        2
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 344
+      }
+    },
+    {
+      "run": 83101,
+      "arm": "shared",
+      "best": 631,
+      "first": 344,
+      "actions": [
+        728,
+        712
+      ],
+      "gain_events": [
+        5,
+        0
+      ],
+      "public_clue_events": 712,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 344
+      }
+    },
+    {
+      "run": 83101,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 344,
+      "actions": [
+        986,
+        454
+      ],
+      "gain_events": [
+        5,
+        0
+      ],
+      "public_clue_events": 454,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 344
+      }
+    },
+    {
+      "run": 83101,
+      "arm": "fixed",
+      "best": 631,
+      "first": 344,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        3,
+        2
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 344
+      }
+    },
+    {
+      "run": 83101,
+      "arm": "central",
+      "best": 631,
+      "first": 305,
+      "actions": [
+        555,
+        885
+      ],
+      "gain_events": [
+        1,
+        4
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 305
+      }
+    },
+    {
+      "run": 83102,
+      "arm": "private",
+      "best": 631,
+      "first": 528,
+      "actions": [
+        701,
+        739
+      ],
+      "gain_events": [
+        5,
+        7
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 3,
+      "witnesses": {
+        "1": 528,
+        "2": 1138,
+        "3": 1156
+      }
+    },
+    {
+      "run": 83102,
+      "arm": "shared",
+      "best": 631,
+      "first": 318,
+      "actions": [
+        537,
+        903
+      ],
+      "gain_events": [
+        1,
+        14
+      ],
+      "public_clue_events": 903,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 318,
+        "3": 1138
+      }
+    },
+    {
+      "run": 83102,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 318,
+      "actions": [
+        358,
+        1082
+      ],
+      "gain_events": [
+        1,
+        14
+      ],
+      "public_clue_events": 1082,
+      "positive_patches": 3,
+      "witnesses": {
+        "1": 318,
+        "3": 1138,
+        "4": 1344
+      }
+    },
+    {
+      "run": 83102,
+      "arm": "fixed",
+      "best": 631,
+      "first": 318,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        7,
+        6
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 318,
+        "3": 1138
+      }
+    },
+    {
+      "run": 83102,
+      "arm": "central",
+      "best": 631,
+      "first": 296,
+      "actions": [
+        539,
+        901
+      ],
+      "gain_events": [
+        3,
+        10
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 296,
+        "3": 941
+      }
+    },
+    {
+      "run": 83103,
+      "arm": "private",
+      "best": 631,
+      "first": 239,
+      "actions": [
+        687,
+        753
+      ],
+      "gain_events": [
+        7,
+        5
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 239,
+        "3": 749
+      }
+    },
+    {
+      "run": 83103,
+      "arm": "shared",
+      "best": 631,
+      "first": 239,
+      "actions": [
+        605,
+        835
+      ],
+      "gain_events": [
+        9,
+        6
+      ],
+      "public_clue_events": 835,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 239,
+        "3": 749
+      }
+    },
+    {
+      "run": 83103,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 239,
+      "actions": [
+        1037,
+        403
+      ],
+      "gain_events": [
+        9,
+        0
+      ],
+      "public_clue_events": 403,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 239
+      }
+    },
+    {
+      "run": 83103,
+      "arm": "fixed",
+      "best": 631,
+      "first": 239,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        4,
+        5
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 239,
+        "3": 1163
+      }
+    },
+    {
+      "run": 83103,
+      "arm": "central",
+      "best": 631,
+      "first": 210,
+      "actions": [
+        535,
+        905
+      ],
+      "gain_events": [
+        9,
+        14
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 210,
+        "3": 480
+      }
+    },
+    {
+      "run": 83104,
+      "arm": "private",
+      "best": 631,
+      "first": 338,
+      "actions": [
+        751,
+        689
+      ],
+      "gain_events": [
+        1,
+        8
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 338
+      }
+    },
+    {
+      "run": 83104,
+      "arm": "shared",
+      "best": 631,
+      "first": 338,
+      "actions": [
+        681,
+        759
+      ],
+      "gain_events": [
+        1,
+        7
+      ],
+      "public_clue_events": 759,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 338
+      }
+    },
+    {
+      "run": 83104,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 338,
+      "actions": [
+        609,
+        831
+      ],
+      "gain_events": [
+        2,
+        4
+      ],
+      "public_clue_events": 831,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 338
+      }
+    },
+    {
+      "run": 83104,
+      "arm": "fixed",
+      "best": 631,
+      "first": 338,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        4,
+        6
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 338
+      }
+    },
+    {
+      "run": 83104,
+      "arm": "central",
+      "best": 631,
+      "first": 175,
+      "actions": [
+        553,
+        887
+      ],
+      "gain_events": [
+        1,
+        6
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 175
+      }
+    },
+    {
+      "run": 83105,
+      "arm": "private",
+      "best": 631,
+      "first": 128,
+      "actions": [
+        716,
+        724
+      ],
+      "gain_events": [
+        10,
+        4
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 128,
+        "3": 1221
+      }
+    },
+    {
+      "run": 83105,
+      "arm": "shared",
+      "best": 631,
+      "first": 128,
+      "actions": [
+        648,
+        792
+      ],
+      "gain_events": [
+        2,
+        8
+      ],
+      "public_clue_events": 792,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 128,
+        "3": 1281
+      }
+    },
+    {
+      "run": 83105,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 128,
+      "actions": [
+        581,
+        859
+      ],
+      "gain_events": [
+        6,
+        6
+      ],
+      "public_clue_events": 859,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 128
+      }
+    },
+    {
+      "run": 83105,
+      "arm": "fixed",
+      "best": 631,
+      "first": 128,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        7,
+        1
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 128,
+        "3": 1281
+      }
+    },
+    {
+      "run": 83105,
+      "arm": "central",
+      "best": 631,
+      "first": 128,
+      "actions": [
+        416,
+        1024
+      ],
+      "gain_events": [
+        4,
+        9
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 4,
+      "witnesses": {
+        "1": 128,
+        "5": 487,
+        "6": 658,
+        "3": 1254
+      }
+    },
+    {
+      "run": 83106,
+      "arm": "private",
+      "best": 631,
+      "first": 377,
+      "actions": [
+        730,
+        710
+      ],
+      "gain_events": [
+        0,
+        4
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 377
+      }
+    },
+    {
+      "run": 83106,
+      "arm": "shared",
+      "best": 631,
+      "first": 377,
+      "actions": [
+        728,
+        712
+      ],
+      "gain_events": [
+        0,
+        4
+      ],
+      "public_clue_events": 712,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 377
+      }
+    },
+    {
+      "run": 83106,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 377,
+      "actions": [
+        474,
+        966
+      ],
+      "gain_events": [
+        0,
+        4
+      ],
+      "public_clue_events": 966,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 377
+      }
+    },
+    {
+      "run": 83106,
+      "arm": "fixed",
+      "best": 631,
+      "first": 377,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        4,
+        1
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 377
+      }
+    },
+    {
+      "run": 83106,
+      "arm": "central",
+      "best": 631,
+      "first": 377,
+      "actions": [
+        652,
+        788
+      ],
+      "gain_events": [
+        0,
+        7
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 377
+      }
+    },
+    {
+      "run": 83107,
+      "arm": "private",
+      "best": 631,
+      "first": 586,
+      "actions": [
+        740,
+        700
+      ],
+      "gain_events": [
+        5,
+        3
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 586,
+        "3": 1155
+      }
+    },
+    {
+      "run": 83107,
+      "arm": "shared",
+      "best": 631,
+      "first": 586,
+      "actions": [
+        690,
+        750
+      ],
+      "gain_events": [
+        5,
+        3
+      ],
+      "public_clue_events": 750,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 586,
+        "3": 1155
+      }
+    },
+    {
+      "run": 83107,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 586,
+      "actions": [
+        850,
+        590
+      ],
+      "gain_events": [
+        5,
+        2
+      ],
+      "public_clue_events": 590,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 586,
+        "3": 1155
+      }
+    },
+    {
+      "run": 83107,
+      "arm": "fixed",
+      "best": 631,
+      "first": 401,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        4,
+        3
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 401
+      }
+    },
+    {
+      "run": 83107,
+      "arm": "central",
+      "best": 631,
+      "first": 322,
+      "actions": [
+        574,
+        866
+      ],
+      "gain_events": [
+        4,
+        6
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 322,
+        "3": 626
+      }
+    },
+    {
+      "run": 83108,
+      "arm": "private",
+      "best": 631,
+      "first": 673,
+      "actions": [
+        719,
+        721
+      ],
+      "gain_events": [
+        1,
+        2
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 673,
+        "3": 1210
+      }
+    },
+    {
+      "run": 83108,
+      "arm": "shared",
+      "best": 631,
+      "first": 673,
+      "actions": [
+        719,
+        721
+      ],
+      "gain_events": [
+        1,
+        2
+      ],
+      "public_clue_events": 721,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 673,
+        "3": 1210
+      }
+    },
+    {
+      "run": 83108,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 673,
+      "actions": [
+        658,
+        782
+      ],
+      "gain_events": [
+        1,
+        2
+      ],
+      "public_clue_events": 782,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 673,
+        "3": 1210
+      }
+    },
+    {
+      "run": 83108,
+      "arm": "fixed",
+      "best": 631,
+      "first": 673,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        3,
+        0
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 673,
+        "3": 1210
+      }
+    },
+    {
+      "run": 83108,
+      "arm": "central",
+      "best": 631,
+      "first": 114,
+      "actions": [
+        521,
+        919
+      ],
+      "gain_events": [
+        1,
+        6
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 114,
+        "3": 1210
+      }
+    },
+    {
+      "run": 83109,
+      "arm": "private",
+      "best": 631,
+      "first": 732,
+      "actions": [
+        719,
+        721
+      ],
+      "gain_events": [
+        2,
+        1
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 732
+      }
+    },
+    {
+      "run": 83109,
+      "arm": "shared",
+      "best": 631,
+      "first": 177,
+      "actions": [
+        517,
+        923
+      ],
+      "gain_events": [
+        2,
+        4
+      ],
+      "public_clue_events": 923,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 177
+      }
+    },
+    {
+      "run": 83109,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 177,
+      "actions": [
+        631,
+        809
+      ],
+      "gain_events": [
+        1,
+        3
+      ],
+      "public_clue_events": 809,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 177
+      }
+    },
+    {
+      "run": 83109,
+      "arm": "fixed",
+      "best": 631,
+      "first": 540,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        3,
+        0
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 540
+      }
+    },
+    {
+      "run": 83109,
+      "arm": "central",
+      "best": 631,
+      "first": 170,
+      "actions": [
+        511,
+        929
+      ],
+      "gain_events": [
+        0,
+        3
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 170
+      }
+    },
+    {
+      "run": 83110,
+      "arm": "private",
+      "best": 631,
+      "first": 771,
+      "actions": [
+        707,
+        733
+      ],
+      "gain_events": [
+        0,
+        3
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 771
+      }
+    },
+    {
+      "run": 83110,
+      "arm": "shared",
+      "best": 631,
+      "first": 771,
+      "actions": [
+        696,
+        744
+      ],
+      "gain_events": [
+        0,
+        3
+      ],
+      "public_clue_events": 744,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 771
+      }
+    },
+    {
+      "run": 83110,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 771,
+      "actions": [
+        550,
+        890
+      ],
+      "gain_events": [
+        0,
+        4
+      ],
+      "public_clue_events": 890,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 771
+      }
+    },
+    {
+      "run": 83110,
+      "arm": "fixed",
+      "best": 631,
+      "first": 771,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        1,
+        2
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 771
+      }
+    },
+    {
+      "run": 83110,
+      "arm": "central",
+      "best": 631,
+      "first": 771,
+      "actions": [
+        708,
+        732
+      ],
+      "gain_events": [
+        0,
+        2
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 771
+      }
+    },
+    {
+      "run": 83111,
+      "arm": "private",
+      "best": 631,
+      "first": 321,
+      "actions": [
+        703,
+        737
+      ],
+      "gain_events": [
+        4,
+        2
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 321
+      }
+    },
+    {
+      "run": 83111,
+      "arm": "shared",
+      "best": 631,
+      "first": 321,
+      "actions": [
+        699,
+        741
+      ],
+      "gain_events": [
+        7,
+        0
+      ],
+      "public_clue_events": 741,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 321
+      }
+    },
+    {
+      "run": 83111,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 321,
+      "actions": [
+        928,
+        512
+      ],
+      "gain_events": [
+        6,
+        1
+      ],
+      "public_clue_events": 512,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 321
+      }
+    },
+    {
+      "run": 83111,
+      "arm": "fixed",
+      "best": 631,
+      "first": 321,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        3,
+        2
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 321
+      }
+    },
+    {
+      "run": 83111,
+      "arm": "central",
+      "best": 631,
+      "first": 321,
+      "actions": [
+        630,
+        810
+      ],
+      "gain_events": [
+        7,
+        1
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 1,
+      "witnesses": {
+        "1": 321
+      }
+    },
+    {
+      "run": 83112,
+      "arm": "private",
+      "best": 631,
+      "first": 442,
+      "actions": [
+        702,
+        738
+      ],
+      "gain_events": [
+        5,
+        4
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 442,
+        "3": 1000
+      }
+    },
+    {
+      "run": 83112,
+      "arm": "shared",
+      "best": 631,
+      "first": 442,
+      "actions": [
+        631,
+        809
+      ],
+      "gain_events": [
+        8,
+        5
+      ],
+      "public_clue_events": 809,
+      "positive_patches": 3,
+      "witnesses": {
+        "1": 442,
+        "7": 751,
+        "3": 1014
+      }
+    },
+    {
+      "run": 83112,
+      "arm": "shuffled",
+      "best": 631,
+      "first": 442,
+      "actions": [
+        867,
+        573
+      ],
+      "gain_events": [
+        4,
+        5
+      ],
+      "public_clue_events": 573,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 442,
+        "3": 1246
+      }
+    },
+    {
+      "run": 83112,
+      "arm": "fixed",
+      "best": 631,
+      "first": 442,
+      "actions": [
+        720,
+        720
+      ],
+      "gain_events": [
+        6,
+        2
+      ],
+      "public_clue_events": 720,
+      "positive_patches": 2,
+      "witnesses": {
+        "1": 442,
+        "3": 1014
+      }
+    },
+    {
+      "run": 83112,
+      "arm": "central",
+      "best": 631,
+      "first": 442,
+      "actions": [
+        643,
+        797
+      ],
+      "gain_events": [
+        8,
+        3
+      ],
+      "public_clue_events": 0,
+      "positive_patches": 3,
+      "witnesses": {
+        "1": 442,
+        "8": 1000,
+        "3": 1014
+      }
+    }
+  ],
+  "summary": {
+    "private": {
+      "improved": 12,
+      "best": 631,
+      "mean_capped_first": 456.5833333333333
+    },
+    "shared": {
+      "improved": 12,
+      "best": 631,
+      "mean_capped_first": 392.8333333333333
+    },
+    "shuffled": {
+      "improved": 12,
+      "best": 631,
+      "mean_capped_first": 392.8333333333333
+    },
+    "fixed": {
+      "improved": 12,
+      "best": 631,
+      "mean_capped_first": 407.6666666666667
+    },
+    "central": {
+      "improved": 12,
+      "best": 631,
+      "mean_capped_first": 302.5833333333333
+    }
+  },
+  "shared_best_win_tie_loss_vs": {
+    "private": [
+      0,
+      12,
+      0
+    ],
+    "shared": [
+      0,
+      12,
+      0
+    ],
+    "shuffled": [
+      0,
+      12,
+      0
+    ],
+    "fixed": [
+      0,
+      12,
+      0
+    ],
+    "central": [
+      0,
+      12,
+      0
+    ]
+  },
+  "witnesses": {
+    "1": {
+      "removed": [
+        "C98F1CB0"
+      ],
+      "added": [
+        "CB86A4B4",
+        "EA8F1198"
+      ],
+      "pair_checks": 198765
+    },
+    "2": {
+      "removed": [
+        "C0719D63",
+        "FC23D114",
+        "9239C395"
+      ],
+      "added": [
+        "5258A799",
+        "7A20D197",
+        "C3798951",
+        "DE6BC404"
+      ],
+      "pair_checks": 198765
+    },
+    "3": {
+      "removed": [
+        "FC23D114",
+        "9239C395"
+      ],
+      "added": [
+        "5258A799",
+        "7A20D197",
+        "DE6BC404"
+      ],
+      "pair_checks": 198765
+    },
+    "4": {
+      "removed": [
+        "555A6153",
+        "A32C7CE0",
+        "B252D952"
+      ],
+      "added": [
+        "072D34B3",
+        "534A65E1",
+        "A2287D72",
+        "E65A4117"
+      ],
+      "pair_checks": 198765
+    },
+    "5": {
+      "removed": [
+        "FC23D114",
+        "A927E898",
+        "9239C395"
+      ],
+      "added": [
+        "5258A799",
+        "7A20D197",
+        "DE6BC404",
+        "EF274190"
+      ],
+      "pair_checks": 198765
+    },
+    "6": {
+      "removed": [
+        "806B21F7",
+        "FC23D114",
+        "9239C395"
+      ],
+      "added": [
+        "5258A799",
+        "7A20D197",
+        "826A45BD",
+        "DE6BC404"
+      ],
+      "pair_checks": 198765
+    },
+    "7": {
+      "removed": [
+        "80F266CE",
+        "9239C395",
+        "9201F1EB"
+      ],
+      "added": [
+        "5258A799",
+        "82F2B0CB",
+        "8A62EE0E",
+        "9231A5EC"
+      ],
+      "pair_checks": 198765
+    },
+    "8": {
+      "removed": [
+        "FC23D114",
+        "9239C395",
+        "9201F1EB"
+      ],
+      "added": [
+        "5258A799",
+        "7A20D197",
+        "9231A5EC",
+        "DE6BC404"
+      ],
+      "pair_checks": 198765
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "original": {
+    "core_orbits": 116,
+    "max_deletions": 3,
+    "all_deletion_sets": 260247,
+    "clique_instances": 260364,
+    "clique_nodes": 90032133,
+    "certified_maximum": 642,
+    "partitions": [
+      [
+        0,
+        85,
+        102426,
+        102510,
+        36790533,
+        165,
+        642
+      ],
+      [
+        85,
+        104,
+        85139,
+        85160,
+        28363569,
+        166,
+        642
+      ],
+      [
+        104,
+        116,
+        72682,
+        72694,
+        24878031,
+        166,
+        642
+      ]
+    ]
+  },
+  "screenshot_patch": {
+    "core_orbits": 115,
+    "max_deletions": 3,
+    "all_deletion_sets": 253576,
+    "clique_instances": 253692,
+    "clique_nodes": 126188948,
+    "certified_maximum": 642,
+    "partitions": [
+      [
+        0,
+        84,
+        98855,
+        98938,
+        50252596,
+        188,
+        642
+      ],
+      [
+        84,
+        103,
+        83353,
+        83374,
+        40399939,
+        189,
+        642
+      ],
+      [
+        103,
+        115,
+        71368,
+        71380,
+        35536413,
+        190,
+        642
+      ]
+    ]
+  }
+}

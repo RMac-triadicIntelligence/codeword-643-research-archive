@@ -1,0 +1,24 @@
+global no-conflict words 1545 catalog 107602
+epoch 50 best 643 parents 19 nodes 166806
+epoch 100 best 643 parents 32 nodes 324194
+epoch 150 best 643 parents 44 nodes 481102
+epoch 200 best 643 parents 57 nodes 651608
+epoch 250 best 643 parents 65 nodes 819169
+epoch 300 best 643 parents 65 nodes 976361
+epoch 350 best 643 parents 65 nodes 1147431
+epoch 400 best 643 parents 65 nodes 1314671
+epoch 450 best 643 parents 65 nodes 1493619
+epoch 500 best 643 parents 65 nodes 1670161
+epoch 550 best 643 parents 65 nodes 1844469
+epoch 600 best 643 parents 65 nodes 2006193
+epoch 650 best 643 parents 65 nodes 2158586
+epoch 700 best 643 parents 65 nodes 2313072
+epoch 750 best 643 parents 65 nodes 2476986
+epoch 800 best 643 parents 65 nodes 2646542
+epoch 850 best 643 parents 65 nodes 2811512
+epoch 900 best 643 parents 65 nodes 2973114
+epoch 950 best 643 parents 65 nodes 3139316
+epoch 1000 best 643 parents 65 nodes 3287794
+epoch 1050 best 643 parents 65 nodes 3436450
+epoch 1100 best 643 parents 65 nodes 3605748
+complete best 643 nodes 3605748

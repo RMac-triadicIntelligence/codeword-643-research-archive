@@ -1,0 +1,4 @@
+441 distinct words of length 32 and weight 13
+97,020 pairs checked; minimum distance 12
+Distance counts: [(12, 31944), (14, 69), (16, 50112), (18, 31), (20, 14776), (22, 3), (24, 85)]
+SHA-256: 5d8ee426cb1daf3766a8d4aab965b71a25361b13adbeb6bda74b00a96f206d8f

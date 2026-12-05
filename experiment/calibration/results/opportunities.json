@@ -1,0 +1,866 @@
+[
+  {
+    "compatible_focused_pairs": 6,
+    "compilation_checks": 50688,
+    "eligible_anchors": 8,
+    "focus_by_block": [
+      3776,
+      3776,
+      880,
+      362,
+      916,
+      454,
+      916,
+      2819
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410001,
+    "singly_blocked": 40
+  },
+  {
+    "compatible_focused_pairs": 4,
+    "compilation_checks": 47520,
+    "eligible_anchors": 16,
+    "focus_by_block": [
+      1448,
+      1361,
+      348,
+      1448,
+      2371,
+      565,
+      2753,
+      1858
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410002,
+    "singly_blocked": 57
+  },
+  {
+    "compatible_focused_pairs": 14,
+    "compilation_checks": 44352,
+    "eligible_anchors": 25,
+    "focus_by_block": [
+      1221,
+      3203,
+      936,
+      2574,
+      796,
+      409,
+      1586,
+      3203
+    ],
+    "same_owner_pairs": 6,
+    "seed": 410003,
+    "singly_blocked": 84
+  },
+  {
+    "compatible_focused_pairs": 8,
+    "compilation_checks": 49896,
+    "eligible_anchors": 10,
+    "focus_by_block": [
+      181,
+      2211,
+      1617,
+      2697,
+      299,
+      3345,
+      299,
+      1617
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410004,
+    "singly_blocked": 45
+  },
+  {
+    "compatible_focused_pairs": 7,
+    "compilation_checks": 46728,
+    "eligible_anchors": 14,
+    "focus_by_block": [
+      1620,
+      31,
+      1921,
+      1620,
+      2612,
+      2629,
+      1620,
+      2612
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410005,
+    "singly_blocked": 59
+  },
+  {
+    "compatible_focused_pairs": 13,
+    "compilation_checks": 45936,
+    "eligible_anchors": 22,
+    "focus_by_block": [
+      1682,
+      598,
+      468,
+      339,
+      2162,
+      1603,
+      3146,
+      2705
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410006,
+    "singly_blocked": 74
+  },
+  {
+    "compatible_focused_pairs": 7,
+    "compilation_checks": 49896,
+    "eligible_anchors": 15,
+    "focus_by_block": [
+      3154,
+      217,
+      2826,
+      2280,
+      2329,
+      217,
+      2126,
+      1736
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410007,
+    "singly_blocked": 47
+  },
+  {
+    "compatible_focused_pairs": 7,
+    "compilation_checks": 47520,
+    "eligible_anchors": 14,
+    "focus_by_block": [
+      299,
+      2609,
+      1414,
+      115,
+      2700,
+      1414,
+      1414,
+      2700
+    ],
+    "same_owner_pairs": 4,
+    "seed": 410008,
+    "singly_blocked": 57
+  },
+  {
+    "compatible_focused_pairs": 8,
+    "compilation_checks": 46728,
+    "eligible_anchors": 11,
+    "focus_by_block": [
+      2075,
+      1318,
+      1318,
+      2126,
+      1564,
+      1564,
+      2609,
+      2075
+    ],
+    "same_owner_pairs": 3,
+    "seed": 410009,
+    "singly_blocked": 52
+  },
+  {
+    "compatible_focused_pairs": 22,
+    "compilation_checks": 46728,
+    "eligible_anchors": 12,
+    "focus_by_block": [
+      1249,
+      313,
+      217,
+      1317,
+      2664,
+      1488,
+      171,
+      1249
+    ],
+    "same_owner_pairs": 4,
+    "seed": 410010,
+    "singly_blocked": 56
+  },
+  {
+    "compatible_focused_pairs": 9,
+    "compilation_checks": 45144,
+    "eligible_anchors": 26,
+    "focus_by_block": [
+      3394,
+      3720,
+      1364,
+      3394,
+      301,
+      976,
+      440,
+      614
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410011,
+    "singly_blocked": 91
+  },
+  {
+    "compatible_focused_pairs": 16,
+    "compilation_checks": 42768,
+    "eligible_anchors": 32,
+    "focus_by_block": [
+      348,
+      1219,
+      3091,
+      2276,
+      3458,
+      3352,
+      457,
+      1586
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410012,
+    "singly_blocked": 105
+  },
+  {
+    "compatible_focused_pairs": 11,
+    "compilation_checks": 552552,
+    "eligible_anchors": 44,
+    "focus_by_block": [
+      6428,
+      6796,
+      6922,
+      15108,
+      4391,
+      5166,
+      6796,
+      2854
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410013,
+    "singly_blocked": 170
+  },
+  {
+    "compatible_focused_pairs": 10,
+    "compilation_checks": 528528,
+    "eligible_anchors": 58,
+    "focus_by_block": [
+      6669,
+      15040,
+      909,
+      4786,
+      5180,
+      1594,
+      13326,
+      8796
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410014,
+    "singly_blocked": 238
+  },
+  {
+    "compatible_focused_pairs": 15,
+    "compilation_checks": 558558,
+    "eligible_anchors": 43,
+    "focus_by_block": [
+      12380,
+      14597,
+      4564,
+      14920,
+      2139,
+      4175,
+      15520,
+      2139
+    ],
+    "same_owner_pairs": 3,
+    "seed": 410015,
+    "singly_blocked": 162
+  },
+  {
+    "compatible_focused_pairs": 13,
+    "compilation_checks": 525525,
+    "eligible_anchors": 63,
+    "focus_by_block": [
+      12904,
+      4561,
+      2729,
+      5826,
+      8598,
+      1628,
+      5173,
+      12738
+    ],
+    "same_owner_pairs": 5,
+    "seed": 410016,
+    "singly_blocked": 219
+  },
+  {
+    "compatible_focused_pairs": 13,
+    "compilation_checks": 540540,
+    "eligible_anchors": 54,
+    "focus_by_block": [
+      1844,
+      12588,
+      11553,
+      1731,
+      3256,
+      10790,
+      13458,
+      2394
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410017,
+    "singly_blocked": 195
+  },
+  {
+    "compatible_focused_pairs": 14,
+    "compilation_checks": 516516,
+    "eligible_anchors": 69,
+    "focus_by_block": [
+      4309,
+      1370,
+      1230,
+      14500,
+      3780,
+      783,
+      6663,
+      5777
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410018,
+    "singly_blocked": 234
+  },
+  {
+    "compatible_focused_pairs": 15,
+    "compilation_checks": 531531,
+    "eligible_anchors": 60,
+    "focus_by_block": [
+      4493,
+      8664,
+      6562,
+      1325,
+      7238,
+      13104,
+      9735,
+      1195
+    ],
+    "same_owner_pairs": 3,
+    "seed": 410019,
+    "singly_blocked": 223
+  },
+  {
+    "compatible_focused_pairs": 8,
+    "compilation_checks": 552552,
+    "eligible_anchors": 48,
+    "focus_by_block": [
+      14560,
+      4430,
+      11042,
+      8377,
+      8620,
+      10828,
+      7252,
+      13920
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410020,
+    "singly_blocked": 182
+  },
+  {
+    "compatible_focused_pairs": 9,
+    "compilation_checks": 552552,
+    "eligible_anchors": 42,
+    "focus_by_block": [
+      5893,
+      10524,
+      4518,
+      3480,
+      3858,
+      11073,
+      8727,
+      9865
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410021,
+    "singly_blocked": 160
+  },
+  {
+    "compatible_focused_pairs": 12,
+    "compilation_checks": 537537,
+    "eligible_anchors": 53,
+    "focus_by_block": [
+      1212,
+      1212,
+      12442,
+      8568,
+      8307,
+      8971,
+      12366,
+      2788
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410022,
+    "singly_blocked": 191
+  },
+  {
+    "compatible_focused_pairs": 16,
+    "compilation_checks": 534534,
+    "eligible_anchors": 52,
+    "focus_by_block": [
+      8487,
+      814,
+      7556,
+      6283,
+      9442,
+      12678,
+      9500,
+      12429
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410023,
+    "singly_blocked": 181
+  },
+  {
+    "compatible_focused_pairs": 10,
+    "compilation_checks": 555555,
+    "eligible_anchors": 39,
+    "focus_by_block": [
+      9009,
+      9522,
+      15378,
+      3252,
+      7713,
+      3252,
+      8406,
+      11333
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410024,
+    "singly_blocked": 164
+  },
+  {
+    "compatible_focused_pairs": 2,
+    "compilation_checks": 89232,
+    "eligible_anchors": 5,
+    "focus_by_block": [
+      11052,
+      11052,
+      9502,
+      4915,
+      7941,
+      2515,
+      9502,
+      11052
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410025,
+    "singly_blocked": 19
+  },
+  {
+    "compatible_focused_pairs": 41,
+    "compilation_checks": 82368,
+    "eligible_anchors": 17,
+    "focus_by_block": [
+      6550,
+      2174,
+      5434,
+      7408,
+      1486,
+      12845,
+      11914,
+      4001
+    ],
+    "same_owner_pairs": 5,
+    "seed": 410026,
+    "singly_blocked": 86
+  },
+  {
+    "compatible_focused_pairs": 4,
+    "compilation_checks": 89232,
+    "eligible_anchors": 11,
+    "focus_by_block": [
+      12877,
+      3127,
+      7449,
+      7762,
+      7449,
+      7762,
+      12602,
+      13876
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410027,
+    "singly_blocked": 37
+  },
+  {
+    "compatible_focused_pairs": 25,
+    "compilation_checks": 85800,
+    "eligible_anchors": 19,
+    "focus_by_block": [
+      7452,
+      8666,
+      4939,
+      6962,
+      4311,
+      14437,
+      4939,
+      6828
+    ],
+    "same_owner_pairs": 3,
+    "seed": 410028,
+    "singly_blocked": 69
+  },
+  {
+    "compatible_focused_pairs": 29,
+    "compilation_checks": 85800,
+    "eligible_anchors": 15,
+    "focus_by_block": [
+      4443,
+      5042,
+      5909,
+      2917,
+      12192,
+      8438,
+      15458,
+      14982
+    ],
+    "same_owner_pairs": 11,
+    "seed": 410029,
+    "singly_blocked": 71
+  },
+  {
+    "compatible_focused_pairs": 19,
+    "compilation_checks": 82368,
+    "eligible_anchors": 15,
+    "focus_by_block": [
+      2297,
+      6979,
+      5659,
+      15560,
+      14375,
+      15560,
+      14375,
+      2297
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410030,
+    "singly_blocked": 93
+  },
+  {
+    "compatible_focused_pairs": 36,
+    "compilation_checks": 82368,
+    "eligible_anchors": 14,
+    "focus_by_block": [
+      16001,
+      11112,
+      2955,
+      9626,
+      13612,
+      13612,
+      3251,
+      9956
+    ],
+    "same_owner_pairs": 7,
+    "seed": 410031,
+    "singly_blocked": 64
+  },
+  {
+    "compatible_focused_pairs": 24,
+    "compilation_checks": 89232,
+    "eligible_anchors": 12,
+    "focus_by_block": [
+      4510,
+      10573,
+      10573,
+      9340,
+      7221,
+      7221,
+      3800,
+      2727
+    ],
+    "same_owner_pairs": 3,
+    "seed": 410032,
+    "singly_blocked": 58
+  },
+  {
+    "compatible_focused_pairs": 14,
+    "compilation_checks": 85800,
+    "eligible_anchors": 13,
+    "focus_by_block": [
+      3032,
+      1404,
+      3909,
+      6299,
+      9625,
+      1404,
+      4519,
+      9043
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410033,
+    "singly_blocked": 64
+  },
+  {
+    "compatible_focused_pairs": 5,
+    "compilation_checks": 89232,
+    "eligible_anchors": 13,
+    "focus_by_block": [
+      7363,
+      10830,
+      13339,
+      13339,
+      2727,
+      9430,
+      10397,
+      2727
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410034,
+    "singly_blocked": 57
+  },
+  {
+    "compatible_focused_pairs": 41,
+    "compilation_checks": 82368,
+    "eligible_anchors": 19,
+    "focus_by_block": [
+      415,
+      1958,
+      15908,
+      10299,
+      7049,
+      14534,
+      5475,
+      10299
+    ],
+    "same_owner_pairs": 5,
+    "seed": 410035,
+    "singly_blocked": 88
+  },
+  {
+    "compatible_focused_pairs": 12,
+    "compilation_checks": 85800,
+    "eligible_anchors": 14,
+    "focus_by_block": [
+      3529,
+      4558,
+      8572,
+      1721,
+      4219,
+      15107,
+      10006,
+      1721
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410036,
+    "singly_blocked": 51
+  },
+  {
+    "compatible_focused_pairs": 10,
+    "compilation_checks": 652080,
+    "eligible_anchors": 29,
+    "focus_by_block": [
+      42013,
+      39237,
+      42013,
+      19761,
+      58544,
+      17607,
+      17607,
+      34938
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410037,
+    "singly_blocked": 116
+  },
+  {
+    "compatible_focused_pairs": 14,
+    "compilation_checks": 663520,
+    "eligible_anchors": 22,
+    "focus_by_block": [
+      34544,
+      5306,
+      34544,
+      34544,
+      6956,
+      3413,
+      21519,
+      18974
+    ],
+    "same_owner_pairs": 4,
+    "seed": 410038,
+    "singly_blocked": 106
+  },
+  {
+    "compatible_focused_pairs": 17,
+    "compilation_checks": 640640,
+    "eligible_anchors": 29,
+    "focus_by_block": [
+      27206,
+      58889,
+      39697,
+      36985,
+      30528,
+      45706,
+      30528,
+      2957
+    ],
+    "same_owner_pairs": 2,
+    "seed": 410039,
+    "singly_blocked": 122
+  },
+  {
+    "compatible_focused_pairs": 26,
+    "compilation_checks": 640640,
+    "eligible_anchors": 33,
+    "focus_by_block": [
+      23720,
+      37298,
+      49303,
+      12878,
+      13280,
+      25036,
+      13280,
+      23314
+    ],
+    "same_owner_pairs": 4,
+    "seed": 410040,
+    "singly_blocked": 143
+  },
+  {
+    "compatible_focused_pairs": 11,
+    "compilation_checks": 663520,
+    "eligible_anchors": 21,
+    "focus_by_block": [
+      35990,
+      29266,
+      37433,
+      15427,
+      23084,
+      51824,
+      10673,
+      5525
+    ],
+    "same_owner_pairs": 3,
+    "seed": 410041,
+    "singly_blocked": 80
+  },
+  {
+    "compatible_focused_pairs": 6,
+    "compilation_checks": 663520,
+    "eligible_anchors": 24,
+    "focus_by_block": [
+      3442,
+      59916,
+      52520,
+      27969,
+      52520,
+      10841,
+      59916,
+      27969
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410042,
+    "singly_blocked": 92
+  },
+  {
+    "compatible_focused_pairs": 11,
+    "compilation_checks": 640640,
+    "eligible_anchors": 36,
+    "focus_by_block": [
+      61481,
+      39068,
+      9577,
+      51906,
+      5427,
+      51906,
+      23873,
+      10899
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410043,
+    "singly_blocked": 147
+  },
+  {
+    "compatible_focused_pairs": 17,
+    "compilation_checks": 640640,
+    "eligible_anchors": 36,
+    "focus_by_block": [
+      47622,
+      42546,
+      47622,
+      49435,
+      15522,
+      17865,
+      15522,
+      41329
+    ],
+    "same_owner_pairs": 4,
+    "seed": 410044,
+    "singly_blocked": 140
+  },
+  {
+    "compatible_focused_pairs": 13,
+    "compilation_checks": 640640,
+    "eligible_anchors": 29,
+    "focus_by_block": [
+      17039,
+      57542,
+      32987,
+      53635,
+      29920,
+      17039,
+      42629,
+      30741
+    ],
+    "same_owner_pairs": 0,
+    "seed": 410045,
+    "singly_blocked": 128
+  },
+  {
+    "compatible_focused_pairs": 30,
+    "compilation_checks": 617760,
+    "eligible_anchors": 37,
+    "focus_by_block": [
+      49465,
+      58381,
+      9397,
+      17018,
+      49366,
+      57800,
+      43545,
+      37222
+    ],
+    "same_owner_pairs": 4,
+    "seed": 410046,
+    "singly_blocked": 163
+  },
+  {
+    "compatible_focused_pairs": 21,
+    "compilation_checks": 629200,
+    "eligible_anchors": 36,
+    "focus_by_block": [
+      50572,
+      20304,
+      41075,
+      22705,
+      4569,
+      22705,
+      62992,
+      20304
+    ],
+    "same_owner_pairs": 7,
+    "seed": 410047,
+    "singly_blocked": 147
+  },
+  {
+    "compatible_focused_pairs": 8,
+    "compilation_checks": 640640,
+    "eligible_anchors": 30,
+    "focus_by_block": [
+      36673,
+      59016,
+      18070,
+      34574,
+      59016,
+      36673,
+      25134,
+      46164
+    ],
+    "same_owner_pairs": 1,
+    "seed": 410048,
+    "singly_blocked": 137
+  }
+]

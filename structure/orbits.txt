@@ -1,0 +1,5 @@
+core_00.hex 155
+core_02.hex 155
+core_08.hex 155
+core_102.hex 31
+core_114.hex 31

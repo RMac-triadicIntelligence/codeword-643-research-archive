@@ -1,0 +1,2 @@
+fixed 389 eligible 188 conflicts 1666
+{"fixed": 389, "options": 188, "edges": 1666, "cliques": 471, "start": 441, "best": 441, "milp_incumbent": 440.9999999999995, "dual_upper": 440.9999999999995, "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"}

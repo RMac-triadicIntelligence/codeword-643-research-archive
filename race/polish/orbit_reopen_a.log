@@ -1,0 +1,10 @@
+axis_mask=2147483648 initial_core=567 core_rank=10 pool=130172
+epochs=20 best=642 population=9
+epochs=40 best=642 population=10
+epochs=60 best=642 population=10
+epochs=80 best=642 population=11
+epochs=100 best=642 population=11
+epochs=120 best=642 population=11
+epochs=140 best=642 population=11
+epochs=160 best=642 population=11
+final=642 seed=12051008

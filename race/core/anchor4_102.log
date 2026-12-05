@@ -1,0 +1,4 @@
+axis_mask=262144 initial_core=572 core_rank=10 pool=130172
+core ordinary orbits 114 initial zero-conflict units 74 depth 4
+required regular holes 1
+Stopped before completion at archive cut-off; no improvement had been emitted. This partial search gives no exhaustive bound.

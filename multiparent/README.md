@@ -1,0 +1,9 @@
+# Exploratory recombination across several parents
+
+This bounded follow-up asked whether a union of already validated codebooks could yield a 643rd word. We selected the 117 distinct parents sharing at least 550 words with the selected 642-word parent from the released search snapshots. We also included the verified alternate core witnesses that were available for this run. The first integer optimization searched the full union. Sixteen others used a fixed random schedule to select smaller unions of 4, 8, 16 or 32 parents including the initial best.
+
+Words common to all selected parents fit every word in their union and are included automatically. The remaining candidates define a conflict graph: a pair at distance less than 12 cannot be chosen together. Each clique constraint permits at most one chosen word and every conflict edge is covered. The SciPy/HiGHS feasibility model asks for at least one more word than the largest archived parent. All reported affirmative solutions must pass the standalone word-by-word verifier. This calculation uses centralized knowledge of all parent words.
+
+The best size remained 642. Nine runs reported infeasibility on their own candidate unions; eight, including the full union, reached the three-second solver limit without a verdict. These time-capped results do not exclude a larger hybrid. CPU speed and solver version affect time-limit outcomes. The packed results record all 17 decisions and the parent lists; solver times are not used in the controlled six-member comparisons.
+
+Use Python with NumPy and scipy.optimize.milp available. From the workbench root run `python3 multiparent/run.py --out replay_multi`. To reproduce the recorded restricted input pools, retain the archived crossover parent file and the five structural input filenames in the script.

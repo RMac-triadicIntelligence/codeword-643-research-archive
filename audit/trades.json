@@ -1,0 +1,73 @@
+{
+  "seed_words": 640,
+  "canonical_near_sha256": "b1417b2b42540be8b782f16dd942a572df4804ba33432de72f60b7a16a05642e",
+  "counts_by_blocker_number": {
+    "1": 4,
+    "2": 151,
+    "3": 804,
+    "4": 3644,
+    "5": 10569,
+    "6": 22351,
+    "7": 40882
+  },
+  "zero_removal_winners": 0,
+  "matched_independent_other_file": true,
+  "trade_audit": [
+    {
+      "removed": 1,
+      "possible_removal_sets": 640,
+      "sets_enabling_any_new_word": 4,
+      "sets_enabling_at_least_k_plus_one_words_before_pair_check": 0,
+      "first_removal_set_before_pair_check": null,
+      "winning_sets": 0,
+      "first_witness": null
+    },
+    {
+      "removed": 2,
+      "possible_removal_sets": 204480,
+      "sets_enabling_any_new_word": 2696,
+      "sets_enabling_at_least_k_plus_one_words_before_pair_check": 0,
+      "first_removal_set_before_pair_check": null,
+      "winning_sets": 0,
+      "first_witness": null
+    },
+    {
+      "removed": 3,
+      "possible_removal_sets": 43486080,
+      "sets_enabling_any_new_word": 904686,
+      "sets_enabling_at_least_k_plus_one_words_before_pair_check": 1,
+      "first_removal_set_before_pair_check": {
+        "removed": [
+          "05D65A4E",
+          "C296BA8C",
+          "E8CE025D"
+        ],
+        "newly_available": [
+          "24CE1B9C",
+          "84D61ADC",
+          "86D21ADC",
+          "F8CA025D"
+        ],
+        "incompatible_pairs": [
+          [
+            "24CE1B9C",
+            "84D61ADC",
+            6
+          ],
+          [
+            "24CE1B9C",
+            "86D21ADC",
+            8
+          ],
+          [
+            "84D61ADC",
+            "86D21ADC",
+            2
+          ]
+        ]
+      },
+      "winning_sets": 0,
+      "first_witness": null
+    }
+  ]
+}

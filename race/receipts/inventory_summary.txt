@@ -1,0 +1,12 @@
+{
+  "13": {
+    "best": 441,
+    "distinct_sorted_lists": 6,
+    "distinct_distance_spectra": 5
+  },
+  "15": {
+    "best": 643,
+    "distinct_sorted_lists": 108,
+    "distinct_distance_spectra": 53
+  }
+}

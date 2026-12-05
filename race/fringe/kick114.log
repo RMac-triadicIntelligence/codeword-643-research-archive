@@ -1,0 +1,32 @@
+axis_mask=262144 initial_core=562 core_rank=10 pool=130172
+progress 20 best 642 elite 14 nodes 413388
+progress 40 best 642 elite 18 nodes 814803
+progress 60 best 642 elite 20 nodes 1305365
+progress 80 best 642 elite 20 nodes 1808079
+progress 100 best 642 elite 24 nodes 2255915
+progress 120 best 642 elite 24 nodes 2702135
+progress 140 best 642 elite 24 nodes 3242763
+progress 160 best 642 elite 24 nodes 3710610
+progress 180 best 642 elite 24 nodes 4258351
+progress 200 best 642 elite 24 nodes 4643719
+progress 220 best 642 elite 24 nodes 5127084
+progress 240 best 642 elite 24 nodes 5496123
+progress 260 best 642 elite 24 nodes 5995538
+progress 280 best 642 elite 24 nodes 6413511
+progress 300 best 642 elite 24 nodes 6873098
+progress 320 best 642 elite 24 nodes 7286909
+progress 340 best 642 elite 24 nodes 7725596
+progress 360 best 642 elite 24 nodes 8202458
+progress 380 best 642 elite 24 nodes 8577422
+progress 400 best 642 elite 24 nodes 9065881
+progress 420 best 642 elite 24 nodes 9528258
+progress 440 best 642 elite 24 nodes 10040863
+progress 460 best 642 elite 24 nodes 10407205
+progress 480 best 642 elite 24 nodes 10939361
+progress 500 best 642 elite 24 nodes 11382175
+progress 520 best 642 elite 24 nodes 11905137
+progress 540 best 642 elite 24 nodes 12341443
+progress 560 best 642 elite 24 nodes 12750411
+progress 580 best 642 elite 24 nodes 13245095
+progress 600 best 642 elite 24 nodes 13639320
+complete best 642 nodes 13639320

@@ -1,0 +1,192 @@
+{
+  "rotation0": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522",
+    "intersection_with_external_643": 643
+  },
+  "rotation1": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "f7c8a5f60092e9d8a1caf857c57d9eded6d889d899f549fa8efeaeca5a2d428d",
+    "intersection_with_external_643": 578
+  },
+  "rotation2": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "790c784cbbcf929d17792fc538093c295dfb7631339757290f7992500cec7c4e",
+    "intersection_with_external_643": 569
+  },
+  "rotation3": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "c1446a79d644ac9ed4fad3626c20ee0b80ce70128719a39a8031fbcb929d8497",
+    "intersection_with_external_643": 578
+  },
+  "rotation4": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "0a957fcf72e9a87a1bf0f0a6d66aa90118eb1b6fb56b79a1d9b42be59bd045e7",
+    "intersection_with_external_643": 569
+  },
+  "elite_holes": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522",
+    "intersection_with_external_643": 643
+  },
+  "forced_holes": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522",
+    "intersection_with_external_643": 643
+  },
+  "holes_best": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522",
+    "intersection_with_external_643": 643
+  },
+  "fixed_best": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 643,
+    "checked_pairs": 206403,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57364,
+      "14": 710,
+      "16": 105668,
+      "18": 558,
+      "20": 41333,
+      "22": 79,
+      "24": 691
+    },
+    "canonical_sorted_hex_sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522",
+    "intersection_with_external_643": 643
+  },
+  "invariant_best": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 637,
+    "checked_pairs": 202566,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 56945,
+      "14": 615,
+      "16": 103675,
+      "18": 400,
+      "20": 40261,
+      "22": 55,
+      "24": 615
+    },
+    "canonical_sorted_hex_sha256": "54402a8e143f8a899e5a33490a495f0cec22f2d253f5ed82d612746eee1f7861",
+    "intersection_with_external_643": 566
+  }
+}

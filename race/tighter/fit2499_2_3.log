@@ -1,0 +1,7 @@
+2499 marks 96 fit radius 3 predicted -0.29408919504525155
+ row (0, 0, (2, 2, 2, 2), 6, 1) correction 0.0 at None
+ row (1, 0, (2,), -114, -71) correction 0.0 at None
+ row (0, 0, (2, 2), -71, -28) correction 0.0 at None
+ row (0, 1, (2, 2, 2, 2), 4, 1) correction 0.0 at None
+ row (0, 3, (2, 2, 2, 2), 1, 0) correction -2061354.5811436174 at (-2500, -30821)
+actual maximum 2061354.2870544223

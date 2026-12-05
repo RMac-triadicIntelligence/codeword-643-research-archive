@@ -1,0 +1,5400 @@
+{
+  "summary": {
+    "13": {
+      "best": 441,
+      "distinct_sorted_lists": 6,
+      "distinct_distance_spectra": 5
+    },
+    "15": {
+      "best": 643,
+      "distinct_sorted_lists": 108,
+      "distinct_distance_spectra": 53
+    }
+  },
+  "books": [
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57450,
+        "14": 695,
+        "16": 105495,
+        "18": 455,
+        "20": 40926,
+        "22": 35,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "19ce1ffea704e0f2c6473f6a48ad557ffbb8c83037678a65b062a61bf4ea5265",
+      "paths": [
+        "race/core/best102.hex",
+        "race/core/shell102.hex",
+        "race/fringe/dot/terminal.hex",
+        "race/guided/inputs/symmetric642.hex",
+        "race/polish/aligned_dot_0.hex",
+        "race/records/core_sym_642.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57135,
+        "14": 755,
+        "16": 105595,
+        "18": 520,
+        "20": 40931,
+        "22": 65,
+        "24": 760
+      },
+      "canonical_sorted_hex_sha256": "b942952520f42479ac587c628c96f78bce593192550e8aecc0c0d4e1a61088f9",
+      "paths": [
+        "race/core/best114.hex",
+        "race/core/generic114.hex",
+        "race/core/shell114.hex",
+        "race/core/threefixed_mix114.hex",
+        "race/fringe/kick114/terminal.hex",
+        "race/guided/inputs/orbit114.hex",
+        "race/guided/runs/elite114.hex",
+        "race/polish/alternate114_seed.hex",
+        "race/records/core114_642.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522",
+      "paths": [
+        "race/core643/elite_holes.hex",
+        "race/core643/fixed_best.hex",
+        "race/core643/forced_holes.hex",
+        "race/core643/holes_best.hex",
+        "race/core643/rotation0.hex",
+        "race/fringe643/anchors/elite_0.hex",
+        "race/fringe643/anchors/terminal.hex",
+        "race/fringe643/direct/elite_0.hex",
+        "race/fringe643/direct/terminal.hex",
+        "race/fringe643/global/terminal.hex",
+        "race/fringe643/mixed/terminal.hex",
+        "race/fringe643/near/terminal.hex",
+        "race/fringe643/seed1/terminal.hex",
+        "race/fringe643/seed2/terminal.hex",
+        "race/guided643/elite.hex",
+        "race/guided643/mapped/public643_0.hex",
+        "race/guided643/public643.hex",
+        "race/orbits643/parents/p0000.hex",
+        "race/stone/stone_643.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "f7c8a5f60092e9d8a1caf857c57d9eded6d889d899f549fa8efeaeca5a2d428d",
+      "paths": [
+        "race/core643/rotation1.hex",
+        "race/guided643/implicit_full.hex",
+        "race/guided643/mapped/public643_1.hex",
+        "race/orbits643/parents/p0001.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "790c784cbbcf929d17792fc538093c295dfb7631339757290f7992500cec7c4e",
+      "paths": [
+        "race/core643/rotation2.hex",
+        "race/guided643/mapped/public643_2.hex",
+        "race/orbits643/parents/p0002.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "c1446a79d644ac9ed4fad3626c20ee0b80ce70128719a39a8031fbcb929d8497",
+      "paths": [
+        "race/core643/rotation3.hex",
+        "race/guided643/mapped/public643_3.hex",
+        "race/orbits643/parents/p0003.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "0a957fcf72e9a87a1bf0f0a6d66aa90118eb1b6fb56b79a1d9b42be59bd045e7",
+      "paths": [
+        "race/core643/rotation4.hex",
+        "race/guided643/mapped/public643_4.hex",
+        "race/orbits643/parents/p0004.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57424,
+        "14": 709,
+        "16": 105379,
+        "18": 501,
+        "20": 41026,
+        "22": 47,
+        "24": 674,
+        "26": 1
+      },
+      "canonical_sorted_hex_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576",
+      "paths": [
+        "race/fringe/first/terminal.hex",
+        "race/fringe/global/terminal.hex",
+        "race/fringe/kick/terminal.hex",
+        "race/fringe/mix/terminal.hex",
+        "race/guided/inputs/first642.hex",
+        "race/guided/runs/elite102.hex",
+        "race/polish/reference/structure/alternate_642.hex",
+        "structure/alternate_642.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 648,
+        "16": 105326,
+        "18": 503,
+        "20": 41140,
+        "22": 52,
+        "24": 656
+      },
+      "canonical_sorted_hex_sha256": "770599819bd7d6b58c405ad820ca3a697dfab7456f519f1631ee3f7c55a3dda9",
+      "paths": [
+        "race/fringe/gold/terminal.hex",
+        "race/records/gold_d3_642.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 441,
+      "checked_pairs": 97020,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 31944,
+        "14": 69,
+        "16": 50112,
+        "18": 31,
+        "20": 14776,
+        "22": 3,
+        "24": 85
+      },
+      "canonical_sorted_hex_sha256": "5d8ee426cb1daf3766a8d4aab965b71a25361b13adbeb6bda74b00a96f206d8f",
+      "paths": [
+        "race/fringe/w13/best_441.hex",
+        "race/fringe/w13/terminal.hex",
+        "race/fringe/w13_follow/terminal.hex",
+        "race/fringe/w13_global/terminal.hex",
+        "race/fringe/w13_seed_a/terminal.hex",
+        "race/fringe/w13_seed_b/terminal.hex",
+        "race/fringe/w13_seed_c/terminal.hex",
+        "race/records/fringe_w13_441.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 441,
+      "checked_pairs": 97020,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 31897,
+        "14": 73,
+        "16": 50139,
+        "18": 31,
+        "20": 14786,
+        "22": 3,
+        "24": 91
+      },
+      "canonical_sorted_hex_sha256": "62c4ddf5c6633f9dfded6c8855895fd60c8c782a5f97a17808a1049fd5841d99",
+      "paths": [
+        "race/fringe/w13_open_14_441.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 441,
+      "checked_pairs": 97020,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 31849,
+        "14": 93,
+        "16": 50137,
+        "18": 41,
+        "20": 14805,
+        "22": 4,
+        "24": 91
+      },
+      "canonical_sorted_hex_sha256": "eda56c81d2c874944e1d3c24efc9354e322f6d2173902a6cd2c91152489ecaef",
+      "paths": [
+        "race/fringe/w13_open_8_441.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 441,
+      "checked_pairs": 97020,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 31849,
+        "14": 93,
+        "16": 50137,
+        "18": 41,
+        "20": 14805,
+        "22": 4,
+        "24": 91
+      },
+      "canonical_sorted_hex_sha256": "a58b8baa16174340ef6c1426679ef6e0c8b4cdb36d493b4e41329bc17a08eae0",
+      "paths": [
+        "race/fringe/w13_open_all_441.hex",
+        "race/fringe/w13_open_complete_441.hex",
+        "race/fringe/w13_open_plus_441.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 441,
+      "checked_pairs": 97020,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 31892,
+        "14": 89,
+        "16": 50122,
+        "18": 37,
+        "20": 14786,
+        "22": 4,
+        "24": 90
+      },
+      "canonical_sorted_hex_sha256": "c20606bd7999e465ce83f1852e9443ecb0f87eb8571f4e3667a438531ad0a537",
+      "paths": [
+        "race/fringe/w13_open_core95_441.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 441,
+      "checked_pairs": 97020,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 31948,
+        "14": 68,
+        "16": 50108,
+        "18": 33,
+        "20": 14772,
+        "22": 3,
+        "24": 88
+      },
+      "canonical_sorted_hex_sha256": "4d2ffb54ecb14028d5021bb94e79e26561f4c893c3df29114086d91f3fc37bc5",
+      "paths": [
+        "race/fringe/w13_orbit_merge_441.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 688,
+        "16": 105675,
+        "18": 538,
+        "20": 41308,
+        "22": 76,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "c97736b7635b9e7059799a866cd7cb92242f15db6ade82539ef8675ac051665d",
+      "paths": [
+        "race/fringe643/anchors/elite_1.hex",
+        "race/fringe643/anchors2/elite_0.hex",
+        "race/fringe643/anchors2/terminal.hex",
+        "race/fringe643/direct/elite_1.hex",
+        "race/guided643/adaptive.hex",
+        "race/guided643/mapped/adaptive_0.hex",
+        "race/orbits643/alternatives/patch_48.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57230,
+        "14": 955,
+        "16": 105337,
+        "18": 843,
+        "20": 41213,
+        "22": 145,
+        "24": 680
+      },
+      "canonical_sorted_hex_sha256": "3dce215c81cfd33cceb34e955d7e9dd2cc9e7c2c06d8f42627ba4858a43ed3fa",
+      "paths": [
+        "race/fringe643/anchors/elite_10.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57312,
+        "14": 686,
+        "16": 105346,
+        "18": 523,
+        "20": 41151,
+        "22": 73,
+        "24": 670
+      },
+      "canonical_sorted_hex_sha256": "a7471e93a1c43607461261d1dde974ccb210c44148951f502b9e4dcfbcca487a",
+      "paths": [
+        "race/fringe643/anchors/elite_11.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57370,
+        "14": 711,
+        "16": 105669,
+        "18": 548,
+        "20": 41335,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "def6fc9f873a20a913c2a1914aebc3cc7ee2b50f772e31874fd31da25d43a1eb",
+      "paths": [
+        "race/fringe643/anchors/elite_12.hex",
+        "race/fringe643/anchors2/elite_28.hex",
+        "race/fringe643/direct/elite_8.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57243,
+        "14": 676,
+        "16": 105366,
+        "18": 540,
+        "20": 41180,
+        "22": 69,
+        "24": 687
+      },
+      "canonical_sorted_hex_sha256": "2819e45795d765f9017a992a9adda3d9e613b2221211bdae9fced15ec268690c",
+      "paths": [
+        "race/fringe643/anchors/elite_13.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57357,
+        "14": 715,
+        "16": 105684,
+        "18": 549,
+        "20": 41331,
+        "22": 77,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "e26c42dca691b10aca1736c42dfa5eb56440d2045c26242fde74a45eca19b15a",
+      "paths": [
+        "race/fringe643/anchors/elite_14.hex",
+        "race/fringe643/direct/elite_28.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57258,
+        "14": 838,
+        "16": 105517,
+        "18": 705,
+        "20": 41282,
+        "22": 113,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "78a7ee13e04d216418e7b99b13505d2cb2eddf06805f82572edbb6d191daa116",
+      "paths": [
+        "race/fringe643/anchors/elite_15.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57299,
+        "14": 719,
+        "16": 105691,
+        "18": 551,
+        "20": 41358,
+        "22": 76,
+        "24": 709
+      },
+      "canonical_sorted_hex_sha256": "42bfea83e251e24cff24816f9dae13b79cc272027905b6273c9ef90804654d6e",
+      "paths": [
+        "race/fringe643/anchors/elite_16.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 708,
+        "16": 105682,
+        "18": 547,
+        "20": 41333,
+        "22": 80,
+        "24": 689
+      },
+      "canonical_sorted_hex_sha256": "c0bdf036be6651ebc3056231c893a16854a83ac2ec3eed4d10aff555a1e2dcc0",
+      "paths": [
+        "race/fringe643/anchors/elite_17.hex",
+        "race/fringe643/anchors2/elite_14.hex",
+        "race/fringe643/direct/elite_42.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57311,
+        "14": 684,
+        "16": 105344,
+        "18": 542,
+        "20": 41134,
+        "22": 73,
+        "24": 673
+      },
+      "canonical_sorted_hex_sha256": "e65d1e5dacfe6e8d088be948ff2b5f1b3bb2ba07927c48513e7d039849ddb962",
+      "paths": [
+        "race/fringe643/anchors/elite_18.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57361,
+        "14": 712,
+        "16": 105682,
+        "18": 549,
+        "20": 41328,
+        "22": 80,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "1ec20c3f9bd6622a8ad64ab09e83b4c46a238d784568d99fd6d295dd291eb17d",
+      "paths": [
+        "race/fringe643/anchors/elite_19.hex",
+        "race/fringe643/anchors2/elite_12.hex",
+        "race/fringe643/direct/elite_45.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57335,
+        "14": 823,
+        "16": 105501,
+        "18": 689,
+        "20": 41266,
+        "22": 108,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "81c59861fab9b1920b015bf2f287c3d70049bf6485f86476b32bdb8514ecc3a7",
+      "paths": [
+        "race/fringe643/anchors/elite_2.hex",
+        "race/fringe643/anchors2/elite_36.hex",
+        "race/fringe643/direct/elite_16.hex",
+        "race/orbits643/alternatives/patch_47.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57300,
+        "14": 715,
+        "16": 105698,
+        "18": 552,
+        "20": 41354,
+        "22": 76,
+        "24": 708
+      },
+      "canonical_sorted_hex_sha256": "e2c14bee207092de1b8b938ae5ca8aff55dd1476a7b2190cf8f4320d0b3dd563",
+      "paths": [
+        "race/fringe643/anchors/elite_20.hex",
+        "race/fringe643/direct/elite_41.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57155,
+        "14": 763,
+        "16": 105681,
+        "18": 584,
+        "20": 41417,
+        "22": 83,
+        "24": 720
+      },
+      "canonical_sorted_hex_sha256": "c59beeb35cb44b3d8ba57b3376339a41c9afad0246e9cbe934a35478d54447f8",
+      "paths": [
+        "race/fringe643/anchors/elite_21.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57327,
+        "14": 825,
+        "16": 105511,
+        "18": 694,
+        "20": 41250,
+        "22": 113,
+        "24": 683
+      },
+      "canonical_sorted_hex_sha256": "e7d243e21ffe0f1a70827996c98adb85953a493ca1cbc90017c84e1e2d9b3b0b",
+      "paths": [
+        "race/fringe643/anchors/elite_22.hex",
+        "race/fringe643/direct/elite_22.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57260,
+        "14": 845,
+        "16": 105510,
+        "18": 698,
+        "20": 41294,
+        "22": 109,
+        "24": 687
+      },
+      "canonical_sorted_hex_sha256": "8baaa63b6077e99965ace205ad133fa097ce727a405e0e4960c624a8875bf168",
+      "paths": [
+        "race/fringe643/anchors/elite_23.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57376,
+        "14": 661,
+        "16": 105350,
+        "18": 504,
+        "20": 41134,
+        "22": 69,
+        "24": 667
+      },
+      "canonical_sorted_hex_sha256": "1426ba8a9dfc37a3cf550b98690b16086cce2d758ccb265881e202197336ae30",
+      "paths": [
+        "race/fringe643/anchors/elite_24.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57388,
+        "14": 657,
+        "16": 105330,
+        "18": 514,
+        "20": 41135,
+        "22": 70,
+        "24": 667
+      },
+      "canonical_sorted_hex_sha256": "7e218de966f42b9fffc84e2c6b0255f7ecf0b24c3c5ef99d259e99efb6df74e7",
+      "paths": [
+        "race/fringe643/anchors/elite_25.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57300,
+        "14": 720,
+        "16": 105680,
+        "18": 558,
+        "20": 41359,
+        "22": 76,
+        "24": 710
+      },
+      "canonical_sorted_hex_sha256": "c90e9d3779c95f037bca5962d0565e02d15d119b8eac279f15c9f91e1f923e7b",
+      "paths": [
+        "race/fringe643/anchors/elite_26.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57384,
+        "14": 645,
+        "16": 105366,
+        "18": 512,
+        "20": 41109,
+        "22": 74,
+        "24": 671
+      },
+      "canonical_sorted_hex_sha256": "1fffd54c8d7f7e607e110a2369fb81d386057762c231c6c6351206f3f8323c55",
+      "paths": [
+        "race/fringe643/anchors/elite_27.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57302,
+        "14": 724,
+        "16": 105679,
+        "18": 560,
+        "20": 41358,
+        "22": 79,
+        "24": 701
+      },
+      "canonical_sorted_hex_sha256": "2d001b83da67e125e604f26a950018e682c633056ae56a87e2cd9e24cec5edef",
+      "paths": [
+        "race/fringe643/anchors/elite_28.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57360,
+        "14": 711,
+        "16": 105684,
+        "18": 547,
+        "20": 41336,
+        "22": 77,
+        "24": 688
+      },
+      "canonical_sorted_hex_sha256": "8824e811f30935049f84fb09d0c7506594ea74734ed69b0f23e56f13b229578c",
+      "paths": [
+        "race/fringe643/anchors/elite_29.hex",
+        "race/fringe643/direct/elite_43.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57384,
+        "14": 660,
+        "16": 105333,
+        "18": 516,
+        "20": 41129,
+        "22": 70,
+        "24": 669
+      },
+      "canonical_sorted_hex_sha256": "4e025ebf979f37ff70a93d77edfbca6140b9caea290fcc93d9354b2737ef1839",
+      "paths": [
+        "race/fringe643/anchors/elite_3.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57293,
+        "14": 730,
+        "16": 105673,
+        "18": 562,
+        "20": 41359,
+        "22": 79,
+        "24": 707
+      },
+      "canonical_sorted_hex_sha256": "8c46c987a9b9ae715ba0204cda9f50948e9176a131e18a839d2fbd14220a0b14",
+      "paths": [
+        "race/fringe643/anchors/elite_30.hex",
+        "race/fringe643/direct/elite_29.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57279,
+        "14": 784,
+        "16": 105193,
+        "18": 664,
+        "20": 41063,
+        "22": 106,
+        "24": 672
+      },
+      "canonical_sorted_hex_sha256": "f6e6de506b7d6eed5c8bc44117b4b5543b544b0876067dc173bea23e4c05e2b7",
+      "paths": [
+        "race/fringe643/anchors/elite_31.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57197,
+        "14": 852,
+        "16": 105508,
+        "18": 720,
+        "20": 41305,
+        "22": 115,
+        "24": 706
+      },
+      "canonical_sorted_hex_sha256": "12e67dfb66f56fb32871d0a52b8941e9c6c2febc500058310f9772ae7d69b93f",
+      "paths": [
+        "race/fringe643/anchors/elite_32.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57151,
+        "14": 824,
+        "16": 105167,
+        "18": 694,
+        "20": 41132,
+        "22": 112,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "bfe2be2f8479cdc9e836232ad48e40a44546de45adf6a49ac61a22afc44136e5",
+      "paths": [
+        "race/fringe643/anchors/elite_33.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57367,
+        "14": 715,
+        "16": 105669,
+        "18": 550,
+        "20": 41330,
+        "22": 79,
+        "24": 693
+      },
+      "canonical_sorted_hex_sha256": "4da8a431eae919bbf89e655767c10a2dc758b57beb053e83842a41052e48d610",
+      "paths": [
+        "race/fringe643/anchors/elite_34.hex",
+        "race/fringe643/anchors2/elite_54.hex",
+        "race/fringe643/direct/elite_5.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57155,
+        "14": 810,
+        "16": 105178,
+        "18": 692,
+        "20": 41137,
+        "22": 109,
+        "24": 680
+      },
+      "canonical_sorted_hex_sha256": "e9a60726c03c18412d6027b414ed9069a75d1f84b6847997402f95f0d9561e74",
+      "paths": [
+        "race/fringe643/anchors/elite_35.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57384,
+        "14": 661,
+        "16": 105347,
+        "18": 515,
+        "20": 41120,
+        "22": 73,
+        "24": 661
+      },
+      "canonical_sorted_hex_sha256": "6a9d3b8a39b92cacb5036b8cc64587749a849f372cbadcb0d59d4bdb09b1298d",
+      "paths": [
+        "race/fringe643/anchors/elite_36.hex",
+        "race/fringe643/direct/elite_40.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57297,
+        "14": 726,
+        "16": 105674,
+        "18": 558,
+        "20": 41364,
+        "22": 79,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "1d5ca0908b43334ab1f6b7b64bb0817c02260a34551e05fcdb5994cc221c4c0b",
+      "paths": [
+        "race/fringe643/anchors/elite_37.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57159,
+        "14": 715,
+        "16": 105362,
+        "18": 556,
+        "20": 41196,
+        "22": 81,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "b346d582d6148132717eb26844cff269aeb211c8208f0459c5fc618cbe8a2ee5",
+      "paths": [
+        "race/fringe643/anchors/elite_38.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57367,
+        "14": 706,
+        "16": 105668,
+        "18": 556,
+        "20": 41338,
+        "22": 79,
+        "24": 689
+      },
+      "canonical_sorted_hex_sha256": "0e63aadd7ab0f507a3fc07df5ab24445e64a6b04c0c52a749ef4a58343d560cf",
+      "paths": [
+        "race/fringe643/anchors/elite_39.hex",
+        "race/fringe643/direct/elite_6.hex",
+        "race/guided643/original.hex",
+        "race/orbits643/alternatives/patch_49.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57380,
+        "14": 650,
+        "16": 105366,
+        "18": 514,
+        "20": 41104,
+        "22": 74,
+        "24": 673
+      },
+      "canonical_sorted_hex_sha256": "f2472f6bc104358004db65fd1c63c23d7be850ac6b83bc935e9b96695554ad1a",
+      "paths": [
+        "race/fringe643/anchors/elite_4.hex",
+        "race/fringe643/anchors2/elite_24.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57577,
+        "14": 605,
+        "16": 105329,
+        "18": 493,
+        "20": 41072,
+        "22": 47,
+        "24": 638
+      },
+      "canonical_sorted_hex_sha256": "7f4c7eaa413ca660bf56bd1352e280510b81a9bed4e5e8a1f13b8600216b6432",
+      "paths": [
+        "race/fringe643/anchors/elite_40.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57380,
+        "14": 654,
+        "16": 105357,
+        "18": 515,
+        "20": 41119,
+        "22": 72,
+        "24": 664
+      },
+      "canonical_sorted_hex_sha256": "8ebf176905ee15bbecee5f692162dedd0b854a81fe285f10b6e684e1d24598de",
+      "paths": [
+        "race/fringe643/anchors/elite_41.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 704,
+        "16": 105682,
+        "18": 551,
+        "20": 41335,
+        "22": 76,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "8da6d557c3943d9f8bdb68ba4283471350cdd44d3ad2044bb7e6cc910d3738ae",
+      "paths": [
+        "race/fringe643/anchors/elite_42.hex",
+        "race/fringe643/anchors2/elite_47.hex",
+        "race/fringe643/direct/elite_21.hex",
+        "race/orbits643/alternatives/patch_36.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57229,
+        "14": 741,
+        "16": 105684,
+        "18": 575,
+        "20": 41385,
+        "22": 80,
+        "24": 709
+      },
+      "canonical_sorted_hex_sha256": "69a95cd16e53a78c442920b32b84407d84abfae49805dace11f863c4bce0d896",
+      "paths": [
+        "race/fringe643/anchors/elite_43.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57227,
+        "14": 743,
+        "16": 105691,
+        "18": 571,
+        "20": 41374,
+        "22": 79,
+        "24": 718
+      },
+      "canonical_sorted_hex_sha256": "6fcd26be82b6726d13ce91dcddb11d36cd0e496c6b609bba9ca2619e267fd7be",
+      "paths": [
+        "race/fringe643/anchors/elite_44.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57361,
+        "14": 707,
+        "16": 105683,
+        "18": 553,
+        "20": 41330,
+        "22": 76,
+        "24": 693
+      },
+      "canonical_sorted_hex_sha256": "ccb4bab7fc2df7d5503f6249f4824920836a0f11451770da1a8fe6ec084f03e2",
+      "paths": [
+        "race/fringe643/anchors/elite_45.hex",
+        "race/fringe643/direct/elite_24.hex",
+        "race/orbits643/alternatives/patch_1.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57284,
+        "14": 781,
+        "16": 105181,
+        "18": 664,
+        "20": 41075,
+        "22": 110,
+        "24": 666
+      },
+      "canonical_sorted_hex_sha256": "b3bfd518a32c332d35397eeb4ac9698bd815f35d3b9566c05d752618e2b3bf36",
+      "paths": [
+        "race/fringe643/anchors/elite_46.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57288,
+        "14": 733,
+        "16": 105678,
+        "18": 567,
+        "20": 41360,
+        "22": 80,
+        "24": 697
+      },
+      "canonical_sorted_hex_sha256": "577e6c237dccf7cc8aa1ef74504894c06e98530f52295eeee63ec015012e9edf",
+      "paths": [
+        "race/fringe643/anchors/elite_47.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57185,
+        "14": 864,
+        "16": 105519,
+        "18": 713,
+        "20": 41315,
+        "22": 109,
+        "24": 698
+      },
+      "canonical_sorted_hex_sha256": "0e34e7ec8c8c8e669051247bb4b5f4239866a8f3acf0940bf2dd4e77efa37a09",
+      "paths": [
+        "race/fringe643/anchors/elite_48.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57321,
+        "14": 680,
+        "16": 105326,
+        "18": 523,
+        "20": 41162,
+        "22": 73,
+        "24": 676
+      },
+      "canonical_sorted_hex_sha256": "10e1720c7399cf26452bb57be50fe78f12776b6fbb32d2675cf054c222a39e27",
+      "paths": [
+        "race/fringe643/anchors/elite_49.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57330,
+        "14": 821,
+        "16": 105511,
+        "18": 692,
+        "20": 41255,
+        "22": 113,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "d2d04f35c88340b84bad01577d76fc2a70792863be34849788c61186b89bf7c8",
+      "paths": [
+        "race/fringe643/anchors/elite_5.hex",
+        "race/fringe643/direct/elite_36.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57284,
+        "14": 791,
+        "16": 105163,
+        "18": 666,
+        "20": 41082,
+        "22": 108,
+        "24": 667
+      },
+      "canonical_sorted_hex_sha256": "5ed6db9cc123a99aea67f48c9c2887385f00e3b4bcf8d88fd1d73cbeab07e5f0",
+      "paths": [
+        "race/fringe643/anchors/elite_50.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57215,
+        "14": 791,
+        "16": 105198,
+        "18": 681,
+        "20": 41088,
+        "22": 110,
+        "24": 678
+      },
+      "canonical_sorted_hex_sha256": "749e84aa99d5cab5e9988726f158234dc7e4e5093db27dededb8f07e57c7a4f2",
+      "paths": [
+        "race/fringe643/anchors/elite_51.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57296,
+        "14": 720,
+        "16": 105694,
+        "18": 556,
+        "20": 41351,
+        "22": 76,
+        "24": 710
+      },
+      "canonical_sorted_hex_sha256": "0a0dca801baa2c9b37eab5ca93910069cfce7cad868d8356c01378292f3f0066",
+      "paths": [
+        "race/fringe643/anchors/elite_52.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57578,
+        "14": 615,
+        "16": 105324,
+        "18": 492,
+        "20": 41070,
+        "22": 43,
+        "24": 639
+      },
+      "canonical_sorted_hex_sha256": "fea46670e84fdd5bb58c0789eadeedce9440b6831d88e5942bfe7a12f33db93b",
+      "paths": [
+        "race/fringe643/anchors/elite_53.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57198,
+        "14": 849,
+        "16": 105532,
+        "18": 695,
+        "20": 41310,
+        "22": 110,
+        "24": 709
+      },
+      "canonical_sorted_hex_sha256": "9adc13f5bb8d8696a88101bb2242cb02ea6839610f986cee9098a1c9f55fd22e",
+      "paths": [
+        "race/fringe643/anchors/elite_54.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57095,
+        "14": 981,
+        "16": 105351,
+        "18": 868,
+        "20": 41248,
+        "22": 151,
+        "24": 709
+      },
+      "canonical_sorted_hex_sha256": "82ca07127b5a3d8c45d96d53102f5b7b01db9919f93a3baaacb05ab1369bb59a",
+      "paths": [
+        "race/fringe643/anchors/elite_55.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57224,
+        "14": 748,
+        "16": 105687,
+        "18": 569,
+        "20": 41383,
+        "22": 83,
+        "24": 709
+      },
+      "canonical_sorted_hex_sha256": "618fc17feebb96aa4d74986638d6946f59015db17a68474875ee90b20dd8740b",
+      "paths": [
+        "race/fringe643/anchors/elite_6.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57121,
+        "14": 709,
+        "16": 105350,
+        "18": 565,
+        "20": 41235,
+        "22": 78,
+        "24": 703
+      },
+      "canonical_sorted_hex_sha256": "e54bc443306f54978f4016da6f606a5f6b57e28371b16ee0d9e3a120ea590c9f",
+      "paths": [
+        "race/fringe643/anchors/elite_7.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57433,
+        "14": 692,
+        "16": 105675,
+        "18": 540,
+        "20": 41303,
+        "22": 76,
+        "24": 684
+      },
+      "canonical_sorted_hex_sha256": "52baffabc9fc3f464fdcad5cab414256dc3b50c00011553e318d9b4b28e649f2",
+      "paths": [
+        "race/fringe643/anchors/elite_8.hex",
+        "race/fringe643/anchors2/elite_1.hex",
+        "race/fringe643/direct/elite_4.hex",
+        "race/orbits643/alternatives/patch_3.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 839,
+        "16": 105509,
+        "18": 701,
+        "20": 41293,
+        "22": 108,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "da347d8fdabb256fb9a0c693001217df62ea93ce8cfd017f8762ad41d0d6ced0",
+      "paths": [
+        "race/fringe643/anchors/elite_9.hex",
+        "race/fringe643/direct/elite_25.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57246,
+        "14": 707,
+        "16": 105335,
+        "18": 532,
+        "20": 41184,
+        "22": 78,
+        "24": 679
+      },
+      "canonical_sorted_hex_sha256": "8c9ae516b6a8181a68db4995e44c078ebbd4c701e52407d64707584e346bede7",
+      "paths": [
+        "race/fringe643/anchors2/elite_10.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 843,
+        "16": 105508,
+        "18": 698,
+        "20": 41292,
+        "22": 111,
+        "24": 688
+      },
+      "canonical_sorted_hex_sha256": "e1208c49b1c75e4146b4b038a639fb3d6461ed949fe733006b4ed550b79dfa11",
+      "paths": [
+        "race/fringe643/anchors2/elite_11.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57231,
+        "14": 957,
+        "16": 105334,
+        "18": 841,
+        "20": 41214,
+        "22": 145,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "0ec9b492ac77f96050ddd0a4463dcb3cfe89cc6d114f5e46c9b8d1908f31cac2",
+      "paths": [
+        "race/fringe643/anchors2/elite_13.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57382,
+        "14": 659,
+        "16": 105346,
+        "18": 516,
+        "20": 41122,
+        "22": 72,
+        "24": 664
+      },
+      "canonical_sorted_hex_sha256": "ccce56d2bdafdac041b9a67be39467316cd506ee2c73066dfd78b6e799fcb774",
+      "paths": [
+        "race/fringe643/anchors2/elite_15.hex",
+        "race/fringe643/direct/elite_15.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57318,
+        "14": 680,
+        "16": 105340,
+        "18": 530,
+        "20": 41146,
+        "22": 72,
+        "24": 675
+      },
+      "canonical_sorted_hex_sha256": "6d0f901459f16ccbd73f074b6cd6790c84f1b8015e0fb4de065eef6de3cef555",
+      "paths": [
+        "race/fringe643/anchors2/elite_16.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57499,
+        "14": 648,
+        "16": 105310,
+        "18": 508,
+        "20": 41105,
+        "22": 47,
+        "24": 644
+      },
+      "canonical_sorted_hex_sha256": "28ff85378bfbda72d557c716cb4d8b5b4e4d745a57a9e60744d0fca0f24e2c95",
+      "paths": [
+        "race/fringe643/anchors2/elite_17.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57408,
+        "14": 756,
+        "16": 105163,
+        "18": 652,
+        "20": 41057,
+        "22": 81,
+        "24": 644
+      },
+      "canonical_sorted_hex_sha256": "c7569bd4f5d43ffa8883466f1bb15a4de8be07af56e1d14490012071784d9ae5",
+      "paths": [
+        "race/fringe643/anchors2/elite_18.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57628,
+        "14": 614,
+        "16": 105312,
+        "18": 477,
+        "20": 41054,
+        "22": 41,
+        "24": 635
+      },
+      "canonical_sorted_hex_sha256": "97a603221d129aa751dd510bb65c8ae1d380da9591fa7585b6fcf410355b0a88",
+      "paths": [
+        "race/fringe643/anchors2/elite_19.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57295,
+        "14": 734,
+        "16": 105677,
+        "18": 557,
+        "20": 41363,
+        "22": 80,
+        "24": 697
+      },
+      "canonical_sorted_hex_sha256": "4d796cb02f3a1c46637eaa18d5c88a56dcf7254f7fb6e9f4fc89c39add1b1ac8",
+      "paths": [
+        "race/fringe643/anchors2/elite_2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57315,
+        "14": 686,
+        "16": 105343,
+        "18": 527,
+        "20": 41143,
+        "22": 75,
+        "24": 672
+      },
+      "canonical_sorted_hex_sha256": "2a851ede91553342f4f69b3371316958f3a16f8edac606252f0fc37650726be1",
+      "paths": [
+        "race/fringe643/anchors2/elite_20.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57383,
+        "14": 656,
+        "16": 105341,
+        "18": 507,
+        "20": 41138,
+        "22": 70,
+        "24": 666
+      },
+      "canonical_sorted_hex_sha256": "c64f4f71a059d9b5940fbe050a8d8d90b3695515d16ad879b3f2619fdf2f1e1e",
+      "paths": [
+        "race/fringe643/anchors2/elite_21.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57323,
+        "14": 686,
+        "16": 105330,
+        "18": 527,
+        "20": 41146,
+        "22": 74,
+        "24": 675
+      },
+      "canonical_sorted_hex_sha256": "dc4d29c61c3052efad0e2bfc10b7570416bee4d7454ca6f623ce45bf000d15df",
+      "paths": [
+        "race/fringe643/anchors2/elite_22.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57103,
+        "14": 948,
+        "16": 105016,
+        "18": 827,
+        "20": 41042,
+        "22": 144,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "93aca2053395629bf55d417e1d653be30d4bc604b9a7b82f2b586fef5eef5e51",
+      "paths": [
+        "race/fringe643/anchors2/elite_23.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57332,
+        "14": 827,
+        "16": 105501,
+        "18": 691,
+        "20": 41261,
+        "22": 108,
+        "24": 683
+      },
+      "canonical_sorted_hex_sha256": "76cc973386274c2e7a237cfcc49fd0482edf5ad79b155e42fb11d686ef08ff04",
+      "paths": [
+        "race/fringe643/anchors2/elite_25.hex",
+        "race/fringe643/direct/elite_17.hex",
+        "race/orbits643/alternatives/patch_43.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57568,
+        "14": 618,
+        "16": 105323,
+        "18": 498,
+        "20": 41069,
+        "22": 45,
+        "24": 640
+      },
+      "canonical_sorted_hex_sha256": "4636a09fc997bd1ac6631299e57cb6aea72afd1ea2405f604278a872925ff810",
+      "paths": [
+        "race/fringe643/anchors2/elite_26.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57285,
+        "14": 797,
+        "16": 105182,
+        "18": 654,
+        "20": 41065,
+        "22": 111,
+        "24": 667
+      },
+      "canonical_sorted_hex_sha256": "aa4c1f3faa9c619a0f2305cd49acccd967ca14b2e713429635ee244cd369c732",
+      "paths": [
+        "race/fringe643/anchors2/elite_27.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57252,
+        "14": 685,
+        "16": 105336,
+        "18": 544,
+        "20": 41187,
+        "22": 76,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "6951def74a006022171ee81be96cc7785fd166387cc18c000de341c2e1eb7e14",
+      "paths": [
+        "race/fringe643/anchors2/elite_29.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57562,
+        "14": 628,
+        "16": 105324,
+        "18": 497,
+        "20": 41066,
+        "22": 47,
+        "24": 637
+      },
+      "canonical_sorted_hex_sha256": "3ecfb55eafd1df4e31e22711e2c32f24ba9ea30974aec279852bc9f035de9545",
+      "paths": [
+        "race/fringe643/anchors2/elite_3.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57458,
+        "14": 756,
+        "16": 105167,
+        "18": 635,
+        "20": 41023,
+        "22": 86,
+        "24": 636
+      },
+      "canonical_sorted_hex_sha256": "5df34861517a66e649394aec98b67092bbb4e0b5e4b760129bd9aba42ef05094",
+      "paths": [
+        "race/fringe643/anchors2/elite_30.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57327,
+        "14": 671,
+        "16": 105322,
+        "18": 537,
+        "20": 41167,
+        "22": 71,
+        "24": 666
+      },
+      "canonical_sorted_hex_sha256": "08b32e9b796488ca9153211b106373560f564ab834e93b6d8d4fb7062f05f296",
+      "paths": [
+        "race/fringe643/anchors2/elite_31.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57287,
+        "14": 781,
+        "16": 105175,
+        "18": 664,
+        "20": 41085,
+        "22": 104,
+        "24": 665
+      },
+      "canonical_sorted_hex_sha256": "55a24c1689abd555f85c98f7777ebbcbd7768bf46fc141879ffa97b187572804",
+      "paths": [
+        "race/fringe643/anchors2/elite_32.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57322,
+        "14": 668,
+        "16": 105345,
+        "18": 530,
+        "20": 41142,
+        "22": 74,
+        "24": 680
+      },
+      "canonical_sorted_hex_sha256": "83b4d7530c31cf5521647416de7506772b9082782661c497a9901e6ab76261d5",
+      "paths": [
+        "race/fringe643/anchors2/elite_33.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57569,
+        "14": 623,
+        "16": 105319,
+        "18": 496,
+        "20": 41072,
+        "22": 50,
+        "24": 632
+      },
+      "canonical_sorted_hex_sha256": "dabfb95355b72af525014061a8a39ce30e2c3f5c07d61d66eaa3652914e82c07",
+      "paths": [
+        "race/fringe643/anchors2/elite_34.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57379,
+        "14": 671,
+        "16": 105343,
+        "18": 511,
+        "20": 41117,
+        "22": 72,
+        "24": 668
+      },
+      "canonical_sorted_hex_sha256": "897c0aa803fd5299d072e560f9a57cfc4aa1c26a507204fe517d1a0dc798e399",
+      "paths": [
+        "race/fringe643/anchors2/elite_35.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57569,
+        "14": 623,
+        "16": 105323,
+        "18": 493,
+        "20": 41073,
+        "22": 46,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "8119d0c00ce4aa3502177bb5c2ed94d196d0d5c8f7bc5c367db7b1f5e4fea8cb",
+      "paths": [
+        "race/fringe643/anchors2/elite_37.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57564,
+        "14": 618,
+        "16": 105320,
+        "18": 498,
+        "20": 41074,
+        "22": 47,
+        "24": 640
+      },
+      "canonical_sorted_hex_sha256": "758ef379308d74c24acea616ec057acd24eaffec4d5bf3765147084d5ea0aae4",
+      "paths": [
+        "race/fringe643/anchors2/elite_38.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57568,
+        "14": 629,
+        "16": 105308,
+        "18": 488,
+        "20": 41086,
+        "22": 43,
+        "24": 639
+      },
+      "canonical_sorted_hex_sha256": "faeb8acc6ca285bb8284ebcfac9d6c992b4d681225cc1bea21ec9b2208906dff",
+      "paths": [
+        "race/fringe643/anchors2/elite_39.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57567,
+        "14": 629,
+        "16": 105311,
+        "18": 500,
+        "20": 41066,
+        "22": 49,
+        "24": 639
+      },
+      "canonical_sorted_hex_sha256": "93a6095066477da72dcea11c86f072cd17cf77776904b8f3343112790c40d811",
+      "paths": [
+        "race/fringe643/anchors2/elite_4.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57329,
+        "14": 826,
+        "16": 105508,
+        "18": 692,
+        "20": 41250,
+        "22": 114,
+        "24": 684
+      },
+      "canonical_sorted_hex_sha256": "f7f8af3fc5fd1475bb1d49f0dc8d75a36bf5fbabfb080944b143cabe8b8579e3",
+      "paths": [
+        "race/fringe643/anchors2/elite_40.hex",
+        "race/fringe643/direct/elite_47.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57503,
+        "14": 625,
+        "16": 105324,
+        "18": 508,
+        "20": 41103,
+        "22": 47,
+        "24": 651
+      },
+      "canonical_sorted_hex_sha256": "133bae084e3e8c1638b4a58f1ee94abbaaab9a0f2cabdb9e8be64445a4c57569",
+      "paths": [
+        "race/fringe643/anchors2/elite_41.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57574,
+        "14": 611,
+        "16": 105334,
+        "18": 492,
+        "20": 41063,
+        "22": 49,
+        "24": 638
+      },
+      "canonical_sorted_hex_sha256": "8aa26bd2596a56afebe50a5685a6f661d4d1ccd7fdab5fa49ae9ac0e73ccec94",
+      "paths": [
+        "race/fringe643/anchors2/elite_42.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57566,
+        "14": 628,
+        "16": 105307,
+        "18": 488,
+        "20": 41093,
+        "22": 43,
+        "24": 636
+      },
+      "canonical_sorted_hex_sha256": "b4d237665dbc38448c8fcb33160c3b8d984c6e0d8f6d8266114e618bb405c1bf",
+      "paths": [
+        "race/fringe643/anchors2/elite_43.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57365,
+        "14": 673,
+        "16": 105366,
+        "18": 497,
+        "20": 41120,
+        "22": 71,
+        "24": 669
+      },
+      "canonical_sorted_hex_sha256": "8711bb916a70196e981b6910594f521bc72ca7c1e72d285b3d6078ea1378be64",
+      "paths": [
+        "race/fringe643/anchors2/elite_44.hex",
+        "race/fringe643/direct/elite_39.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57325,
+        "14": 664,
+        "16": 105339,
+        "18": 540,
+        "20": 41154,
+        "22": 72,
+        "24": 667
+      },
+      "canonical_sorted_hex_sha256": "0fb687d81bb4a7bdfd6884606a304af5046819ba09233b1aa710015b3e8c6f75",
+      "paths": [
+        "race/fringe643/anchors2/elite_45.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57569,
+        "14": 624,
+        "16": 105321,
+        "18": 492,
+        "20": 41070,
+        "22": 51,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "50aa712bc0d082e0ee13cd1b24f3b15a5da68a142d4cee1acdb1747e10e4adeb",
+      "paths": [
+        "race/fringe643/anchors2/elite_46.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57432,
+        "14": 664,
+        "16": 105319,
+        "18": 507,
+        "20": 41137,
+        "22": 54,
+        "24": 648
+      },
+      "canonical_sorted_hex_sha256": "327304363d08c1967d45fb37708bb9357997c7e3fbd3803e29632f72d3aef153",
+      "paths": [
+        "race/fringe643/anchors2/elite_48.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57261,
+        "14": 694,
+        "16": 105317,
+        "18": 537,
+        "20": 41195,
+        "22": 80,
+        "24": 677
+      },
+      "canonical_sorted_hex_sha256": "b92a2b7b1838cd59ad4e337789581259da4c0333af6388b275a3301dcc6c1839",
+      "paths": [
+        "race/fringe643/anchors2/elite_49.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57243,
+        "14": 695,
+        "16": 105347,
+        "18": 538,
+        "20": 41181,
+        "22": 78,
+        "24": 679
+      },
+      "canonical_sorted_hex_sha256": "2fc7a86fa473b200d78aa5de128a0339503c456b929f2e53b177286e371a570f",
+      "paths": [
+        "race/fringe643/anchors2/elite_5.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57320,
+        "14": 670,
+        "16": 105340,
+        "18": 526,
+        "20": 41162,
+        "22": 71,
+        "24": 672
+      },
+      "canonical_sorted_hex_sha256": "b867021f4939045b0c3a6f564e1724dd6471d203815c30be9c8fc69abad99da0",
+      "paths": [
+        "race/fringe643/anchors2/elite_50.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57111,
+        "14": 954,
+        "16": 105017,
+        "18": 817,
+        "20": 41048,
+        "22": 145,
+        "24": 669
+      },
+      "canonical_sorted_hex_sha256": "207cb601d5fdc37c3a039fc1e3eec0802bb8478d50f1bfd6710893e42521ba75",
+      "paths": [
+        "race/fringe643/anchors2/elite_51.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57378,
+        "14": 666,
+        "16": 105346,
+        "18": 507,
+        "20": 41125,
+        "22": 73,
+        "24": 666
+      },
+      "canonical_sorted_hex_sha256": "e68d3107b4a4ecc36a05c4c7c3ecda2e10b502943a0b3bcc61cb186a3e773ccf",
+      "paths": [
+        "race/fringe643/anchors2/elite_52.hex",
+        "race/fringe643/direct/elite_7.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57312,
+        "14": 693,
+        "16": 105344,
+        "18": 520,
+        "20": 41144,
+        "22": 74,
+        "24": 674
+      },
+      "canonical_sorted_hex_sha256": "c03ece35e87313307807015823ae5348544db3cfcbda571198310062bfdbaa65",
+      "paths": [
+        "race/fringe643/anchors2/elite_53.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57265,
+        "14": 843,
+        "16": 105505,
+        "18": 702,
+        "20": 41282,
+        "22": 116,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "3fab4ebd1153ab5768925200194cbca80ec3e19256051abecb4056db093e2334",
+      "paths": [
+        "race/fringe643/anchors2/elite_55.hex",
+        "race/fringe643/direct/elite_3.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57332,
+        "14": 822,
+        "16": 105508,
+        "18": 690,
+        "20": 41255,
+        "22": 114,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "10f51781e1249642dcfde3ccfb78ecf27cff4252b13244366404a9b1a4b43ab4",
+      "paths": [
+        "race/fringe643/anchors2/elite_56.hex",
+        "race/fringe643/direct/elite_37.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57308,
+        "14": 667,
+        "16": 105376,
+        "18": 520,
+        "20": 41138,
+        "22": 75,
+        "24": 677
+      },
+      "canonical_sorted_hex_sha256": "cf95aec44ed01f6384559111599af3e51f3c5ff7d7d63e0a781073f7c01ad721",
+      "paths": [
+        "race/fringe643/anchors2/elite_57.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57331,
+        "14": 667,
+        "16": 105332,
+        "18": 533,
+        "20": 41157,
+        "22": 72,
+        "24": 669
+      },
+      "canonical_sorted_hex_sha256": "30db7156985b30593d7bc0131b5cbee8b2a6c7a91451a677da6fe15a6ae1e293",
+      "paths": [
+        "race/fringe643/anchors2/elite_6.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57319,
+        "14": 676,
+        "16": 105327,
+        "18": 523,
+        "20": 41169,
+        "22": 75,
+        "24": 672
+      },
+      "canonical_sorted_hex_sha256": "8fcf86c4af10cd778e3642f3c32848d8033dd4a4b94abc5abf9ed0cadf8a259d",
+      "paths": [
+        "race/fringe643/anchors2/elite_7.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57280,
+        "14": 795,
+        "16": 105180,
+        "18": 665,
+        "20": 41069,
+        "22": 111,
+        "24": 661
+      },
+      "canonical_sorted_hex_sha256": "f55f3f1c4f505080f60973ba481b38a73e45f16272224a5d76f104306625ab78",
+      "paths": [
+        "race/fringe643/anchors2/elite_8.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57561,
+        "14": 621,
+        "16": 105330,
+        "18": 494,
+        "20": 41064,
+        "22": 52,
+        "24": 639
+      },
+      "canonical_sorted_hex_sha256": "8c3e22f76fb62c30e05bbd15d7e8940dd728fe81103c77c4e6f1a82c60913d3b",
+      "paths": [
+        "race/fringe643/anchors2/elite_9.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57175,
+        "14": 710,
+        "16": 105363,
+        "18": 553,
+        "20": 41187,
+        "22": 78,
+        "24": 695
+      },
+      "canonical_sorted_hex_sha256": "74089d16e31df913f69319523493b072123004aa0a538fb9f47a82d043fb8666",
+      "paths": [
+        "race/fringe643/direct/elite_10.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57284,
+        "14": 770,
+        "16": 105208,
+        "18": 662,
+        "20": 41056,
+        "22": 109,
+        "24": 672
+      },
+      "canonical_sorted_hex_sha256": "75f8e30fca93ee264d3ce975015f75e4569715b75863b654e67f881aa213ef0f",
+      "paths": [
+        "race/fringe643/direct/elite_11.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57044,
+        "14": 951,
+        "16": 105014,
+        "18": 841,
+        "20": 41090,
+        "22": 146,
+        "24": 675
+      },
+      "canonical_sorted_hex_sha256": "3ad86ee62e7a1c38850ca5193df8adf0db493e98ef1148dac4742a178021d24c",
+      "paths": [
+        "race/fringe643/direct/elite_12.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57384,
+        "14": 647,
+        "16": 105363,
+        "18": 507,
+        "20": 41119,
+        "22": 72,
+        "24": 669
+      },
+      "canonical_sorted_hex_sha256": "5336b5ba15cb55b741e3a6279979cfbf100c4b483d00951d1314a6c840ad477b",
+      "paths": [
+        "race/fringe643/direct/elite_13.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57323,
+        "14": 678,
+        "16": 105330,
+        "18": 525,
+        "20": 41158,
+        "22": 73,
+        "24": 674
+      },
+      "canonical_sorted_hex_sha256": "174a3615766250e0bd76d8c91cf26a211be3cfc7af820efda0e0f38eec0e1f74",
+      "paths": [
+        "race/fringe643/direct/elite_14.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57116,
+        "14": 706,
+        "16": 105370,
+        "18": 553,
+        "20": 41228,
+        "22": 78,
+        "24": 710
+      },
+      "canonical_sorted_hex_sha256": "9fb70eb9d00cbc6b60ca9dd3be9e5c81445ee37957b9ba7050a7d8c5e67189d0",
+      "paths": [
+        "race/fringe643/direct/elite_18.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57227,
+        "14": 959,
+        "16": 105337,
+        "18": 845,
+        "20": 41208,
+        "22": 145,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "74cd3c14016cb9fb0f707ee7dd83970df558d3ea60ca526d766ae3c0017ec86d",
+      "paths": [
+        "race/fringe643/direct/elite_19.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 56956,
+        "14": 764,
+        "16": 105377,
+        "18": 580,
+        "20": 41280,
+        "22": 80,
+        "24": 724
+      },
+      "canonical_sorted_hex_sha256": "969684a26fb63feb4f1d7f51668c54a6f73855a63d956827d398f7032c386931",
+      "paths": [
+        "race/fringe643/direct/elite_2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57252,
+        "14": 684,
+        "16": 105350,
+        "18": 535,
+        "20": 41185,
+        "22": 74,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "8de8afffbbbff6deff9c71c53ee0e66bc39dbf90ca8f33d39fcd46fcb23243f2",
+      "paths": [
+        "race/fringe643/direct/elite_20.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57220,
+        "14": 757,
+        "16": 105663,
+        "18": 576,
+        "20": 41392,
+        "22": 80,
+        "24": 715
+      },
+      "canonical_sorted_hex_sha256": "ac78feecffed613f7cde67b16a148fcbf57b5322988b1b355c1b5131960b0cb9",
+      "paths": [
+        "race/fringe643/direct/elite_23.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57381,
+        "14": 669,
+        "16": 105347,
+        "18": 505,
+        "20": 41122,
+        "22": 72,
+        "24": 665
+      },
+      "canonical_sorted_hex_sha256": "269221944353658c18e2b086b8387f8d8929853633fd00bb8d2360b27f900232",
+      "paths": [
+        "race/fringe643/direct/elite_26.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57076,
+        "14": 845,
+        "16": 105182,
+        "18": 692,
+        "20": 41170,
+        "22": 108,
+        "24": 688
+      },
+      "canonical_sorted_hex_sha256": "33291a7aeb1e5bd93702cb3809153d6c31f091079e3e423f1d460cb6e047d21b",
+      "paths": [
+        "race/fringe643/direct/elite_27.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57260,
+        "14": 842,
+        "16": 105510,
+        "18": 703,
+        "20": 41288,
+        "22": 108,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "a673b0e178dc76aeb59b7bc55f6698a82b27d2862d118dd865f6f73f73ac1754",
+      "paths": [
+        "race/fringe643/direct/elite_30.hex",
+        "race/orbits643/alternatives/patch_50.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57385,
+        "14": 657,
+        "16": 105344,
+        "18": 510,
+        "20": 41126,
+        "22": 70,
+        "24": 669
+      },
+      "canonical_sorted_hex_sha256": "b3e84fbe838a5c09c9bd3e990566482bd29cfdd54fcbcf9c4445d8a98e828db2",
+      "paths": [
+        "race/fringe643/direct/elite_31.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57375,
+        "14": 667,
+        "16": 105350,
+        "18": 507,
+        "20": 41121,
+        "22": 70,
+        "24": 671
+      },
+      "canonical_sorted_hex_sha256": "b6cc012abd18327f5a2a1144140e27e46217c1a660ed7a1e7dca0b0f8704f76e",
+      "paths": [
+        "race/fringe643/direct/elite_32.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57073,
+        "14": 859,
+        "16": 105178,
+        "18": 683,
+        "20": 41168,
+        "22": 114,
+        "24": 686
+      },
+      "canonical_sorted_hex_sha256": "b56404b6ab8a3230bcd759b421462700607ce74ca37e676e45c9781c78553128",
+      "paths": [
+        "race/fringe643/direct/elite_33.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57128,
+        "14": 1087,
+        "16": 105170,
+        "18": 995,
+        "20": 41161,
+        "22": 182,
+        "24": 680
+      },
+      "canonical_sorted_hex_sha256": "5658e336898a91a62c520b7d3d8954da19a62e9475028b155b67e88591feb239",
+      "paths": [
+        "race/fringe643/direct/elite_34.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57309,
+        "14": 676,
+        "16": 105357,
+        "18": 526,
+        "20": 41140,
+        "22": 77,
+        "24": 676
+      },
+      "canonical_sorted_hex_sha256": "07d518668d3348b3eace2ce5867562799c76712f23ddcd7e7144a82ee8e19605",
+      "paths": [
+        "race/fringe643/direct/elite_35.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57385,
+        "14": 663,
+        "16": 105340,
+        "18": 513,
+        "20": 41120,
+        "22": 72,
+        "24": 668
+      },
+      "canonical_sorted_hex_sha256": "27d263ca7d8362bb740631695a02cd301259be761e881062618d875b2a246b33",
+      "paths": [
+        "race/fringe643/direct/elite_38.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57313,
+        "14": 680,
+        "16": 105357,
+        "18": 520,
+        "20": 41136,
+        "22": 77,
+        "24": 678
+      },
+      "canonical_sorted_hex_sha256": "44166e9dcf0106c7a0b665061d42f214909ad1375adaff6156a579ef6a016c1a",
+      "paths": [
+        "race/fringe643/direct/elite_44.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57386,
+        "14": 650,
+        "16": 105348,
+        "18": 516,
+        "20": 41121,
+        "22": 72,
+        "24": 668
+      },
+      "canonical_sorted_hex_sha256": "a6c9d3a01d14293b531124f190226ed40e5360df9d30d3f4e877fad87660c406",
+      "paths": [
+        "race/fringe643/direct/elite_46.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57388,
+        "14": 647,
+        "16": 105348,
+        "18": 514,
+        "20": 41126,
+        "22": 72,
+        "24": 666
+      },
+      "canonical_sorted_hex_sha256": "3a1ea10a29bd81c3ae69bae70437f673c1d643932b20ec4f6007fbd682a2d4c4",
+      "paths": [
+        "race/fringe643/direct/elite_48.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57235,
+        "14": 703,
+        "16": 105348,
+        "18": 539,
+        "20": 41179,
+        "22": 76,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "8c998da8883adfb2c6961dada39a22a224356386e21ddc7693d5f6949874fef0",
+      "paths": [
+        "race/fringe643/direct/elite_49.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57253,
+        "14": 850,
+        "16": 105516,
+        "18": 701,
+        "20": 41278,
+        "22": 115,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "7ac20a0c6794f7a050c0a9d95b83e8b10116b1352959b384fb3600fd89fa04e5",
+      "paths": [
+        "race/fringe643/direct/elite_50.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57153,
+        "14": 974,
+        "16": 105350,
+        "18": 859,
+        "20": 41224,
+        "22": 151,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "5e7de86a4d8fb7e53eacb2f36ce96eb4e557ffd818345c4a9350b4118e8102fa",
+      "paths": [
+        "race/fringe643/direct/elite_51.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57039,
+        "14": 948,
+        "16": 105026,
+        "18": 844,
+        "20": 41069,
+        "22": 150,
+        "24": 685
+      },
+      "canonical_sorted_hex_sha256": "3bff76f8f5bc29599b22c574ee134f8cd0960f0f884fc0a0dbf035203017a413",
+      "paths": [
+        "race/fringe643/direct/elite_52.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57148,
+        "14": 824,
+        "16": 105185,
+        "18": 673,
+        "20": 41146,
+        "22": 103,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "961396673be16597edc70f09fad0bfa861811bb1c1ae57afb89a4d272139c02d",
+      "paths": [
+        "race/fringe643/direct/elite_53.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57305,
+        "14": 717,
+        "16": 105674,
+        "18": 561,
+        "20": 41363,
+        "22": 78,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "4a703c5416f82799645a56df254cf1c71eb6c5245c47d91a96487c8d061d69fa",
+      "paths": [
+        "race/fringe643/direct/elite_9.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57619,
+        "14": 622,
+        "16": 105309,
+        "18": 475,
+        "20": 41061,
+        "22": 41,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "da95629eb7e2a284cdf9da2690e67d76fc3abe23e9afddd8b5cbb8b5267f1fdc",
+      "paths": [
+        "race/geometry/probes/d3_follow.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57507,
+        "14": 643,
+        "16": 105303,
+        "18": 489,
+        "20": 41120,
+        "22": 51,
+        "24": 648
+      },
+      "canonical_sorted_hex_sha256": "e4d0f815508964187ce0f0effe3899504073e627380386fea3178a0133130ab9",
+      "paths": [
+        "race/geometry/probes/d3_wide.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "678b25f9d0ee98b09a52624425175d72365e198d935b7c9a332385a5c13bd684",
+      "paths": [
+        "race/geometry/stone/cross_best.hex",
+        "race/geometry/stone/stone_map1.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "6b91e06978e083886029b08ca5281e05cd78653bbdf45f21fdbc5f625d215be5",
+      "paths": [
+        "race/geometry/stone/mix/terminal.hex",
+        "race/geometry/stone/stone_map0.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57433,
+        "14": 692,
+        "16": 105675,
+        "18": 540,
+        "20": 41303,
+        "22": 76,
+        "24": 684
+      },
+      "canonical_sorted_hex_sha256": "def90bc0d952bc5192c49f0bf8e937362301209988498ced088fab0edf46e5cb",
+      "paths": [
+        "race/geometry/stone/sister_core_00.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "6c70265bc63dd161eccb4f4cb386b6d3269e624b7f2c9e249014fb55f60879f0",
+      "paths": [
+        "race/geometry/stone/stone_map2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "a73e08ee89138775fbf768bc236e59753d6d0f238bae01ffc76e5153bc1e867f",
+      "paths": [
+        "race/geometry/stone/stone_map3.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 710,
+        "16": 105668,
+        "18": 558,
+        "20": 41333,
+        "22": 79,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "63483003d729b2e9d203c0602a04e258cead062fdcd4f8f961f4f86685ed51c1",
+      "paths": [
+        "race/geometry/stone/stone_map4.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57330,
+        "14": 739,
+        "16": 105398,
+        "18": 515,
+        "20": 41046,
+        "22": 47,
+        "24": 686
+      },
+      "canonical_sorted_hex_sha256": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad",
+      "paths": [
+        "race/guided/inputs/second642.hex",
+        "race/guided/runs/relink1.hex",
+        "race/polish/reference/structure/wide_642.hex",
+        "structure/wide_642.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57252,
+        "14": 764,
+        "16": 105392,
+        "18": 528,
+        "20": 41086,
+        "22": 47,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "650213cf485b22abce6ed3436d369141879f1f21d80734422eb77ac9c6968c20",
+      "paths": [
+        "race/guided/runs/aug102.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57131,
+        "14": 762,
+        "16": 105563,
+        "18": 538,
+        "20": 40946,
+        "22": 65,
+        "24": 756
+      },
+      "canonical_sorted_hex_sha256": "ee5512a601b490fe9627715b6efebd689c19453f8c128c600614f291bd8c5131",
+      "paths": [
+        "race/guided/runs/aug114.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57343,
+        "14": 738,
+        "16": 105369,
+        "18": 522,
+        "20": 41063,
+        "22": 44,
+        "24": 681,
+        "26": 1
+      },
+      "canonical_sorted_hex_sha256": "5c8f73bc6fa168a9c701333155caa8814139c7fa7d9d68d5ed997ab33f5814f8",
+      "paths": [
+        "race/guided/runs/base1.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57335,
+        "14": 729,
+        "16": 105404,
+        "18": 522,
+        "20": 41039,
+        "22": 48,
+        "24": 683,
+        "26": 1
+      },
+      "canonical_sorted_hex_sha256": "72a26abbd2ce553391b69d49df9aceb75d2238a2532b0a207b4641662ec931a7",
+      "paths": [
+        "race/guided/runs/base2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57133,
+        "14": 753,
+        "16": 105577,
+        "18": 539,
+        "20": 40938,
+        "22": 64,
+        "24": 757
+      },
+      "canonical_sorted_hex_sha256": "e9cf18cd8661ff06b945fc2fd9954607bf5adb843f7716d68bc568b93aeeaf51",
+      "paths": [
+        "race/guided/runs/otherorbit.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57135,
+        "14": 745,
+        "16": 105589,
+        "18": 542,
+        "20": 40929,
+        "22": 63,
+        "24": 758
+      },
+      "canonical_sorted_hex_sha256": "f858aa127c4d7dd7f91b6bf3c98f5c863645dd1e36737a66e66e53bab028d065",
+      "paths": [
+        "race/guided/runs/otherrelink.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57132,
+        "14": 758,
+        "16": 105580,
+        "18": 529,
+        "20": 40939,
+        "22": 65,
+        "24": 758
+      },
+      "canonical_sorted_hex_sha256": "ee13ab5c55a05bfbdb169bf529d458768f86da6f0b57ec2d40b6ab268749533e",
+      "paths": [
+        "race/guided/runs/otherwalk.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "3232f02aab0e534b52a402ae4fec6d52171d59296a3274a411c2fe9e629a0028",
+      "paths": [
+        "race/guided/runs/relink2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57448,
+        "14": 700,
+        "16": 105487,
+        "18": 455,
+        "20": 40929,
+        "22": 37,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "e9969cfc4b81139c307e1f059b05baf483042e220fefc3dc40cc1c2405f7c35c",
+      "paths": [
+        "race/guided/runs/symmetric1.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "bc53aea412157365652ee11dc2514cefb3bd7a232ae97ea18b77e6a10828b270",
+      "paths": [
+        "race/guided/runs/symmetricwalk.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57415,
+        "14": 714,
+        "16": 105382,
+        "18": 505,
+        "20": 41021,
+        "22": 47,
+        "24": 676,
+        "26": 1
+      },
+      "canonical_sorted_hex_sha256": "5e1b9288fce4e92713db498fb10d53d440d10d5623682e2b4f05f10998450533",
+      "paths": [
+        "race/guided/runs/walk1.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57256,
+        "14": 756,
+        "16": 105402,
+        "18": 529,
+        "20": 41077,
+        "22": 49,
+        "24": 691,
+        "26": 1
+      },
+      "canonical_sorted_hex_sha256": "9fe2a96d45f27cca75e4a34913227733201d51d3a894a33b263bd2ca10cad645",
+      "paths": [
+        "race/guided/runs/walk2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57285,
+        "14": 730,
+        "16": 105692,
+        "18": 563,
+        "20": 41357,
+        "22": 77,
+        "24": 699
+      },
+      "canonical_sorted_hex_sha256": "2ded3d310bff19873e3fab3e6223519f9b72e2463a98d1a5b04273239d4d80e2",
+      "paths": [
+        "race/guided643/augment.hex",
+        "race/guided643/mapped/augment_0.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57230,
+        "14": 958,
+        "16": 105341,
+        "18": 831,
+        "20": 41225,
+        "22": 137,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "ee92b2781ce78d744aa440fc95fda4fef1214a739fcac39b51c7a0cbd6c4bde0",
+      "paths": [
+        "race/guided643/coupled_643.hex",
+        "race/guided643/coupled_switch.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57039,
+        "14": 959,
+        "16": 105006,
+        "18": 837,
+        "20": 41098,
+        "22": 139,
+        "24": 683
+      },
+      "canonical_sorted_hex_sha256": "5e3c4a364e49b04630f7f4341562a7ee251401d75d120071d96161a4c9402220",
+      "paths": [
+        "race/guided643/coupled_pivot.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 688,
+        "16": 105675,
+        "18": 538,
+        "20": 41308,
+        "22": 76,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "fb769928b9148cbb283e5d716414985957adf6cf3a0add8fc89fe6358c380786",
+      "paths": [
+        "race/guided643/implicit.hex",
+        "race/guided643/mapped/adaptive_1.hex",
+        "race/orbits643/alternatives/patch_34.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 688,
+        "16": 105675,
+        "18": 538,
+        "20": 41308,
+        "22": 76,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "14da4d5ca84932bf853db2d79fc5afc08c36e8ef12f9ea0043000e2742096787",
+      "paths": [
+        "race/guided643/mapped/adaptive_2.hex",
+        "race/orbits643/alternatives/patch_12.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 688,
+        "16": 105675,
+        "18": 538,
+        "20": 41308,
+        "22": 76,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "ad47089583bb1704771e0e67472586bb4def53c61ba758cd18660baaeaf294ca",
+      "paths": [
+        "race/guided643/mapped/adaptive_3.hex",
+        "race/orbits643/alternatives/patch_13.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 688,
+        "16": 105675,
+        "18": 538,
+        "20": 41308,
+        "22": 76,
+        "24": 682
+      },
+      "canonical_sorted_hex_sha256": "1c6361d2c601b2563f88a3792d2a3c88a18b4f6ff523d7277ec50033a88eec62",
+      "paths": [
+        "race/guided643/mapped/adaptive_4.hex",
+        "race/orbits643/alternatives/patch_23.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57285,
+        "14": 730,
+        "16": 105692,
+        "18": 563,
+        "20": 41357,
+        "22": 77,
+        "24": 699
+      },
+      "canonical_sorted_hex_sha256": "b5a1b0dcb8992454cf1205c379367bb01071040341790e13e58725bfc9506f03",
+      "paths": [
+        "race/guided643/mapped/augment_1.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57285,
+        "14": 730,
+        "16": 105692,
+        "18": 563,
+        "20": 41357,
+        "22": 77,
+        "24": 699
+      },
+      "canonical_sorted_hex_sha256": "d942fb6e2639a3d4b01f54ee042a28205086680b58e19ea597f26b9606a129a8",
+      "paths": [
+        "race/guided643/mapped/augment_2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57285,
+        "14": 730,
+        "16": 105692,
+        "18": 563,
+        "20": 41357,
+        "22": 77,
+        "24": 699
+      },
+      "canonical_sorted_hex_sha256": "1c3405c7c4c8016757387a14e360e777dc96b36429cdd7135f751ae5098eceda",
+      "paths": [
+        "race/guided643/mapped/augment_3.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57285,
+        "14": 730,
+        "16": 105692,
+        "18": 563,
+        "20": 41357,
+        "22": 77,
+        "24": 699
+      },
+      "canonical_sorted_hex_sha256": "8bd65965a19b033849d0d84cc1a4d99e21826328edcf64b12a762c278bb6e865",
+      "paths": [
+        "race/guided643/mapped/augment_4.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57318,
+        "14": 849,
+        "16": 105207,
+        "18": 649,
+        "20": 40982,
+        "22": 83,
+        "24": 672,
+        "26": 1
+      },
+      "canonical_sorted_hex_sha256": "b0bd9fb4b2bbc52f6b38c8f94cc6aa11f8939ad6b873d68431b9762db941c6a4",
+      "paths": [
+        "race/guided_next/core102_pivot.hex",
+        "race/guided_next/core102_switch.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57222,
+        "14": 965,
+        "16": 105059,
+        "18": 793,
+        "20": 40934,
+        "22": 114,
+        "24": 673,
+        "26": 1
+      },
+      "canonical_sorted_hex_sha256": "06c842fc93366432da9fbaef2b1b907e949b54ad8da5864fbd78b99397149b9a",
+      "paths": [
+        "race/guided_next/coupled102_pivot.hex",
+        "race/guided_next/coupled102_switch.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57028,
+        "14": 1179,
+        "16": 104664,
+        "18": 1083,
+        "20": 40969,
+        "22": 184,
+        "24": 654
+      },
+      "canonical_sorted_hex_sha256": "23770c7bb47d15d1f73a81910b630858fed0d26c0b781ceedf3f4dd4988f52da",
+      "paths": [
+        "race/guided_next/coupled_d3_pivot.hex",
+        "race/guided_next/coupled_d3_switch.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57450,
+        "14": 695,
+        "16": 105495,
+        "18": 455,
+        "20": 40926,
+        "22": 35,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "250cc3d4123357526788a4f689acf9ffcee8dc236167569dab853ff00c7a5797",
+      "paths": [
+        "race/orbits/alternate/control_642.hex",
+        "race/orbits/coset2/equal_4.hex",
+        "race/orbits/dot_w15.hex",
+        "race/orbits/nearby/plateau_2.hex",
+        "race/orbits/walk2/plateau_1.hex",
+        "race/polish/orbit_reopen_a.hex",
+        "race/polish/screenshot_642.hex",
+        "race/polish/shell_a.hex",
+        "race/polish/shot_trades.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57448,
+        "14": 700,
+        "16": 105487,
+        "18": 455,
+        "20": 40929,
+        "22": 37,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "544a4828dc3f46b6ec222ce9aaaa01291ccdb0f933a3be8a0a0289813d2cf49b",
+      "paths": [
+        "race/orbits/coset2/equal_1.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "5c08b7e69980d2058df24bc28fd764f2f60b87f0caba2a9b216a376d390fcc67",
+      "paths": [
+        "race/orbits/coset2/equal_10.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "a97c25ece06d8821a6f4d8c82676945931e0592faebf1b2f51640ef58eab3534",
+      "paths": [
+        "race/orbits/coset2/equal_11.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "b8e61f2d8448486193e645bcc08260aea9a6791d48adcb65b88ddbd1b3fdb712",
+      "paths": [
+        "race/orbits/coset2/equal_2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57448,
+        "14": 700,
+        "16": 105487,
+        "18": 455,
+        "20": 40929,
+        "22": 37,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "bbe0c4b8a92ebc0b90255a5e6a8b3908cc1e0707837e18a6cd78a1f70b96d4ed",
+      "paths": [
+        "race/orbits/coset2/equal_3.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "aa3c5219a2d8a8a20683f9e30a9a4ca51efd228a6ef4c98b8d8826f510770741",
+      "paths": [
+        "race/orbits/coset2/equal_5.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57448,
+        "14": 700,
+        "16": 105487,
+        "18": 455,
+        "20": 40929,
+        "22": 37,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "29960c334f1ea2a27a6bef1a8b6afc1bbef1fb5b1206bd2ec518b4d89f8eded8",
+      "paths": [
+        "race/orbits/coset2/equal_6.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57448,
+        "14": 700,
+        "16": 105487,
+        "18": 455,
+        "20": 40929,
+        "22": 37,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "6f1135ff44ebdc8c282904e885c509e58fbe39c4ccf2a36c689ac5d5bcd6944c",
+      "paths": [
+        "race/orbits/coset2/equal_7.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "7cac7cc2fa96f1b8bafd0eb0671e6645243138fa710fbab37f82d34fdce61240",
+      "paths": [
+        "race/orbits/coset2/equal_8.hex",
+        "race/polish/baseline_first.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57448,
+        "14": 700,
+        "16": 105487,
+        "18": 455,
+        "20": 40929,
+        "22": 37,
+        "24": 705
+      },
+      "canonical_sorted_hex_sha256": "499db288dd848490913f43826b97df8baa7d80fb768153d2dcf445898b7408c4",
+      "paths": [
+        "race/orbits/coset2/equal_9.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 440,
+      "checked_pairs": 96580,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 32110,
+        "14": 55,
+        "16": 49735,
+        "18": 25,
+        "20": 14585,
+        "24": 70
+      },
+      "canonical_sorted_hex_sha256": "b407eec234e6ea948c7581f493a997a7cf3ab8221a1ee4033b670758c5a6b99b",
+      "paths": [
+        "race/orbits/dot_w13.hex",
+        "race/polish/screenshot_440.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57332,
+        "14": 827,
+        "16": 105501,
+        "18": 691,
+        "20": 41261,
+        "22": 108,
+        "24": 683
+      },
+      "canonical_sorted_hex_sha256": "a6d418840b701dfd942d351c372a0e6f97c5f2adf94b54c3cb95cffa8e515e59",
+      "paths": [
+        "race/orbits643/alternatives/patch_10.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57361,
+        "14": 707,
+        "16": 105683,
+        "18": 553,
+        "20": 41330,
+        "22": 76,
+        "24": 693
+      },
+      "canonical_sorted_hex_sha256": "6541aeab4df49db142f2d5c33a66c82cb92495987f70fa502b3a090757f91744",
+      "paths": [
+        "race/orbits643/alternatives/patch_11.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57367,
+        "14": 706,
+        "16": 105668,
+        "18": 556,
+        "20": 41338,
+        "22": 79,
+        "24": 689
+      },
+      "canonical_sorted_hex_sha256": "be69653f1e7e194aa6bd38043fe2d7c862ed46c33c57a761c1b6e0639b3f4b82",
+      "paths": [
+        "race/orbits643/alternatives/patch_14.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57335,
+        "14": 823,
+        "16": 105501,
+        "18": 689,
+        "20": 41266,
+        "22": 108,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "9e455cbccd7414a6f4637db40473e78a2496897d60ff227c431dc36eb11443c6",
+      "paths": [
+        "race/orbits643/alternatives/patch_15.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57367,
+        "14": 706,
+        "16": 105668,
+        "18": 556,
+        "20": 41338,
+        "22": 79,
+        "24": 689
+      },
+      "canonical_sorted_hex_sha256": "7743501caa6add47fe22fcbdad8f591739ff0fe17239e5d1c04ddb64cff3d29b",
+      "paths": [
+        "race/orbits643/alternatives/patch_16.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57367,
+        "14": 706,
+        "16": 105668,
+        "18": 556,
+        "20": 41338,
+        "22": 79,
+        "24": 689
+      },
+      "canonical_sorted_hex_sha256": "4f18f4840393653007bb7271bd1ddfbb0c7ab5bfafe24b0ae16d673f6022c7e6",
+      "paths": [
+        "race/orbits643/alternatives/patch_17.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 845,
+        "16": 105495,
+        "18": 708,
+        "20": 41291,
+        "22": 111,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "6cd383a35dcee537c15498d6c263baaa8127f73134a483a7415914b5dcee6b4b",
+      "paths": [
+        "race/orbits643/alternatives/patch_18.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57361,
+        "14": 707,
+        "16": 105683,
+        "18": 553,
+        "20": 41330,
+        "22": 76,
+        "24": 693
+      },
+      "canonical_sorted_hex_sha256": "25183619ab448b247f5961048afc5e142bb4a85dc25c2a2e7dc1a4891cfd95bf",
+      "paths": [
+        "race/orbits643/alternatives/patch_19.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57266,
+        "14": 841,
+        "16": 105495,
+        "18": 706,
+        "20": 41296,
+        "22": 111,
+        "24": 688
+      },
+      "canonical_sorted_hex_sha256": "788a5368f86f163bf87edf23b8c64937ae57a0cbcd2b853f6e552fb9f542a341",
+      "paths": [
+        "race/orbits643/alternatives/patch_2.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57361,
+        "14": 707,
+        "16": 105683,
+        "18": 553,
+        "20": 41330,
+        "22": 76,
+        "24": 693
+      },
+      "canonical_sorted_hex_sha256": "dafe2ce75206e7da3000af7f2dc9157db0a0fa85bc07f2e4674eb0d3a4d352e0",
+      "paths": [
+        "race/orbits643/alternatives/patch_20.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57433,
+        "14": 692,
+        "16": 105675,
+        "18": 540,
+        "20": 41303,
+        "22": 76,
+        "24": 684
+      },
+      "canonical_sorted_hex_sha256": "e5a3fdc822b535e46a4c7a0f389588dada46fbb067cc472a95fabbf370926972",
+      "paths": [
+        "race/orbits643/alternatives/patch_21.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 704,
+        "16": 105682,
+        "18": 551,
+        "20": 41335,
+        "22": 76,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "1a9cb59aef6484d2be8062b3697d52bdb532ce909c3596aae7a9c7abce07440e",
+      "paths": [
+        "race/orbits643/alternatives/patch_22.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57260,
+        "14": 842,
+        "16": 105510,
+        "18": 703,
+        "20": 41288,
+        "22": 108,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "4f7fd57679e5e015ed72bdf634ec800c80f7e017ac3919df5b7c6886f409a748",
+      "paths": [
+        "race/orbits643/alternatives/patch_24.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57260,
+        "14": 842,
+        "16": 105510,
+        "18": 703,
+        "20": 41288,
+        "22": 108,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "4417d5664d9570c7e9abc58eb81c2ad8f7266ca7c5e2aca9c6c6c18bd187e153",
+      "paths": [
+        "race/orbits643/alternatives/patch_25.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 839,
+        "16": 105509,
+        "18": 701,
+        "20": 41293,
+        "22": 108,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "ab1a269fc7c313b1557ee490a5fe850bf17666f43c21e2d1b049fc18c801b65c",
+      "paths": [
+        "race/orbits643/alternatives/patch_26.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57332,
+        "14": 827,
+        "16": 105501,
+        "18": 691,
+        "20": 41261,
+        "22": 108,
+        "24": 683
+      },
+      "canonical_sorted_hex_sha256": "6b179251ba9a6866d1bd77026cf89287f92647f4a9d2a1ce21ad26b81c22a6fc",
+      "paths": [
+        "race/orbits643/alternatives/patch_27.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57332,
+        "14": 827,
+        "16": 105501,
+        "18": 691,
+        "20": 41261,
+        "22": 108,
+        "24": 683
+      },
+      "canonical_sorted_hex_sha256": "1fe46e59af540cbdf219d5f83a4d26e403a6f4e1080dd6653dc786ef63455eac",
+      "paths": [
+        "race/orbits643/alternatives/patch_28.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57260,
+        "14": 842,
+        "16": 105510,
+        "18": 703,
+        "20": 41288,
+        "22": 108,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "c0e6a2774253f5c6c6ac0104896d2cfe33162c1ed9e5c102a623a768872575b3",
+      "paths": [
+        "race/orbits643/alternatives/patch_29.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57433,
+        "14": 692,
+        "16": 105675,
+        "18": 540,
+        "20": 41303,
+        "22": 76,
+        "24": 684
+      },
+      "canonical_sorted_hex_sha256": "0b1c887dcc89ad5006ff1ed3132028b31e41bfb440b9f7d16ba8a78e3597e6ae",
+      "paths": [
+        "race/orbits643/alternatives/patch_30.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57433,
+        "14": 692,
+        "16": 105675,
+        "18": 540,
+        "20": 41303,
+        "22": 76,
+        "24": 684
+      },
+      "canonical_sorted_hex_sha256": "2ca1cdb166e2c959562adcfeb5bdf49fe8e1d02fd96826e9170b430b07261841",
+      "paths": [
+        "race/orbits643/alternatives/patch_31.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 845,
+        "16": 105495,
+        "18": 708,
+        "20": 41291,
+        "22": 111,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "8d26db26d6684a05a416e4cde18c2fb30de86ca5577299cfd8a616c99474fbe8",
+      "paths": [
+        "race/orbits643/alternatives/patch_32.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 704,
+        "16": 105682,
+        "18": 551,
+        "20": 41335,
+        "22": 76,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "c0aa0c9ba69591372bc81a616152307762699814d61227bcab157629bbd7ee5c",
+      "paths": [
+        "race/orbits643/alternatives/patch_33.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57266,
+        "14": 841,
+        "16": 105495,
+        "18": 706,
+        "20": 41296,
+        "22": 111,
+        "24": 688
+      },
+      "canonical_sorted_hex_sha256": "ebcf4bcd4935afdb3f497fe8a05b94f61cbcd6f1b8e9a37cc36f63fc9f26e101",
+      "paths": [
+        "race/orbits643/alternatives/patch_35.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57266,
+        "14": 841,
+        "16": 105495,
+        "18": 706,
+        "20": 41296,
+        "22": 111,
+        "24": 688
+      },
+      "canonical_sorted_hex_sha256": "f32252d9f0b719f93b0897ed7fa972fa87ef73943dc8ff76c839e18fd796d3e7",
+      "paths": [
+        "race/orbits643/alternatives/patch_37.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57335,
+        "14": 823,
+        "16": 105501,
+        "18": 689,
+        "20": 41266,
+        "22": 108,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "13c82de344ddd75f5f25b51de5026b55bd11e3fe94664cf09eae46c1e104c4c9",
+      "paths": [
+        "race/orbits643/alternatives/patch_38.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 839,
+        "16": 105509,
+        "18": 701,
+        "20": 41293,
+        "22": 108,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "874e3247f067ab1932b49e9bac0cfec6bcec32613fbe990ba4703de58e95e7d2",
+      "paths": [
+        "race/orbits643/alternatives/patch_39.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57433,
+        "14": 692,
+        "16": 105675,
+        "18": 540,
+        "20": 41303,
+        "22": 76,
+        "24": 684
+      },
+      "canonical_sorted_hex_sha256": "35b781db958f71cf682f3d8be690fefb08dae3f33c67ae4381c277056a593112",
+      "paths": [
+        "race/orbits643/alternatives/patch_4.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 845,
+        "16": 105495,
+        "18": 708,
+        "20": 41291,
+        "22": 111,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "94930505234acef35428df8fafacb7e742fc6aebec0af56f4d7390aa5afb0738",
+      "paths": [
+        "race/orbits643/alternatives/patch_40.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57260,
+        "14": 842,
+        "16": 105510,
+        "18": 703,
+        "20": 41288,
+        "22": 108,
+        "24": 692
+      },
+      "canonical_sorted_hex_sha256": "495e620957a250b03ceb8dd101e84023c1867141bfa49420f0c53ce401ce22fc",
+      "paths": [
+        "race/orbits643/alternatives/patch_41.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57335,
+        "14": 823,
+        "16": 105501,
+        "18": 689,
+        "20": 41266,
+        "22": 108,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "a8d8c209e972a0607cb546c48fe1330b7688f5d5fb406ee197949f85f0b18592",
+      "paths": [
+        "race/orbits643/alternatives/patch_42.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 839,
+        "16": 105509,
+        "18": 701,
+        "20": 41293,
+        "22": 108,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "81f751e46e3bc9efad2a64b3f0276d6baba475e9853395a80c3f43781d294e55",
+      "paths": [
+        "race/orbits643/alternatives/patch_44.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57367,
+        "14": 706,
+        "16": 105668,
+        "18": 556,
+        "20": 41338,
+        "22": 79,
+        "24": 689
+      },
+      "canonical_sorted_hex_sha256": "5e5e587c1e727e1c139f883ffbb5eb6e357c470ff6572a01cb61a607817bb788",
+      "paths": [
+        "race/orbits643/alternatives/patch_45.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 845,
+        "16": 105495,
+        "18": 708,
+        "20": 41291,
+        "22": 111,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "686e2ce77accb7fb3d480589bf41b18f2675380399aa76b8ff58669b6c648ccd",
+      "paths": [
+        "race/orbits643/alternatives/patch_46.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 839,
+        "16": 105509,
+        "18": 701,
+        "20": 41293,
+        "22": 108,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "bac384024fe6f6200591879d8bba0db7a3167b3f0f76fde128ac422712441a84",
+      "paths": [
+        "race/orbits643/alternatives/patch_5.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57263,
+        "14": 845,
+        "16": 105495,
+        "18": 708,
+        "20": 41291,
+        "22": 111,
+        "24": 690
+      },
+      "canonical_sorted_hex_sha256": "fc9f361448f2be2eb6acf23d8e2d8bd484542f0f95482deb9dea4fd1f8b6096b",
+      "paths": [
+        "race/orbits643/alternatives/patch_51.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57335,
+        "14": 823,
+        "16": 105501,
+        "18": 689,
+        "20": 41266,
+        "22": 108,
+        "24": 681
+      },
+      "canonical_sorted_hex_sha256": "f73d7fb3bd48b28c9b972c99bbb010ae2d339dffd47e144b7a58ae0f619fd6bc",
+      "paths": [
+        "race/orbits643/alternatives/patch_6.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 704,
+        "16": 105682,
+        "18": 551,
+        "20": 41335,
+        "22": 76,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "41aca294301b28efacefde4db8fef259714cd352d0cf3e82409eefa3b8fbec2d",
+      "paths": [
+        "race/orbits643/alternatives/patch_7.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57364,
+        "14": 704,
+        "16": 105682,
+        "18": 551,
+        "20": 41335,
+        "22": 76,
+        "24": 691
+      },
+      "canonical_sorted_hex_sha256": "d9fd83e768ee0606ded314118e5139afff2e259a4170dcdafdd44b7ce5d7f643",
+      "paths": [
+        "race/orbits643/alternatives/patch_8.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 643,
+      "checked_pairs": 206403,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57361,
+        "14": 707,
+        "16": 105683,
+        "18": 553,
+        "20": 41330,
+        "22": 76,
+        "24": 693
+      },
+      "canonical_sorted_hex_sha256": "ae30247c4234cf1c323489730fd5da1270ea0a03e48da5a487ac5a0909411aef",
+      "paths": [
+        "race/orbits643/alternatives/patch_9.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57619,
+        "14": 622,
+        "16": 105309,
+        "18": 475,
+        "20": 41061,
+        "22": 41,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "49b786c814ab09a2913633e709bcef8b406b586c30cb4f8bc03ea677c19c197e",
+      "paths": [
+        "race/orbits643/parents/p0007.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57507,
+        "14": 643,
+        "16": 105303,
+        "18": 489,
+        "20": 41120,
+        "22": 51,
+        "24": 648
+      },
+      "canonical_sorted_hex_sha256": "09463b461f115952d3887f47f4d418decac347036178fb0c0f9cd3bad33aec99",
+      "paths": [
+        "race/orbits643/parents/p0008.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 648,
+        "16": 105326,
+        "18": 503,
+        "20": 41140,
+        "22": 52,
+        "24": 656
+      },
+      "canonical_sorted_hex_sha256": "db3a993a24a86526f12986f22dc6fe3c79b10b572b83e0e3baa6a9a973556cf9",
+      "paths": [
+        "race/orbits643/parents/p0009.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57619,
+        "14": 622,
+        "16": 105309,
+        "18": 475,
+        "20": 41061,
+        "22": 41,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "acd219d1745f1b9210700505142cb8678dccafff9206984f4450d27bc0c8fbdb",
+      "paths": [
+        "race/orbits643/parents/p0011.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57507,
+        "14": 643,
+        "16": 105303,
+        "18": 489,
+        "20": 41120,
+        "22": 51,
+        "24": 648
+      },
+      "canonical_sorted_hex_sha256": "3ec0267ef58aa1df1089c08bbb0318f69cdb441d4abe68bd363199c9b7557744",
+      "paths": [
+        "race/orbits643/parents/p0012.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 648,
+        "16": 105326,
+        "18": 503,
+        "20": 41140,
+        "22": 52,
+        "24": 656
+      },
+      "canonical_sorted_hex_sha256": "1760f0c22912ae369428efaf0be0c0cdbc051a5d0d673c5c4b3d1da683328bba",
+      "paths": [
+        "race/orbits643/parents/p0013.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57619,
+        "14": 622,
+        "16": 105309,
+        "18": 475,
+        "20": 41061,
+        "22": 41,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "9fa9f925e036a5e8512d910b2b5ba4ab2dbfffc7486075e99e64615ee9ad95e7",
+      "paths": [
+        "race/orbits643/parents/p0015.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57507,
+        "14": 643,
+        "16": 105303,
+        "18": 489,
+        "20": 41120,
+        "22": 51,
+        "24": 648
+      },
+      "canonical_sorted_hex_sha256": "f9ff15721c8ead3566cfa8dcde597684f1fa03a072bdaf8c475f6246235b14ea",
+      "paths": [
+        "race/orbits643/parents/p0016.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 648,
+        "16": 105326,
+        "18": 503,
+        "20": 41140,
+        "22": 52,
+        "24": 656
+      },
+      "canonical_sorted_hex_sha256": "f434d3d000c81cbff727aa7f9a3fb1d09fb15c1a276fd2a89293690646dca991",
+      "paths": [
+        "race/orbits643/parents/p0017.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57619,
+        "14": 622,
+        "16": 105309,
+        "18": 475,
+        "20": 41061,
+        "22": 41,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "a2d750ca11de5c651e31c8406fa50459d11e8466714151e8f4f0929b1c728b6d",
+      "paths": [
+        "race/orbits643/parents/p0019.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57507,
+        "14": 643,
+        "16": 105303,
+        "18": 489,
+        "20": 41120,
+        "22": 51,
+        "24": 648
+      },
+      "canonical_sorted_hex_sha256": "416a2952e6a8663efd2a5c8beb3bfdf4c7fbaea9082960524707ef9521bea502",
+      "paths": [
+        "race/orbits643/parents/p0020.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 648,
+        "16": 105326,
+        "18": 503,
+        "20": 41140,
+        "22": 52,
+        "24": 656
+      },
+      "canonical_sorted_hex_sha256": "b891c8d268d79d1a1a478257bb4deb29272966265d8c25bf15ad759bd2046080",
+      "paths": [
+        "race/orbits643/parents/p0021.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57619,
+        "14": 622,
+        "16": 105309,
+        "18": 475,
+        "20": 41061,
+        "22": 41,
+        "24": 634
+      },
+      "canonical_sorted_hex_sha256": "f04d67052848dbb3e1eb5cfeea49b872ba1b78d292786ea209e8d1ae0190a6c5",
+      "paths": [
+        "race/orbits643/parents/p0023.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57507,
+        "14": 643,
+        "16": 105303,
+        "18": 489,
+        "20": 41120,
+        "22": 51,
+        "24": 648
+      },
+      "canonical_sorted_hex_sha256": "cbed44b390065a857d9f860d2b6506cd7a6331265d474bb5eee8026d6e102b63",
+      "paths": [
+        "race/orbits643/parents/p0024.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57436,
+        "14": 648,
+        "16": 105326,
+        "18": 503,
+        "20": 41140,
+        "22": 52,
+        "24": 656
+      },
+      "canonical_sorted_hex_sha256": "bfa330e9045a464e921f0e27002cd1ae6a5dcf5ee20a0a7dc651a4a9b250fdbb",
+      "paths": [
+        "race/orbits643/parents/p0025.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 15,
+      "required_distance": 12,
+      "size": 642,
+      "checked_pairs": 205761,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 57071,
+        "14": 779,
+        "16": 105575,
+        "18": 543,
+        "20": 40964,
+        "22": 65,
+        "24": 764
+      },
+      "canonical_sorted_hex_sha256": "512e19500f3d14249a03ab05ee33a56b721df9e911964c54d8d84f6547b8963e",
+      "paths": [
+        "race/polish/alternate114_wide.hex"
+      ]
+    },
+    {
+      "length": 32,
+      "weight": 13,
+      "required_distance": 12,
+      "size": 440,
+      "checked_pairs": 96580,
+      "minimum_distance": 12,
+      "distance_histogram": {
+        "12": 31931,
+        "14": 49,
+        "16": 49846,
+        "18": 20,
+        "20": 14654,
+        "22": 1,
+        "24": 79
+      },
+      "canonical_sorted_hex_sha256": "5a26cdfb47ea72d48c2f40a451c428f86f42021d4eefa045dbceb46b0ce31c8c",
+      "paths": [
+        "race/polish/secondary13.hex"
+      ]
+    }
+  ]
+}

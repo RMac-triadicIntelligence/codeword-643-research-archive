@@ -1,0 +1,6 @@
+shift 134d34d3 core orbits 116 admissible near representatives 26326
+level 1 queries 117 nodes 14614 cap_events 0 best 642
+level 2 queries 6787 nodes 1338549 cap_events 0 best 642
+level 3 queries 8587 nodes 1918601 cap_events 49 best 642
+level 4 queries 10387 nodes 2747850 cap_events 352 best 642
+level 5 queries 12187 nodes 3830190 cap_events 1305 best 642

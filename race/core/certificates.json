@@ -1,0 +1,38 @@
+{
+  "best102.hex": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 642,
+    "checked_pairs": 205761,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57450,
+      "14": 695,
+      "16": 105495,
+      "18": 455,
+      "20": 40926,
+      "22": 35,
+      "24": 705
+    },
+    "canonical_sorted_hex_sha256": "19ce1ffea704e0f2c6473f6a48ad557ffbb8c83037678a65b062a61bf4ea5265"
+  },
+  "best114.hex": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 642,
+    "checked_pairs": 205761,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 57135,
+      "14": 755,
+      "16": 105595,
+      "18": 520,
+      "20": 40931,
+      "22": 65,
+      "24": 760
+    },
+    "canonical_sorted_hex_sha256": "b942952520f42479ac587c628c96f78bce593192550e8aecc0c0d4e1a61088f9"
+  }
+}

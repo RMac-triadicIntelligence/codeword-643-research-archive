@@ -1,0 +1,4 @@
+axis_mask=262144 initial_core=527 core_rank=10 pool=527
+expanded pool 38007
+epoch 2000 best 527 rewrites 116
+complete epochs 2000 cap 4000 nodes 3692216 best 527

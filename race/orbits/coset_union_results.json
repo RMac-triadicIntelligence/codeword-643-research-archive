@@ -1,0 +1,268 @@
+{
+  "best": 642,
+  "original": 642,
+  "trials": [
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_2.hex",
+        "equal_5.hex",
+        "equal_9.hex"
+      ],
+      "pool": 646,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_11.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 646,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex"
+      ],
+      "pool": 646,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_2.hex",
+        "equal_4.hex",
+        "equal_6.hex",
+        "equal_8.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_8.hex"
+      ],
+      "pool": 645,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_6.hex",
+        "equal_8.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    },
+    {
+      "parents": [
+        "equal_1.hex",
+        "equal_10.hex",
+        "equal_11.hex",
+        "equal_2.hex",
+        "equal_3.hex",
+        "equal_4.hex",
+        "equal_5.hex",
+        "equal_6.hex",
+        "equal_7.hex",
+        "equal_8.hex",
+        "equal_9.hex"
+      ],
+      "pool": 647,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "found_size": 0
+    }
+  ]
+}

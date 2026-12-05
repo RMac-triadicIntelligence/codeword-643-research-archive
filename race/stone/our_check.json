@@ -1,0 +1,18 @@
+{
+  "length": 32,
+  "weight": 15,
+  "required_distance": 12,
+  "size": 643,
+  "checked_pairs": 206403,
+  "minimum_distance": 12,
+  "distance_histogram": {
+    "12": 57364,
+    "14": 710,
+    "16": 105668,
+    "18": 558,
+    "20": 41333,
+    "22": 79,
+    "24": 691
+  },
+  "canonical_sorted_hex_sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522"
+}

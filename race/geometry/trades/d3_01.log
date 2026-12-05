@@ -1,0 +1,3 @@
+axis_mask=1 initial_core=572 core_rank=10 pool=130172
+core5=114 fixedpoints=2 fringe orbit pool=5204 target=643
+finished 6556 removal sets, 495479 search nodes, 0 over-cap cases. threshold 642

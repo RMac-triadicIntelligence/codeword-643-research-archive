@@ -1,0 +1,7 @@
+axis_mask=262144 initial_core=572 core_rank=10 pool=130172
+core_units 116 ext_units 23799 zero 70 one 904 two 4184
+fixed-core optimum or lower bound 632 free 70 remaining nodes 50000
+improvement 632 epoch 0 opener 0 missing core units 0
+improvement 637 epoch 1 opener 1 missing core units 0
+improvement 642 epoch 85 opener 1 missing core units 1
+completed 1200 cap 50000 best 642

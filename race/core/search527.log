@@ -1,0 +1,4 @@
+axis_mask=262144 initial_core=527 core_rank=10 pool=527
+core_units 107 ext_units 0 zero 0 one 0 two 0
+fixed-core optimum or lower bound 527 free 0 remaining nodes 6999
+completed 500 cap 7000 best 527

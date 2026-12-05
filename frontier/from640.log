@@ -1,0 +1,4 @@
+start=640 affinity_weight15=1115121
+phase=0 pool=1471
+phase=1 pool=1471
+final=640 total_moves=240000

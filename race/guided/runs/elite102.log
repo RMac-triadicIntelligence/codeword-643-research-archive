@@ -1,0 +1,6 @@
+axis_mask=262144 initial_core=566 core_rank=10 pool=130172
+epoch 500 best 642 exhausted_or_hit 198 capped 157 skipped 145
+epoch 1000 best 642 exhausted_or_hit 396 capped 314 skipped 290
+epoch 1500 best 642 exhausted_or_hit 595 capped 462 skipped 443
+epoch 2000 best 642 exhausted_or_hit 782 capped 622 skipped 596
+complete best 642 nodes 5734768 exhausted_or_hit 782 capped 622 skipped 596

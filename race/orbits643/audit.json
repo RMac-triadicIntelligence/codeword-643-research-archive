@@ -1,0 +1,198 @@
+{
+  "parents": [
+    {
+      "parent": "p0000.hex",
+      "sha256": "2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522",
+      "words": 643,
+      "pairs": 206403,
+      "minimum": 12
+    },
+    {
+      "parent": "p0001.hex",
+      "sha256": "f7c8a5f60092e9d8a1caf857c57d9eded6d889d899f549fa8efeaeca5a2d428d",
+      "words": 643,
+      "pairs": 206403,
+      "minimum": 12
+    },
+    {
+      "parent": "p0002.hex",
+      "sha256": "790c784cbbcf929d17792fc538093c295dfb7631339757290f7992500cec7c4e",
+      "words": 643,
+      "pairs": 206403,
+      "minimum": 12
+    },
+    {
+      "parent": "p0003.hex",
+      "sha256": "c1446a79d644ac9ed4fad3626c20ee0b80ce70128719a39a8031fbcb929d8497",
+      "words": 643,
+      "pairs": 206403,
+      "minimum": 12
+    },
+    {
+      "parent": "p0004.hex",
+      "sha256": "0a957fcf72e9a87a1bf0f0a6d66aa90118eb1b6fb56b79a1d9b42be59bd045e7",
+      "words": 643,
+      "pairs": 206403,
+      "minimum": 12
+    },
+    {
+      "parent": "p0005.hex",
+      "sha256": "5cdf5baf15f809470f2cab68eb8f1187b10d1e10d9cc228c3152f7140214ab58",
+      "words": 639,
+      "pairs": 203841,
+      "minimum": 12
+    },
+    {
+      "parent": "p0006.hex",
+      "sha256": "54402a8e143f8a899e5a33490a495f0cec22f2d253f5ed82d612746eee1f7861",
+      "words": 637,
+      "pairs": 202566,
+      "minimum": 12
+    },
+    {
+      "parent": "p0007.hex",
+      "sha256": "49b786c814ab09a2913633e709bcef8b406b586c30cb4f8bc03ea677c19c197e",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0008.hex",
+      "sha256": "09463b461f115952d3887f47f4d418decac347036178fb0c0f9cd3bad33aec99",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0009.hex",
+      "sha256": "db3a993a24a86526f12986f22dc6fe3c79b10b572b83e0e3baa6a9a973556cf9",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0010.hex",
+      "sha256": "b24ecc2364c24ea4ae39fb7e722fe03b47530eb1c179539dcdb2be7f6f1441eb",
+      "words": 639,
+      "pairs": 203841,
+      "minimum": 12
+    },
+    {
+      "parent": "p0011.hex",
+      "sha256": "acd219d1745f1b9210700505142cb8678dccafff9206984f4450d27bc0c8fbdb",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0012.hex",
+      "sha256": "3ec0267ef58aa1df1089c08bbb0318f69cdb441d4abe68bd363199c9b7557744",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0013.hex",
+      "sha256": "1760f0c22912ae369428efaf0be0c0cdbc051a5d0d673c5c4b3d1da683328bba",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0014.hex",
+      "sha256": "4edad34d0e59d0aa25e13db7bc29fa99601b355ec6d958316b924eaf995f4ec5",
+      "words": 639,
+      "pairs": 203841,
+      "minimum": 12
+    },
+    {
+      "parent": "p0015.hex",
+      "sha256": "9fa9f925e036a5e8512d910b2b5ba4ab2dbfffc7486075e99e64615ee9ad95e7",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0016.hex",
+      "sha256": "f9ff15721c8ead3566cfa8dcde597684f1fa03a072bdaf8c475f6246235b14ea",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0017.hex",
+      "sha256": "f434d3d000c81cbff727aa7f9a3fb1d09fb15c1a276fd2a89293690646dca991",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0018.hex",
+      "sha256": "dbcb32d9f3878ed4176ba476e5f27f06896af191a6ef54fef6e6fd6406daf43c",
+      "words": 639,
+      "pairs": 203841,
+      "minimum": 12
+    },
+    {
+      "parent": "p0019.hex",
+      "sha256": "a2d750ca11de5c651e31c8406fa50459d11e8466714151e8f4f0929b1c728b6d",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0020.hex",
+      "sha256": "416a2952e6a8663efd2a5c8beb3bfdf4c7fbaea9082960524707ef9521bea502",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0021.hex",
+      "sha256": "b891c8d268d79d1a1a478257bb4deb29272966265d8c25bf15ad759bd2046080",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0022.hex",
+      "sha256": "9b974fad95182ebb3961a99ffcf1d679efb6082b6b99bb31575e61adf47b137b",
+      "words": 639,
+      "pairs": 203841,
+      "minimum": 12
+    },
+    {
+      "parent": "p0023.hex",
+      "sha256": "f04d67052848dbb3e1eb5cfeea49b872ba1b78d292786ea209e8d1ae0190a6c5",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0024.hex",
+      "sha256": "cbed44b390065a857d9f860d2b6506cd7a6331265d474bb5eee8026d6e102b63",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    },
+    {
+      "parent": "p0025.hex",
+      "sha256": "bfa330e9045a464e921f0e27002cd1ae6a5dcf5ee20a0a7dc651a4a9b250fdbb",
+      "words": 642,
+      "pairs": 205761,
+      "minimum": 12
+    }
+  ],
+  "all_parent_pairs": 5340201,
+  "union": 942,
+  "common": 512,
+  "shell_size": 2200,
+  "exclusive_to_shell": 1770,
+  "shell_to_common_comparisons": 1126400,
+  "shell_digest": "851e155a1775b8a2af82084b4319eb3806be7d00725ac88cbe34a097aed6a3c0",
+  "maximum_found": 643,
+  "statuses": {
+    "1": 26,
+    "2": 9
+  }
+}

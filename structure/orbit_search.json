@@ -1,0 +1,75 @@
+[
+  {
+    "representative": "core_00.hex",
+    "orbit_size": 155,
+    "seed": 7600,
+    "epochs": 36,
+    "rounds_per_epoch": 700,
+    "verified_size": 634,
+    "log": [
+      "axis_mask=262144 initial_core=572 core_rank=10 pool=130172",
+      "improvement epoch=0 size=633 unfrozen_pool=339",
+      "improvement epoch=9 size=634 unfrozen_pool=542",
+      "verified_size=634 epochs=36 rounds=700 seed=7600"
+    ]
+  },
+  {
+    "representative": "core_02.hex",
+    "orbit_size": 155,
+    "seed": 7602,
+    "epochs": 36,
+    "rounds_per_epoch": 700,
+    "verified_size": 635,
+    "log": [
+      "axis_mask=262144 initial_core=572 core_rank=10 pool=130172",
+      "improvement epoch=0 size=634 unfrozen_pool=328",
+      "improvement epoch=7 size=635 unfrozen_pool=581",
+      "verified_size=635 epochs=36 rounds=700 seed=7602"
+    ]
+  },
+  {
+    "representative": "core_08.hex",
+    "orbit_size": 155,
+    "seed": 7608,
+    "epochs": 36,
+    "rounds_per_epoch": 700,
+    "verified_size": 635,
+    "log": [
+      "axis_mask=262144 initial_core=572 core_rank=10 pool=130172",
+      "improvement epoch=0 size=633 unfrozen_pool=334",
+      "improvement epoch=2 size=634 unfrozen_pool=516",
+      "improvement epoch=13 size=635 unfrozen_pool=525",
+      "verified_size=635 epochs=36 rounds=700 seed=7608"
+    ]
+  },
+  {
+    "representative": "core_102.hex",
+    "orbit_size": 31,
+    "seed": 7702,
+    "epochs": 36,
+    "rounds_per_epoch": 700,
+    "verified_size": 640,
+    "log": [
+      "axis_mask=262144 initial_core=572 core_rank=10 pool=130172",
+      "improvement epoch=0 size=638 unfrozen_pool=370",
+      "improvement epoch=4 size=639 unfrozen_pool=605",
+      "improvement epoch=8 size=640 unfrozen_pool=693",
+      "verified_size=640 epochs=36 rounds=700 seed=7702"
+    ]
+  },
+  {
+    "representative": "core_114.hex",
+    "orbit_size": 31,
+    "seed": 7714,
+    "epochs": 36,
+    "rounds_per_epoch": 700,
+    "verified_size": 639,
+    "log": [
+      "axis_mask=262144 initial_core=572 core_rank=10 pool=130172",
+      "improvement epoch=0 size=637 unfrozen_pool=330",
+      "improvement epoch=4 size=638 unfrozen_pool=515",
+      "improvement epoch=9 size=639 unfrozen_pool=560",
+      "verified_size=639 epochs=36 rounds=700 seed=7714"
+    ]
+  }
+]

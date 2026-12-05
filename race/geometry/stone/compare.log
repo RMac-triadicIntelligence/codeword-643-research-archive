@@ -1,0 +1,22 @@
+external coset spectrum [(0, 1048576), (500, 5952), (510, 9920), (516, 992), (522, 9920), (526, 34720), (527, 32), (528, 49600), (532, 128960), (534, 79360), (538, 228160), (540, 54560), (544, 277760), (546, 5952), (550, 124000), (556, 21824), (572, 16864)]
+cubic core_00.hex [11, 23, 12, 17, 31, 14, 3, 9, 25, 29, 28, 21, 30, 7, 8, 16, 22, 5, 26, 6, 1, 27, 15, 10, 2, 0, 18, 4, 19, 13, 24, 20]
+iso 5 tested 5 pool 827
+
+cubic core_01.hex iso 0 tested 0 pool 572
+
+cubic core_02.hex iso 0 tested 0 pool 572
+
+cubic core_03.hex iso 0 tested 0 pool 572
+
+cubic core_04.hex iso 0 tested 0 pool 572
+
+allen core_00.hex iso 0 tested 0 pool 572
+
+allen core_01.hex iso 0 tested 0 pool 572
+
+allen core_02.hex iso 0 tested 0 pool 572
+
+allen core_03.hex iso 0 tested 5 pool 572
+
+allen core_04.hex iso 0 tested 0 pool 572
+

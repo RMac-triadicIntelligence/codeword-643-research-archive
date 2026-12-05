@@ -1,0 +1,299 @@
+{
+  "records": {
+    "inputs/first642.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57424,
+        "14": 709,
+        "16": 105379,
+        "18": 501,
+        "20": 41026,
+        "22": 47,
+        "24": 674,
+        "26": 1
+      },
+      "file_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+    },
+    "inputs/orbit114.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57135,
+        "14": 755,
+        "16": 105595,
+        "18": 520,
+        "20": 40931,
+        "22": 65,
+        "24": 760
+      },
+      "file_sha256": "b942952520f42479ac587c628c96f78bce593192550e8aecc0c0d4e1a61088f9"
+    },
+    "inputs/second642.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57330,
+        "14": 739,
+        "16": 105398,
+        "18": 515,
+        "20": 41046,
+        "22": 47,
+        "24": 686
+      },
+      "file_sha256": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad"
+    },
+    "inputs/symmetric642.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57450,
+        "14": 695,
+        "16": 105495,
+        "18": 455,
+        "20": 40926,
+        "22": 35,
+        "24": 705
+      },
+      "file_sha256": "19ce1ffea704e0f2c6473f6a48ad557ffbb8c83037678a65b062a61bf4ea5265"
+    },
+    "runs/aug102.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57252,
+        "14": 764,
+        "16": 105392,
+        "18": 528,
+        "20": 41086,
+        "22": 47,
+        "24": 692
+      },
+      "file_sha256": "650213cf485b22abce6ed3436d369141879f1f21d80734422eb77ac9c6968c20"
+    },
+    "runs/aug114.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57131,
+        "14": 762,
+        "16": 105563,
+        "18": 538,
+        "20": 40946,
+        "22": 65,
+        "24": 756
+      },
+      "file_sha256": "ee5512a601b490fe9627715b6efebd689c19453f8c128c600614f291bd8c5131"
+    },
+    "runs/base1.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57343,
+        "14": 738,
+        "16": 105369,
+        "18": 522,
+        "20": 41063,
+        "22": 44,
+        "24": 681,
+        "26": 1
+      },
+      "file_sha256": "5c8f73bc6fa168a9c701333155caa8814139c7fa7d9d68d5ed997ab33f5814f8"
+    },
+    "runs/base2.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57335,
+        "14": 729,
+        "16": 105404,
+        "18": 522,
+        "20": 41039,
+        "22": 48,
+        "24": 683,
+        "26": 1
+      },
+      "file_sha256": "72a26abbd2ce553391b69d49df9aceb75d2238a2532b0a207b4641662ec931a7"
+    },
+    "runs/elite102.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57424,
+        "14": 709,
+        "16": 105379,
+        "18": 501,
+        "20": 41026,
+        "22": 47,
+        "24": 674,
+        "26": 1
+      },
+      "file_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+    },
+    "runs/elite114.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57135,
+        "14": 755,
+        "16": 105595,
+        "18": 520,
+        "20": 40931,
+        "22": 65,
+        "24": 760
+      },
+      "file_sha256": "b942952520f42479ac587c628c96f78bce593192550e8aecc0c0d4e1a61088f9"
+    },
+    "runs/otherorbit.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57133,
+        "14": 753,
+        "16": 105577,
+        "18": 539,
+        "20": 40938,
+        "22": 64,
+        "24": 757
+      },
+      "file_sha256": "e9cf18cd8661ff06b945fc2fd9954607bf5adb843f7716d68bc568b93aeeaf51"
+    },
+    "runs/otherrelink.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57135,
+        "14": 745,
+        "16": 105589,
+        "18": 542,
+        "20": 40929,
+        "22": 63,
+        "24": 758
+      },
+      "file_sha256": "f858aa127c4d7dd7f91b6bf3c98f5c863645dd1e36737a66e66e53bab028d065"
+    },
+    "runs/otherwalk.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57132,
+        "14": 758,
+        "16": 105580,
+        "18": 529,
+        "20": 40939,
+        "22": 65,
+        "24": 758
+      },
+      "file_sha256": "ee13ab5c55a05bfbdb169bf529d458768f86da6f0b57ec2d40b6ab268749533e"
+    },
+    "runs/relink1.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57330,
+        "14": 739,
+        "16": 105398,
+        "18": 515,
+        "20": 41046,
+        "22": 47,
+        "24": 686
+      },
+      "file_sha256": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad"
+    },
+    "runs/relink2.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "file_sha256": "3232f02aab0e534b52a402ae4fec6d52171d59296a3274a411c2fe9e629a0028"
+    },
+    "runs/symmetric1.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57448,
+        "14": 700,
+        "16": 105487,
+        "18": 455,
+        "20": 40929,
+        "22": 37,
+        "24": 705
+      },
+      "file_sha256": "e9969cfc4b81139c307e1f059b05baf483042e220fefc3dc40cc1c2405f7c35c"
+    },
+    "runs/symmetricwalk.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57446,
+        "14": 705,
+        "16": 105479,
+        "18": 455,
+        "20": 40932,
+        "22": 39,
+        "24": 705
+      },
+      "file_sha256": "bc53aea412157365652ee11dc2514cefb3bd7a232ae97ea18b77e6a10828b270"
+    },
+    "runs/walk1.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57415,
+        "14": 714,
+        "16": 105382,
+        "18": 505,
+        "20": 41021,
+        "22": 47,
+        "24": 676,
+        "26": 1
+      },
+      "file_sha256": "5e1b9288fce4e92713db498fb10d53d440d10d5623682e2b4f05f10998450533"
+    },
+    "runs/walk2.hex": {
+      "size": 642,
+      "pairs": 205761,
+      "min_distance": 12,
+      "distance_histogram": {
+        "12": 57256,
+        "14": 756,
+        "16": 105402,
+        "18": 529,
+        "20": 41077,
+        "22": 49,
+        "24": 691,
+        "26": 1
+      },
+      "file_sha256": "9fe2a96d45f27cca75e4a34913227733201d51d3a894a33b263bd2ca10cad645"
+    }
+  },
+  "distinct_input_spectra": 4,
+  "distinct_run_spectra": 14,
+  "distinct_combined_spectra": 15,
+  "run_spectra_absent_from_inputs": 11
+}

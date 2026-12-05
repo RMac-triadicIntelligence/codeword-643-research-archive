@@ -1,0 +1,158 @@
+[
+  {
+    "path": "certificate/codewords.hex",
+    "size": 642,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  {
+    "path": "certificate/second_codewords.hex",
+    "size": 642,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad"
+  },
+  {
+    "path": "crossover/best.hex",
+    "size": 642,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  {
+    "path": "crossover/strict_witness.hex",
+    "size": 639,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "16142dd11efffccfdd492dfc0b2b7e2e8e0f6ae4e5c3d9eac8d9832302ca9424"
+  },
+  {
+    "path": "data/seed630.hex",
+    "size": 630,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "0b380b1d4586933b7f95ee494aa94bbd8de006bb0ddcfb0b47491756c9e5420f"
+  },
+  {
+    "path": "data/seed633.hex",
+    "size": 633,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "e5a8c81026f9573e026923c49051e31520653151e77009225a27a12e21e1b527"
+  },
+  {
+    "path": "data/seed640.hex",
+    "size": 640,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  },
+  {
+    "path": "frontier/from640.hex",
+    "size": 640,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  },
+  {
+    "path": "frontier/fullcore635.hex",
+    "size": 635,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "e215a12e635f23204c5cad022dc8fd0f62665e15ba2e05f1377e4857fe900666"
+  },
+  {
+    "path": "frontier/probe.hex",
+    "size": 634,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "7c887bb7185dfb2a8e1616ff22e9604dbc8e2daf18fab89967272121df3e9b35"
+  },
+  {
+    "path": "frontier/trade630.hex",
+    "size": 634,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "8ab4f9246a51b7eaa0bd7689ea294e4ad24656b0e820d37d7e4e73c71b096bf3"
+  },
+  {
+    "path": "frontier/trade633.hex",
+    "size": 634,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "e657ccd0a5fcc408bd1a7b76ab4d7035435959f3f53bb3a4f6fb4297ef8146a3"
+  },
+  {
+    "path": "frontier/trade640.hex",
+    "size": 640,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  },
+  {
+    "path": "frontier/trade641.hex",
+    "size": 641,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "7114a1cc6b6deb481d517c3b713c75ccad35596d5dd1a53bb1f8d42fdb2dbd24"
+  },
+  {
+    "path": "frontier/trade642.hex",
+    "size": 642,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  {
+    "path": "frontier/wide640.hex",
+    "size": 640,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  },
+  {
+    "path": "multiparent/results/best.hex",
+    "size": 642,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  {
+    "path": "structure/alternate_640.hex",
+    "size": 640,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "18cb45733028206f2be8630252528e1d8d53df34d9e310d242f16706c14fcbd4"
+  },
+  {
+    "path": "structure/alternate_641.hex",
+    "size": 641,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "7114a1cc6b6deb481d517c3b713c75ccad35596d5dd1a53bb1f8d42fdb2dbd24"
+  },
+  {
+    "path": "structure/alternate_642.hex",
+    "size": 642,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  {
+    "path": "structure/guided_best.hex",
+    "size": 641,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "d4840f903d736f0eeba28c3f62e22807a60b797e8b3df08fd7024d7106c1dfbe"
+  },
+  {
+    "path": "structure/wide_642.hex",
+    "size": 642,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad"
+  },
+  {
+    "path": "target/results/best_from_630.hex",
+    "size": 631,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "74368395830769ddc6a74ec327ac8aff5c4ec2ae7364b0160866ecfc79c9b863"
+  },
+  {
+    "path": "target/results/best_from_633.hex",
+    "size": 633,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "e5a8c81026f9573e026923c49051e31520653151e77009225a27a12e21e1b527"
+  },
+  {
+    "path": "target/results/best_from_640.hex",
+    "size": 640,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  },
+  {
+    "path": "transfer/results/posthoc_shared_632.hex",
+    "size": 632,
+    "minimum_distance": 12,
+    "canonical_sorted_hex_sha256": "89cda8ba158d62c98568a9793947ed55554323f21d329fa82f9bc2c7ed9b77c9"
+  }
+]

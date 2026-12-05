@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "maximal_anchor_books": 48,
+  "paired_arm_rooms": 240,
+  "raw_attempts_rechecked": 69120,
+  "common_cues": 13824,
+  "valid_search_attempts": 7330,
+  "distinct_verified_patches_by_room_and_arm": 1899,
+  "distinct_whole_codebooks_verified_across_arms": 575
+}

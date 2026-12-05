@@ -1,0 +1,68 @@
+{
+  "component_multiplicities": {
+    "1": 490,
+    "2": 6
+  },
+  "nontrivial_switches": [
+    {
+      "positions": [
+        13,
+        18
+      ],
+      "component_sizes": [
+        1,
+        312
+      ]
+    },
+    {
+      "positions": [
+        15,
+        18
+      ],
+      "component_sizes": [
+        1,
+        313
+      ]
+    },
+    {
+      "positions": [
+        18,
+        22
+      ],
+      "component_sizes": [
+        1,
+        312
+      ]
+    },
+    {
+      "positions": [
+        18,
+        23
+      ],
+      "component_sizes": [
+        1,
+        311
+      ]
+    },
+    {
+      "positions": [
+        18,
+        27
+      ],
+      "component_sizes": [
+        1,
+        324
+      ]
+    },
+    {
+      "positions": [
+        18,
+        28
+      ],
+      "component_sizes": [
+        1,
+        305
+      ]
+    }
+  ]
+}

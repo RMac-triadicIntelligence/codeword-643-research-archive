@@ -1,0 +1,313 @@
+{
+  "all_rooms": {
+    "arms": {
+      "community": {
+        "distinct_patches_total": 401,
+        "improved": 48,
+        "mean_capped_first_slots": 35.125,
+        "rooms": 48,
+        "successes_using_peer_clue": 998,
+        "successful_slots": 1556,
+        "total_distance_checks": 2230272,
+        "total_proposal_slots": 13824
+      },
+      "fixed": {
+        "distinct_patches_total": 397,
+        "improved": 48,
+        "mean_capped_first_slots": 34.625,
+        "rooms": 48,
+        "successes_using_peer_clue": 614,
+        "successful_slots": 1219,
+        "total_distance_checks": 2230272,
+        "total_proposal_slots": 13824
+      },
+      "pooled": {
+        "distinct_patches_total": 498,
+        "improved": 48,
+        "mean_capped_first_slots": 29.25,
+        "rooms": 48,
+        "successes_using_peer_clue": 1663,
+        "successful_slots": 2134,
+        "total_distance_checks": 2230272,
+        "total_proposal_slots": 13824
+      },
+      "private": {
+        "distinct_patches_total": 173,
+        "improved": 44,
+        "mean_capped_first_slots": 72.25,
+        "rooms": 48,
+        "successes_using_peer_clue": 0,
+        "successful_slots": 713,
+        "total_distance_checks": 2230272,
+        "total_proposal_slots": 13824
+      },
+      "scrambled": {
+        "distinct_patches_total": 430,
+        "improved": 48,
+        "mean_capped_first_slots": 35.125,
+        "rooms": 48,
+        "successes_using_peer_clue": 1147,
+        "successful_slots": 1708,
+        "total_distance_checks": 2230272,
+        "total_proposal_slots": 13824
+      }
+    },
+    "primary": {
+      "faster_community": 24,
+      "faster_private": 2,
+      "mean_slots_saved": 37.125,
+      "sign_test_p": 1.049041748046875e-05,
+      "ties": 22
+    }
+  },
+  "common_compilation_distance_checks": 15813424,
+  "families": {
+    "(12, 4, 5)": {
+      "arms": {
+        "community": {
+          "distinct_patches_total": 84,
+          "improved": 12,
+          "mean_capped_first_slots": 17.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 220,
+          "successful_slots": 418,
+          "total_distance_checks": 413568,
+          "total_proposal_slots": 3456
+        },
+        "fixed": {
+          "distinct_patches_total": 94,
+          "improved": 12,
+          "mean_capped_first_slots": 17.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 171,
+          "successful_slots": 377,
+          "total_distance_checks": 413568,
+          "total_proposal_slots": 3456
+        },
+        "pooled": {
+          "distinct_patches_total": 108,
+          "improved": 12,
+          "mean_capped_first_slots": 16.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 442,
+          "successful_slots": 614,
+          "total_distance_checks": 413568,
+          "total_proposal_slots": 3456
+        },
+        "private": {
+          "distinct_patches_total": 62,
+          "improved": 12,
+          "mean_capped_first_slots": 31.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 0,
+          "successful_slots": 239,
+          "total_distance_checks": 413568,
+          "total_proposal_slots": 3456
+        },
+        "scrambled": {
+          "distinct_patches_total": 104,
+          "improved": 12,
+          "mean_capped_first_slots": 17.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 352,
+          "successful_slots": 546,
+          "total_distance_checks": 413568,
+          "total_proposal_slots": 3456
+        }
+      },
+      "primary": {
+        "faster_community": 4,
+        "faster_private": 0,
+        "mean_slots_saved": 13.5,
+        "sign_test_p": 0.125,
+        "ties": 8
+      }
+    },
+    "(14, 4, 6)": {
+      "arms": {
+        "community": {
+          "distinct_patches_total": 105,
+          "improved": 12,
+          "mean_capped_first_slots": 22.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 346,
+          "successful_slots": 469,
+          "total_distance_checks": 1247616,
+          "total_proposal_slots": 3456
+        },
+        "fixed": {
+          "distinct_patches_total": 107,
+          "improved": 12,
+          "mean_capped_first_slots": 23.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 178,
+          "successful_slots": 319,
+          "total_distance_checks": 1247616,
+          "total_proposal_slots": 3456
+        },
+        "pooled": {
+          "distinct_patches_total": 139,
+          "improved": 12,
+          "mean_capped_first_slots": 15.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 677,
+          "successful_slots": 765,
+          "total_distance_checks": 1247616,
+          "total_proposal_slots": 3456
+        },
+        "private": {
+          "distinct_patches_total": 49,
+          "improved": 12,
+          "mean_capped_first_slots": 53.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 0,
+          "successful_slots": 156,
+          "total_distance_checks": 1247616,
+          "total_proposal_slots": 3456
+        },
+        "scrambled": {
+          "distinct_patches_total": 112,
+          "improved": 12,
+          "mean_capped_first_slots": 22.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 351,
+          "successful_slots": 480,
+          "total_distance_checks": 1247616,
+          "total_proposal_slots": 3456
+        }
+      },
+      "primary": {
+        "faster_community": 6,
+        "faster_private": 0,
+        "mean_slots_saved": 30.5,
+        "sign_test_p": 0.03125,
+        "ties": 6
+      }
+    },
+    "(14, 6, 7)": {
+      "arms": {
+        "community": {
+          "distinct_patches_total": 100,
+          "improved": 12,
+          "mean_capped_first_slots": 65.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 175,
+          "successful_slots": 289,
+          "total_distance_checks": 176256,
+          "total_proposal_slots": 3456
+        },
+        "fixed": {
+          "distinct_patches_total": 95,
+          "improved": 12,
+          "mean_capped_first_slots": 63.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 126,
+          "successful_slots": 254,
+          "total_distance_checks": 176256,
+          "total_proposal_slots": 3456
+        },
+        "pooled": {
+          "distinct_patches_total": 119,
+          "improved": 12,
+          "mean_capped_first_slots": 54.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 206,
+          "successful_slots": 308,
+          "total_distance_checks": 176256,
+          "total_proposal_slots": 3456
+        },
+        "private": {
+          "distinct_patches_total": 33,
+          "improved": 11,
+          "mean_capped_first_slots": 86.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 0,
+          "successful_slots": 149,
+          "total_distance_checks": 176256,
+          "total_proposal_slots": 3456
+        },
+        "scrambled": {
+          "distinct_patches_total": 107,
+          "improved": 12,
+          "mean_capped_first_slots": 65.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 203,
+          "successful_slots": 315,
+          "total_distance_checks": 176256,
+          "total_proposal_slots": 3456
+        }
+      },
+      "primary": {
+        "faster_community": 7,
+        "faster_private": 2,
+        "mean_slots_saved": 20.5,
+        "sign_test_p": 0.1796875,
+        "ties": 3
+      }
+    },
+    "(16, 6, 7)": {
+      "arms": {
+        "community": {
+          "distinct_patches_total": 112,
+          "improved": 12,
+          "mean_capped_first_slots": 35.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 257,
+          "successful_slots": 380,
+          "total_distance_checks": 392832,
+          "total_proposal_slots": 3456
+        },
+        "fixed": {
+          "distinct_patches_total": 101,
+          "improved": 12,
+          "mean_capped_first_slots": 34.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 139,
+          "successful_slots": 269,
+          "total_distance_checks": 392832,
+          "total_proposal_slots": 3456
+        },
+        "pooled": {
+          "distinct_patches_total": 132,
+          "improved": 12,
+          "mean_capped_first_slots": 31.5,
+          "rooms": 12,
+          "successes_using_peer_clue": 338,
+          "successful_slots": 447,
+          "total_distance_checks": 392832,
+          "total_proposal_slots": 3456
+        },
+        "private": {
+          "distinct_patches_total": 29,
+          "improved": 9,
+          "mean_capped_first_slots": 119.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 0,
+          "successful_slots": 169,
+          "total_distance_checks": 392832,
+          "total_proposal_slots": 3456
+        },
+        "scrambled": {
+          "distinct_patches_total": 107,
+          "improved": 12,
+          "mean_capped_first_slots": 35.0,
+          "rooms": 12,
+          "successes_using_peer_clue": 241,
+          "successful_slots": 367,
+          "total_distance_checks": 392832,
+          "total_proposal_slots": 3456
+        }
+      },
+      "primary": {
+        "faster_community": 7,
+        "faster_private": 0,
+        "mean_slots_saved": 84.0,
+        "sign_test_p": 0.015625,
+        "ties": 5
+      }
+    }
+  },
+  "protocol_sha256": "ee566130dd0f7e7e0042a50871d852c2f9a49d2cbfda101dccf21fb71d49b0ac",
+  "rooms_with_a_same_owner_compatible_focused_pair": 40,
+  "rooms_with_any_compatible_focused_pair": 48
+}

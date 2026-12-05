@@ -1,0 +1,8 @@
+{
+  "fixed": 584,
+  "candidates": 268,
+  "conflict_edges": 3047,
+  "clique_constraints": 1503,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+}

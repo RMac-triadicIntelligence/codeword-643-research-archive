@@ -1,0 +1,9 @@
+axis_mask=262144 initial_core=572 core_rank=10 pool=130172
+anchored fixed words 3 initial score 628
+expanded pool 155801
+new 633 epoch 38 options 98 visited 48064
+epoch 2000 best 633 rewrites 61
+new 638 epoch 2131 options 309 visited 2503026
+epoch 4000 best 638 rewrites 92
+epoch 6000 best 638 rewrites 130
+complete epochs 6000 cap 2500 nodes 7195712 best 638

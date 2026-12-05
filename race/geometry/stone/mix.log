@@ -1,0 +1,20 @@
+axis_mask=1 initial_core=572 core_rank=10 pool=130172
+progress 50 best 643 bank 41 nodes 906842
+progress 100 best 643 bank 66 nodes 1711401
+progress 150 best 643 bank 87 nodes 2492883
+progress 200 best 643 bank 100 nodes 3315583
+progress 250 best 643 bank 100 nodes 4163970
+progress 300 best 643 bank 100 nodes 4982570
+progress 350 best 643 bank 100 nodes 5695286
+progress 400 best 643 bank 100 nodes 6617956
+progress 450 best 643 bank 100 nodes 7370032
+progress 500 best 643 bank 100 nodes 8177789
+progress 550 best 643 bank 100 nodes 8921894
+progress 600 best 643 bank 100 nodes 9734369
+progress 650 best 643 bank 100 nodes 10528898
+progress 700 best 643 bank 100 nodes 11357211
+progress 750 best 643 bank 100 nodes 12152032
+progress 800 best 643 bank 100 nodes 12997957
+progress 850 best 643 bank 100 nodes 13738994
+progress 900 best 643 bank 100 nodes 14584531
+complete 643 nodes 14584531

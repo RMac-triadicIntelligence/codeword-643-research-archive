@@ -1,0 +1,32 @@
+axis_mask=2147483648 initial_core=567 core_rank=10 pool=130172
+epochs=20 best=642 population=9
+epochs=40 best=642 population=11
+epochs=60 best=642 population=11
+epochs=80 best=642 population=11
+epochs=100 best=642 population=11
+epochs=120 best=642 population=11
+epochs=140 best=642 population=11
+epochs=160 best=642 population=11
+epochs=180 best=642 population=11
+epochs=200 best=642 population=11
+epochs=220 best=642 population=11
+epochs=240 best=642 population=11
+epochs=260 best=642 population=11
+epochs=280 best=642 population=11
+epochs=300 best=642 population=11
+epochs=320 best=642 population=11
+epochs=340 best=642 population=11
+epochs=360 best=642 population=11
+epochs=380 best=642 population=11
+epochs=400 best=642 population=11
+epochs=420 best=642 population=11
+epochs=440 best=642 population=11
+epochs=460 best=642 population=11
+epochs=480 best=642 population=11
+epochs=500 best=642 population=11
+epochs=520 best=642 population=11
+epochs=540 best=642 population=11
+epochs=560 best=642 population=11
+epochs=580 best=642 population=11
+epochs=600 best=642 population=11
+final=642 seed=912042

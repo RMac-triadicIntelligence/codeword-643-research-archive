@@ -1,0 +1,70 @@
+{
+  "best_lineage": {
+    "input": "alternate_642.hex",
+    "sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  "best_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576",
+  "best_size": 642,
+  "descendant_cap_per_round": 24,
+  "initial_best": 642,
+  "new_highs": [],
+  "pairs": 11026,
+  "parents": 119,
+  "rng_seed": 20261205,
+  "rounds": [
+    {
+      "distinct_new_hybrids": 178,
+      "pairs": 7021,
+      "round": 0,
+      "sizes": {
+        "637": 10,
+        "638": 584,
+        "639": 186,
+        "640": 81,
+        "641": 5809,
+        "642": 351
+      },
+      "strict_improvements_on_both_parents": 1
+    },
+    {
+      "distinct_new_hybrids": 6,
+      "pairs": 3132,
+      "round": 1,
+      "sizes": {
+        "642": 3132
+      },
+      "strict_improvements_on_both_parents": 0
+    },
+    {
+      "distinct_new_hybrids": 0,
+      "pairs": 873,
+      "round": 2,
+      "sizes": {
+        "642": 873
+      },
+      "strict_improvements_on_both_parents": 0
+    }
+  ],
+  "strict_witness": {
+    "generation": 0,
+    "matching": 32,
+    "pair_number": 646,
+    "parent_labels": [
+      "r102_006.hex",
+      "r102_028.hex"
+    ],
+    "parent_sha256": [
+      "ec5c88d3ed1f72b01dba02e2e95e949a327486d956f76d7f8ebba32da2f7d7b4",
+      "8d80923353bcbfafc23a08639bb9f7540b840c460253c048b3b119a77cbd7ff1"
+    ],
+    "parent_sizes": [
+      638,
+      638
+    ],
+    "sha256": "16142dd11efffccfdd492dfc0b2b7e2e8e0f6ae4e5c3d9eac8d9832302ca9424",
+    "shared": 605,
+    "size": 639,
+    "union": 671
+  },
+  "universe_words": 2214
+}

@@ -1,0 +1,5 @@
+axis_mask=1 initial_core=571 core_rank=10 pool=130172
+improvement epoch=4 size=640 unfrozen_pool=608
+improvement epoch=6 size=641 unfrozen_pool=1474
+improvement epoch=121 size=642 unfrozen_pool=1102
+archived intermediate epoch 134

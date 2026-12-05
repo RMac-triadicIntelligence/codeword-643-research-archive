@@ -1,0 +1,2 @@
+fixed 405 eligible 95 conflicts 300
+{"fixed": 405, "options": 95, "edges": 300, "cliques": 145, "start": 441, "best": 441, "milp_incumbent": 441.0, "dual_upper": 441.0, "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"}

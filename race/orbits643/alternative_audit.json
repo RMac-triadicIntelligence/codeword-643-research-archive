@@ -1,0 +1,364 @@
+{
+  "count": 51,
+  "distinct_beyond_initial": 51,
+  "pairs_checked": 10526553,
+  "witnesses": [
+    {
+      "file": "patch_1.hex",
+      "sha256": "ccb4bab7fc2df7d5503f6249f4824920836a0f11451770da1a8fe6ec084f03e2",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_10.hex",
+      "sha256": "a6d418840b701dfd942d351c372a0e6f97c5f2adf94b54c3cb95cffa8e515e59",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_11.hex",
+      "sha256": "6541aeab4df49db142f2d5c33a66c82cb92495987f70fa502b3a090757f91744",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_12.hex",
+      "sha256": "14da4d5ca84932bf853db2d79fc5afc08c36e8ef12f9ea0043000e2742096787",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_13.hex",
+      "sha256": "ad47089583bb1704771e0e67472586bb4def53c61ba758cd18660baaeaf294ca",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_14.hex",
+      "sha256": "be69653f1e7e194aa6bd38043fe2d7c862ed46c33c57a761c1b6e0639b3f4b82",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_15.hex",
+      "sha256": "9e455cbccd7414a6f4637db40473e78a2496897d60ff227c431dc36eb11443c6",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_16.hex",
+      "sha256": "7743501caa6add47fe22fcbdad8f591739ff0fe17239e5d1c04ddb64cff3d29b",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_17.hex",
+      "sha256": "4f18f4840393653007bb7271bd1ddfbb0c7ab5bfafe24b0ae16d673f6022c7e6",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_18.hex",
+      "sha256": "6cd383a35dcee537c15498d6c263baaa8127f73134a483a7415914b5dcee6b4b",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_19.hex",
+      "sha256": "25183619ab448b247f5961048afc5e142bb4a85dc25c2a2e7dc1a4891cfd95bf",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_2.hex",
+      "sha256": "788a5368f86f163bf87edf23b8c64937ae57a0cbcd2b853f6e552fb9f542a341",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_20.hex",
+      "sha256": "dafe2ce75206e7da3000af7f2dc9157db0a0fa85bc07f2e4674eb0d3a4d352e0",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_21.hex",
+      "sha256": "e5a3fdc822b535e46a4c7a0f389588dada46fbb067cc472a95fabbf370926972",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_22.hex",
+      "sha256": "1a9cb59aef6484d2be8062b3697d52bdb532ce909c3596aae7a9c7abce07440e",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_23.hex",
+      "sha256": "1c6361d2c601b2563f88a3792d2a3c88a18b4f6ff523d7277ec50033a88eec62",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_24.hex",
+      "sha256": "4f7fd57679e5e015ed72bdf634ec800c80f7e017ac3919df5b7c6886f409a748",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_25.hex",
+      "sha256": "4417d5664d9570c7e9abc58eb81c2ad8f7266ca7c5e2aca9c6c6c18bd187e153",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_26.hex",
+      "sha256": "ab1a269fc7c313b1557ee490a5fe850bf17666f43c21e2d1b049fc18c801b65c",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_27.hex",
+      "sha256": "6b179251ba9a6866d1bd77026cf89287f92647f4a9d2a1ce21ad26b81c22a6fc",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_28.hex",
+      "sha256": "1fe46e59af540cbdf219d5f83a4d26e403a6f4e1080dd6653dc786ef63455eac",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_29.hex",
+      "sha256": "c0e6a2774253f5c6c6ac0104896d2cfe33162c1ed9e5c102a623a768872575b3",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_3.hex",
+      "sha256": "52baffabc9fc3f464fdcad5cab414256dc3b50c00011553e318d9b4b28e649f2",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_30.hex",
+      "sha256": "0b1c887dcc89ad5006ff1ed3132028b31e41bfb440b9f7d16ba8a78e3597e6ae",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_31.hex",
+      "sha256": "2ca1cdb166e2c959562adcfeb5bdf49fe8e1d02fd96826e9170b430b07261841",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_32.hex",
+      "sha256": "8d26db26d6684a05a416e4cde18c2fb30de86ca5577299cfd8a616c99474fbe8",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_33.hex",
+      "sha256": "c0aa0c9ba69591372bc81a616152307762699814d61227bcab157629bbd7ee5c",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_34.hex",
+      "sha256": "fb769928b9148cbb283e5d716414985957adf6cf3a0add8fc89fe6358c380786",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_35.hex",
+      "sha256": "ebcf4bcd4935afdb3f497fe8a05b94f61cbcd6f1b8e9a37cc36f63fc9f26e101",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_36.hex",
+      "sha256": "8da6d557c3943d9f8bdb68ba4283471350cdd44d3ad2044bb7e6cc910d3738ae",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_37.hex",
+      "sha256": "f32252d9f0b719f93b0897ed7fa972fa87ef73943dc8ff76c839e18fd796d3e7",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_38.hex",
+      "sha256": "13c82de344ddd75f5f25b51de5026b55bd11e3fe94664cf09eae46c1e104c4c9",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_39.hex",
+      "sha256": "874e3247f067ab1932b49e9bac0cfec6bcec32613fbe990ba4703de58e95e7d2",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_4.hex",
+      "sha256": "35b781db958f71cf682f3d8be690fefb08dae3f33c67ae4381c277056a593112",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_40.hex",
+      "sha256": "94930505234acef35428df8fafacb7e742fc6aebec0af56f4d7390aa5afb0738",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_41.hex",
+      "sha256": "495e620957a250b03ceb8dd101e84023c1867141bfa49420f0c53ce401ce22fc",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_42.hex",
+      "sha256": "a8d8c209e972a0607cb546c48fe1330b7688f5d5fb406ee197949f85f0b18592",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_43.hex",
+      "sha256": "76cc973386274c2e7a237cfcc49fd0482edf5ad79b155e42fb11d686ef08ff04",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_44.hex",
+      "sha256": "81f751e46e3bc9efad2a64b3f0276d6baba475e9853395a80c3f43781d294e55",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_45.hex",
+      "sha256": "5e5e587c1e727e1c139f883ffbb5eb6e357c470ff6572a01cb61a607817bb788",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_46.hex",
+      "sha256": "686e2ce77accb7fb3d480589bf41b18f2675380399aa76b8ff58669b6c648ccd",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_47.hex",
+      "sha256": "81c59861fab9b1920b015bf2f287c3d70049bf6485f86476b32bdb8514ecc3a7",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_48.hex",
+      "sha256": "c97736b7635b9e7059799a866cd7cb92242f15db6ade82539ef8675ac051665d",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_49.hex",
+      "sha256": "0e63aadd7ab0f507a3fc07df5ab24445e64a6b04c0c52a749ef4a58343d560cf",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_5.hex",
+      "sha256": "bac384024fe6f6200591879d8bba0db7a3167b3f0f76fde128ac422712441a84",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_50.hex",
+      "sha256": "a673b0e178dc76aeb59b7bc55f6698a82b27d2862d118dd865f6f73f73ac1754",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_51.hex",
+      "sha256": "fc9f361448f2be2eb6acf23d8e2d8bd484542f0f95482deb9dea4fd1f8b6096b",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_6.hex",
+      "sha256": "f73d7fb3bd48b28c9b972c99bbb010ae2d339dffd47e144b7a58ae0f619fd6bc",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_7.hex",
+      "sha256": "41aca294301b28efacefde4db8fef259714cd352d0cf3e82409eefa3b8fbec2d",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_8.hex",
+      "sha256": "d9fd83e768ee0606ded314118e5139afff2e259a4170dcdafdd44b7ce5d7f643",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    },
+    {
+      "file": "patch_9.hex",
+      "sha256": "ae30247c4234cf1c323489730fd5da1270ea0a03e48da5a487ac5a0909411aef",
+      "minimum": 12,
+      "pairs": 206403,
+      "present_in_initial_parent_set": false
+    }
+  ]
+}

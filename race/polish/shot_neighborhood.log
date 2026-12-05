@@ -1,0 +1,7 @@
+limit 1 | pruned per round 5 | retained 0 | dfs states 0 | gain NO
+limit 2 | pruned per round 185 | retained 0 | dfs states 0 | gain NO
+limit 3 | pruned per round 1530 20 | retained 0 | dfs states 0 | gain NO
+limit 4 | pruned per round 6965 120 45 15 15 15 | retained 0 | dfs states 0 | gain NO
+limit 5 | pruned per round 21015 225 90 75 35 15 5 | retained 720 | dfs states 1655 | gain NO
+limit 6 | pruned per round 45705 160 10 | retained 4780 | dfs states 23654 | gain NO
+limit 7 | pruned per round 81995 165 | retained 15825 | dfs states 146947 | gain NO

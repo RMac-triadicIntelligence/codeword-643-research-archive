@@ -1,0 +1,5 @@
+shift 86186186 core orbits 100 admissible near representatives 696
+success 505 shift 86186186 query 1 removed_orbits 0 output race/orbits/alternate/full500/orbit_505.hex
+success 510 shift 86186186 query 2 removed_orbits 1 output race/orbits/alternate/full500/orbit_510.hex
+level 1 queries 101 nodes 69 cap_events 0 best 510
+level 2 queries 5051 nodes 4473 cap_events 0 best 510

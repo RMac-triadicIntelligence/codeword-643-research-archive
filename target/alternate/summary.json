@@ -1,0 +1,16 @@
+{
+  "ordered_seed_sha256": "18cb45733028206f2be8630252528e1d8d53df34d9e310d242f16706c14fcbd4",
+  "sizes_by_arm": {
+    "central": {
+      "640": 16
+    },
+    "private": {
+      "640": 16
+    },
+    "sharing": {
+      "640": 16
+    }
+  },
+  "trials_across_arms": 48,
+  "verified_pairs_across_trials": 9815040
+}

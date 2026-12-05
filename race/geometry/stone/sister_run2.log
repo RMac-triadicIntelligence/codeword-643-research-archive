@@ -1,0 +1,8 @@
+axis_mask=1 initial_core=572 core_rank=10 pool=130172
+progress 50 best 636 bank 34 nodes 385664
+progress 100 best 636 bank 63 nodes 754151
+progress 150 best 636 bank 94 nodes 1121121
+epoch 167 best 637 parents 4 43 local region 226
+progress 200 best 637 bank 100 nodes 1486729
+progress 250 best 637 bank 100 nodes 1866120
+complete 637 nodes 1935090

@@ -1,0 +1,3 @@
+d 5 mask 25 rank 8 quotient 8388608 cosets at relative distance >=12 58 distance profile Counter({12: 58})
+compatibility graph on deep cosets has 36 edges
+maximal clique-size distribution Counter({2: 40, 4: 12})

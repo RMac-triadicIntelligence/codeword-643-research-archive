@@ -1,0 +1,132 @@
+{
+  "unit": "One bounded clique repair round; varying candidate volumes and node use per round. Core enumeration, filtering, checks and validation replays are separate.",
+  "stages": [
+    {
+      "stage": "Allen pilot",
+      "runs": 1,
+      "epochs_per_run": 12,
+      "refinement_rounds_per_epoch": 300,
+      "seed_or_seed_rule": 7201,
+      "mode": "standard",
+      "local_repair_rounds": 3600
+    },
+    {
+      "stage": "Allen main",
+      "runs": 1,
+      "epochs_per_run": 180,
+      "refinement_rounds_per_epoch": 800,
+      "seed_or_seed_rule": 7202,
+      "mode": "standard",
+      "local_repair_rounds": 144000
+    },
+    {
+      "stage": "24 maximal-core sample",
+      "runs": 24,
+      "epochs_per_run": 8,
+      "refinement_rounds_per_epoch": 380,
+      "seed_or_seed_rule": "7300 + index",
+      "mode": "standard",
+      "local_repair_rounds": 72960
+    },
+    {
+      "stage": "five orbit representatives",
+      "runs": 5,
+      "epochs_per_run": 36,
+      "refinement_rounds_per_epoch": 700,
+      "seed_or_seed_rule": "7600 + index",
+      "mode": "standard",
+      "local_repair_rounds": 126000
+    },
+    {
+      "stage": "sample winner follow-up",
+      "runs": 1,
+      "epochs_per_run": 240,
+      "refinement_rounds_per_epoch": 900,
+      "seed_or_seed_rule": 7501,
+      "mode": "standard",
+      "local_repair_rounds": 216000
+    },
+    {
+      "stage": "two selected orbits; 40 seeds each",
+      "runs": 80,
+      "epochs_per_run": 1,
+      "refinement_rounds_per_epoch": 1500,
+      "seed_or_seed_rule": "8000 + 100 * index + repeat",
+      "mode": "standard",
+      "local_repair_rounds": 120000
+    },
+    {
+      "stage": "alternate 640 to two 641 outputs",
+      "runs": 1,
+      "epochs_per_run": 100,
+      "refinement_rounds_per_epoch": 650,
+      "seed_or_seed_rule": 9001,
+      "mode": "guided",
+      "local_repair_rounds": 65000
+    },
+    {
+      "stage": "641 warm continuation",
+      "runs": 1,
+      "epochs_per_run": 120,
+      "refinement_rounds_per_epoch": 700,
+      "seed_or_seed_rule": 9002,
+      "mode": "guided",
+      "local_repair_rounds": 84000
+    },
+    {
+      "stage": "641 warm seed 9003",
+      "runs": 1,
+      "epochs_per_run": 175,
+      "refinement_rounds_per_epoch": 700,
+      "seed_or_seed_rule": 9003,
+      "mode": "guided",
+      "local_repair_rounds": 122500
+    },
+    {
+      "stage": "641 warm seed 9004",
+      "runs": 1,
+      "epochs_per_run": 95,
+      "refinement_rounds_per_epoch": 550,
+      "seed_or_seed_rule": 9004,
+      "mode": "wide",
+      "local_repair_rounds": 52250
+    },
+    {
+      "stage": "641 warm seed 9005",
+      "runs": 1,
+      "epochs_per_run": 95,
+      "refinement_rounds_per_epoch": 600,
+      "seed_or_seed_rule": 9005,
+      "mode": "wide",
+      "local_repair_rounds": 57000
+    },
+    {
+      "stage": "641 warm seed 9006",
+      "runs": 1,
+      "epochs_per_run": 130,
+      "refinement_rounds_per_epoch": 900,
+      "seed_or_seed_rule": 9006,
+      "mode": "guided",
+      "local_repair_rounds": 117000
+    },
+    {
+      "stage": "642 warm continuation",
+      "runs": 1,
+      "epochs_per_run": 95,
+      "refinement_rounds_per_epoch": 750,
+      "seed_or_seed_rule": 9102,
+      "mode": "guided",
+      "local_repair_rounds": 71250
+    },
+    {
+      "stage": "second 642 warm continuation",
+      "runs": 1,
+      "epochs_per_run": 95,
+      "refinement_rounds_per_epoch": 650,
+      "seed_or_seed_rule": 9103,
+      "mode": "guided",
+      "local_repair_rounds": 61750
+    }
+  ],
+  "total_budgeted_repair_rounds": 1313310
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 9002,
+    "size": 641,
+    "min_distance": 12,
+    "pairs": 205120,
+    "terminal_sha256": "18fabb97160a24f2b1730e16a516dee148dd8263866e18806d9d613c9d29ed69",
+    "log": [
+      "axis_mask=262144 initial_core=568 core_rank=10 pool=130172",
+      "verified_size=641 epochs=120 rounds=700 seed=9002"
+    ]
+  },
+  {
+    "seed": 9003,
+    "size": 642,
+    "min_distance": 12,
+    "pairs": 205761,
+    "terminal_sha256": "31195eef1a21d9e641b188c1fe502d597cfd14edf57bb1e40b637dcec95437b0",
+    "log": [
+      "axis_mask=262144 initial_core=568 core_rank=10 pool=130172",
+      "improvement epoch=37 size=642 unfrozen_pool=1070",
+      "verified_size=642 epochs=175 rounds=700 seed=9003"
+    ]
+  },
+  {
+    "seed": 9004,
+    "size": 642,
+    "min_distance": 12,
+    "pairs": 205761,
+    "terminal_sha256": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad",
+    "log": [
+      "axis_mask=262144 initial_core=568 core_rank=10 pool=130172",
+      "improvement epoch=61 size=642 unfrozen_pool=1083",
+      "verified_size=642 epochs=95 rounds=550 seed=9004"
+    ]
+  },
+  {
+    "seed": 9005,
+    "size": 642,
+    "min_distance": 12,
+    "pairs": 205761,
+    "terminal_sha256": "08f33b34393e7f0bc08f2419ea49f0c45f99ddb7e51a3f33d6f753340ce8aeb7",
+    "log": [
+      "axis_mask=262144 initial_core=568 core_rank=10 pool=130172",
+      "improvement epoch=34 size=642 unfrozen_pool=1722",
+      "verified_size=642 epochs=95 rounds=600 seed=9005"
+    ]
+  },
+  {
+    "seed": 9006,
+    "size": 641,
+    "min_distance": 12,
+    "pairs": 205120,
+    "terminal_sha256": "8dfcb3c37e9e633cacf104a5bff0748308ee603a312fd073064958a8611eabec",
+    "log": [
+      "axis_mask=262144 initial_core=568 core_rank=10 pool=130172",
+      "verified_size=641 epochs=130 rounds=900 seed=9006"
+    ]
+  },
+  {
+    "seed": 9102,
+    "size": 642,
+    "min_distance": 12,
+    "pairs": 205761,
+    "terminal_sha256": "8febdc2103fbb9a88a1d7b0ae91d08500cc44e3d13585058a90bb55a7997aa6c",
+    "log": [
+      "axis_mask=262144 initial_core=566 core_rank=10 pool=130172",
+      "verified_size=642 epochs=95 rounds=750 seed=9102"
+    ]
+  },
+  {
+    "seed": 9103,
+    "size": 642,
+    "min_distance": 12,
+    "pairs": 205761,
+    "terminal_sha256": "9204390374c047ec3879f054b4e27ba4bef5b95387cd07983c9e489acc3d3fff",
+    "log": [
+      "axis_mask=262144 initial_core=565 core_rank=10 pool=130172",
+      "verified_size=642 epochs=95 rounds=650 seed=9103"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+start=633 affinity_weight15=285139
+phase=0 pool=3595
+best=634 phase=0 restart=23 move=59 total=27660
+phase=1 pool=2557
+final=634 total_moves=240000

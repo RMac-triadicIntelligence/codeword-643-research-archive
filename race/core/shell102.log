@@ -1,0 +1,8 @@
+axis_mask=262144 initial_core=572 core_rank=10 pool=130172
+epoch 2000 best 642 rewrites 71
+epoch 4000 best 642 rewrites 118
+epoch 6000 best 642 rewrites 176
+epoch 8000 best 642 rewrites 232
+epoch 10000 best 642 rewrites 300
+epoch 12000 best 642 rewrites 370
+complete epochs 12000 cap 6000 nodes 27295777 best 642

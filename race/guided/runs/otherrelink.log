@@ -1,0 +1,4 @@
+axis_mask=262144 initial_core=562 core_rank=10 pool=130172
+completed 100 current 642 best 642
+completed 200 current 641 best 642
+complete 275 epochs 15000 steps best 642

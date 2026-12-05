@@ -1,0 +1,26 @@
+{
+  "maximum": 572,
+  "orbits": [
+    {
+      "file": "core_00.hex",
+      "orbit_size": 155
+    },
+    {
+      "file": "core_01.hex",
+      "orbit_size": 155
+    },
+    {
+      "file": "core_02.hex",
+      "orbit_size": 31
+    },
+    {
+      "file": "core_03.hex",
+      "orbit_size": 31
+    },
+    {
+      "file": "core_04.hex",
+      "orbit_size": 155
+    }
+  ],
+  "stabilizer": 155
+}

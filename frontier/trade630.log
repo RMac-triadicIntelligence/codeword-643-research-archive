@@ -1,0 +1,6 @@
+start=630 pool=46262
+best=631 restart=0 step=0 cumulative=1
+best=632 restart=0 step=1 cumulative=2
+best=633 restart=0 step=4 cumulative=5
+best=634 restart=0 step=5 cumulative=6
+final=634 completed=300

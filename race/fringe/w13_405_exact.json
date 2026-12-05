@@ -1,0 +1,8 @@
+{
+  "fixed": 405,
+  "candidates": 95,
+  "conflict_edges": 300,
+  "exact_free_independence_number": 36,
+  "exact_maximum_containing_all_fixed": 441,
+  "memoized_subproblems": 8443
+}

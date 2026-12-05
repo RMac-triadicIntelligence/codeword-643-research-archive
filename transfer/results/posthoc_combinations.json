@@ -1,0 +1,534 @@
+{
+  "purpose": "Post hoc combinations of already discovered patches within the same run and arm",
+  "histograms": {
+    "private": {
+      "631": 6,
+      "632": 6
+    },
+    "shared": {
+      "631": 6,
+      "632": 6
+    },
+    "shuffled": {
+      "631": 8,
+      "632": 4
+    },
+    "fixed": {
+      "631": 7,
+      "632": 5
+    },
+    "central": {
+      "631": 6,
+      "632": 6
+    }
+  },
+  "trials": [
+    {
+      "run": 83101,
+      "arm": "private",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83101,
+      "arm": "shared",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83101,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83101,
+      "arm": "fixed",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83101,
+      "arm": "central",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83102,
+      "arm": "private",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "run": 83102,
+      "arm": "shared",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83102,
+      "arm": "shuffled",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83102,
+      "arm": "fixed",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83102,
+      "arm": "central",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83103,
+      "arm": "private",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83103,
+      "arm": "shared",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83103,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83103,
+      "arm": "fixed",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83103,
+      "arm": "central",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83104,
+      "arm": "private",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83104,
+      "arm": "shared",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83104,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83104,
+      "arm": "fixed",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83104,
+      "arm": "central",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83105,
+      "arm": "private",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83105,
+      "arm": "shared",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83105,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83105,
+      "arm": "fixed",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83105,
+      "arm": "central",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83106,
+      "arm": "private",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83106,
+      "arm": "shared",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83106,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83106,
+      "arm": "fixed",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83106,
+      "arm": "central",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83107,
+      "arm": "private",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83107,
+      "arm": "shared",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83107,
+      "arm": "shuffled",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83107,
+      "arm": "fixed",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83107,
+      "arm": "central",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83108,
+      "arm": "private",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83108,
+      "arm": "shared",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83108,
+      "arm": "shuffled",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83108,
+      "arm": "fixed",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83108,
+      "arm": "central",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83109,
+      "arm": "private",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83109,
+      "arm": "shared",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83109,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83109,
+      "arm": "fixed",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83109,
+      "arm": "central",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83110,
+      "arm": "private",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83110,
+      "arm": "shared",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83110,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83110,
+      "arm": "fixed",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83110,
+      "arm": "central",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83111,
+      "arm": "private",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83111,
+      "arm": "shared",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83111,
+      "arm": "shuffled",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83111,
+      "arm": "fixed",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83111,
+      "arm": "central",
+      "size": 631,
+      "witness_ids": [
+        "1"
+      ]
+    },
+    {
+      "run": 83112,
+      "arm": "private",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83112,
+      "arm": "shared",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83112,
+      "arm": "shuffled",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83112,
+      "arm": "fixed",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "run": 83112,
+      "arm": "central",
+      "size": 632,
+      "witness_ids": [
+        "1",
+        "3"
+      ]
+    }
+  ]
+}

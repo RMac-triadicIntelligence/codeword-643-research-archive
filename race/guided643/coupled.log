@@ -1,0 +1,6 @@
+axis_mask=33554432 initial_core=562 core_rank=10 pool=130172
+switchbest 640 trial 0 switched 5 axes 5 pivot 638 allowed 353
+switchbest 641 trial 3 switched 3 axes 3 pivot 641 allowed 407
+switchbest 642 trial 20 switched 2 axes 2 pivot 642 allowed 666
+switchbest 643 trial 44 switched 2 axes 2 pivot 642 allowed 843
+complete best_switched 643 max_relocated 11 max_axes 11 catalog 138602 flips 7091 pivots 634=34 635=57 636=78 637=92 638=111 639=150 640=169 641=168 642=40 fits 634=12 635=53 636=63 637=91 638=102 639=167 640=171 641=183 642=56 643=1

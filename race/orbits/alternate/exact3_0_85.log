@@ -1,0 +1,10 @@
+through 0 trials 2 branches 2 nodes 268 maxpool 92 best 642
+through 10 trials 232 branches 232 nodes 78819 maxpool 153 best 642
+through 20 trials 1562 branches 1562 nodes 639104 maxpool 156 best 642
+through 30 trials 4992 branches 4992 nodes 1964918 maxpool 156 best 642
+through 40 trials 11522 branches 11562 nodes 4714007 maxpool 156 best 642
+through 50 trials 22152 branches 22202 nodes 8347414 maxpool 165 best 642
+through 60 trials 37882 branches 37942 nodes 13990293 maxpool 165 best 642
+through 70 trials 59712 branches 59782 nodes 22066225 maxpool 165 best 642
+through 80 trials 88642 branches 88722 nodes 31904483 maxpool 165 best 642
+finished 0 85 trials 102426 branches 102510 nodes 36790533 maxpool 165 best 642

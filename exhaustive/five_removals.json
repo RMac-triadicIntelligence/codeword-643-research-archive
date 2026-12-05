@@ -1,0 +1,19 @@
+{
+  "seed_size": 640,
+  "max_removed": 5,
+  "connected_unions_checked": {
+    "0": 1,
+    "1": 4,
+    "2": 150,
+    "3": 944,
+    "4": 6432,
+    "5": 45986
+  },
+  "unions_with_more_candidates_than_blockers": {
+    "3": 1,
+    "4": 4,
+    "5": 17
+  },
+  "improving_connected_removal_sets": 0,
+  "example_per_positive_set": []
+}

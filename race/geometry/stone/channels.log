@@ -1,0 +1,5 @@
+pool 129600 channels 256 sizes Counter({510: 160, 500: 96})
+stone_map0.hex all optimum pair sizes [(643, 256)]
+d3_follow.hex all optimum pair sizes [(642, 256)]
+gold_d3_642.hex all optimum pair sizes [(642, 256)]
+d3_wide.hex all optimum pair sizes [(642, 256)]

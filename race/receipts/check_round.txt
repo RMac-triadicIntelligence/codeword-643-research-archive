@@ -1,0 +1,9 @@
+stone_643.hex: 643 words, weight 15, 206,403 pairs, minimum 12, SHA-256 2965e01080a94d7f5cb8ff6e8409d2397231bc6e6e2a034eb0ba020bb4239522
+fringe_w13_441.hex: 441 words, weight 13, 97,020 pairs, minimum 12, SHA-256 5d8ee426cb1daf3766a8d4aab965b71a25361b13adbeb6bda74b00a96f206d8f
+643 distinct words of weight 15. All 206403 unordered pairs checked. Minimum distance 12.
+Ceilings of the ten conditional bounds: [-18981830717, -6026179620, -1171907150, -110148, -41036, -66962284, -872, -2752, -167387314, -1851]
+Largest exact value: -91770437/105183 at intersection 6
+An assumed 2500-word code gives a negative expectation. Upper bound 2499.
+The reconstructed 643-word list is byte-identical.
+Both calculations agree exactly on all 50 row-by-overlap values.
+Both constructions reproduce byte for byte.

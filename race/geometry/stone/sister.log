@@ -1,0 +1,6 @@
+images 155 distinct patch words 7750
+core_00 best legal transplant 643 histogram [(572, 125), (573, 25), (643, 5)]
+core_01 best legal transplant 573 histogram [(572, 145), (573, 10)]
+core_02 best legal transplant 573 histogram [(572, 143), (573, 12)]
+core_03 best legal transplant 573 histogram [(572, 144), (573, 11)]
+core_04 best legal transplant 573 histogram [(572, 129), (573, 26)]

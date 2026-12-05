@@ -1,0 +1,17 @@
+{
+  "size": 641,
+  "pairs": 205120,
+  "minimum": 12,
+  "histogram": {
+    "12": 57438,
+    "14": 657,
+    "16": 105073,
+    "18": 457,
+    "20": 40786,
+    "22": 42,
+    "24": 667
+  },
+  "intersection_with_original_640": 0,
+  "retained_of_starting_572": 568,
+  "witness_sha256": "7114a1cc6b6deb481d517c3b713c75ccad35596d5dd1a53bb1f8d42fdb2dbd24"
+}

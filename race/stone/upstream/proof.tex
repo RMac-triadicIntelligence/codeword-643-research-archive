@@ -1,0 +1,150 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.84in,top=0.73in,bottom=0.72in,footskip=0.33in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,array,xcolor,hyperref}
+\definecolor{ink}{HTML}{18313B}
+\definecolor{accent}{HTML}{226261}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Explicit bounds for A(32,12,15)},pdfauthor={Blake Stone, with computational assistance from OpenAI Codex}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\HH}{d_{\mathrm H}}
+\newcommand{\heading}[1]{\par\vspace{0.65em}{\large\bfseries\color{ink}#1}\par\vspace{0.23em}}
+\newcommand{\smallhead}[1]{\par\vspace{0.46em}\noindent\textbf{#1}\enspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.3em}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\raggedbottom
+\begin{document}
+{\small\scshape\color{accent} Coding theory \hfill Research note, 5 December 2026}\par
+\vspace{0.2em}
+{\LARGE\bfseries\color{ink} Explicit bounds for \(A(32,12,15)\)}\par
+\textbf{Theorem.} The maximum size of a family of binary words of length \(32\), constant weight \(15\), and pairwise Hamming distance at least \(12\) satisfies
+\[
+\boxed{\quad 643\;\leq\; A(32,12,15)\;\leq\;2499.\quad}
+\]
+An explicit family proves the lower bound. For the upper bound, five nonnegative coordinate statistics give a strictly negative expectation in any hypothetical family of 2,500 words. The exact maximum remains open.
+
+\heading{1. An explicit family of 643 words}
+Represent a word by an eight-digit hexadecimal integer. Bit \(0\) is the least significant bit and addition of words is XOR. Let \(L\) be the binary span of the following ten generators.
+\begin{center}\small\ttfamily
+401ABC94\quad 0819EB06\quad 801328E7\quad 200D5E4A\quad 101587C3\\
+0114DFBE\quad 041FDD65\quad 00994739\quad 004CA39D\quad 002651CF
+\end{center}
+Form the \(2^{10}\) subset sums, XOR each with \texttt{001714F8}, and retain those of weight 15. This gives 572 words. Delete the following ten.
+\begin{center}\small\ttfamily
+11A95A73\quad 402BF9A3\quad 60BFE0D0\quad 64866C7A\quad A1511E76\\
+A8E33C38\quad B085A2AF\quad B5C203E9\quad C12C0EFA\quad E846965A
+\end{center}
+Adjoin the following 81 words.
+\begin{center}\small\ttfamily
+0355BE91\enspace 065E3876\enspace 06B0A6E7\enspace 072C9D4E\enspace 078D5B51\enspace 0A8F52AB\enspace 0F3A5C23\enspace 133764C6\\
+1B82AED4\enspace 1BEEB006\enspace 1E0C45E7\enspace 1F09919D\enspace 22ABD447\enspace 26964E69\enspace 278A0F87\enspace 2AA93E19\\
+2ADDC132\enspace 2B526593\enspace 2EA3C958\enspace 32A831EB\enspace 3671247A\enspace 3783A2A9\enspace 3AF72A40\enspace 42A6F0F4\\
+42E0DDC9\enspace 439EA989\enspace 43E338A3\enspace 474BC58A\enspace 4A049FBC\enspace 4E74D262\enspace 52F92398\enspace 563148B7\\
+5A57861A\enspace 5A9E4853\enspace 5E8B3740\enspace 6381726E\enspace 66BD8254\enspace 67270CD1\enspace 6A0BA47C\enspace 6E84255B\\
+7316DD04\enspace 7B02172B\enspace 7BC191E0\enspace 7BD4089C\enspace 7E6DE008\enspace 82699B17\enspace 8671C52D\enspace 8AF03D32\\
+8E51738A\enspace 9309547B\enspace 9342C7E1\enspace 96C5A827\enspace 9E825275\enspace A230E9F1\enspace A24D6369\enspace AA43F0A5\\
+ABC60734\enspace AE110B76\enspace AFF808C1\enspace B2A48AEC\enspace BA435D42\enspace BB30CE09\enspace BED8440E\enspace BF243431\\
+C27A6554\enspace C3AC649A\enspace C3D11F44\enspace C73C0327\enspace C7C9B038\enspace D29CD3C0\enspace D30438CF\enspace D7080FD8\\
+DF523484\enspace E2D72186\enspace E642CE26\enspace EA6E0D88\enspace EB21A18B\enspace EFA2428C\enspace F22AF882\enspace F2EB0071\\
+F7055192
+\end{center}
+The result consists of \(572-10+81=643\) distinct words of weight 15. For every unordered pair \(x,y\), count the set bits in \(x\mathbin{\mathrm{XOR}}y\). The resulting complete histogram is
+\begin{center}
+\begin{tabular}{lrrrrrrr}\toprule
+Distance & 12 & 14 & 16 & 18 & 20 & 22 & 24\\
+Unordered pairs & 57,364 & 710 & 105,668 & 558 & 41,333 & 79 & 691\\\bottomrule
+\end{tabular}
+\end{center}
+The counts sum to \(\binom{643}{2}=206{,}403\), and the smallest distance is 12. This proves the lower bound. The full word list and a checker that reads it directly accompany this note.
+
+\smallhead{Earlier constructions.} The search used a subfamily of Drake Stapleton's 630-word seed. William Echols reported and verified a 633-word follow-up on December 4. On December 5, Brouwer's table listed \(640\) (credited to Aleksander Allen) and \(2511\) for this cell. See the sources on page 3.
+
+\newpage
+\heading{2. Five inequalities for a hypothetical 2,500-word code}
+Suppose \(\mathcal C\) has \(M=2500\) words. Identify every word with its 15-element support. Distinct supports \(X,Y\) have overlap \(s\in\{0,\dots,9\}\), since \(\HH(X,Y)=30-2s\).
+
+A \emph{mark} chooses a uniform ordered list of distinct coordinates. The first \(a\) must be in \(X\), the next \(b\) must be outside \(X\), and the others form ordered blocks of sizes \(d_1,\dots,d_p\). Let \(h_X=0\) if a requirement fails. Otherwise \(h_X\) is the product of the block factors. A block of size \(d\) contributes \(1\) if full, \((-1)^{d-1}\) if empty, and \(0\) otherwise. The empty product is 1.
+
+There are \(n=32-a-b-\sum d_i\) fresh coordinates. For a given mark define
+\[
+ Z=\sum_{X\in\mathcal C}h_X,\quad U_i=\sum_{X\in\mathcal C}h_X\,1_{i\in X},\quad
+ \bar U=\tfrac1n\sum_i U_i,\quad V=\tfrac1n\sum_i(U_i-\bar U)^2.
+\]
+Write \(z=Z-\alpha,\ t=\bar U-\beta\). Each row below specifies
+\[
+ q=A+Bz+Ct+Dz^2+Ezt+Ft^2+GV .
+\]
+The two centers are fixed integers. The last column gives the positive multiplier \(\lambda\).
+\begin{center}\small
+\setlength{\tabcolsep}{4.3pt}
+\begin{tabular}{clrr|rrrrrrr|r}\toprule
+Row & \((a,b;\ d_1,\ldots,d_p)\) & \(\alpha\) & \(\beta\) & \(A\)&\(B\)&\(C\)&\(D\)&\(E\)&\(F\)&\(G\)&\(\lambda\)\\\midrule
+1 & \((4,0;\ \varnothing)\) & 94 & 37 & $-156$ & $-440$ & 0 & 139 & 0 & 0 & 2352 & 87\\
+2 & \((1,1;\ 2,2)\) & $-20$ & $-8$ & 6 & 54 & $-117$ & 50 & $-208$ & 221 & 52 & 19417\\
+3 & \((0,1;\ 2,2,2)\) & 4 & 4 & 24 & 192 & $-400$ & 183 & $-750$ & 775 & 150 & 1429\\
+4 & \((0,0;\ 2,2,2,2)\) & 6 & 1 & 120 & 176 & $-352$ & 61 & $-240$ & 240 & 48 & 11813\\
+5 & \((1,0;\ 2,3)\) & $-21$ & $-13$ & 20 & $-221$ & 442 & 221 & $-884$ & 884 & 208 & 2049\\\bottomrule
+\end{tabular}
+\end{center}
+\smallhead{Claim.} Each \(q\) is nonnegative for every placement of its mark. Put \(j=nt=\sum_i(U_i-\beta)\), and let \(r\) be the least nonnegative residue of \(j\) modulo \(n\). Among integer entries of fixed sum, the minimum variance occurs when they differ by at most one. Thus \(V\geq r(n-r)/n^2\). In row 1 we have \(\sum_i U_i=11Z\). In every other row, put \(g=\gcd(d_1,\ldots,d_p)\). Each word contributing to \(Z\) occupies whole marked blocks, so
+\[
+ j+n\beta\equiv(15-a)(z+\alpha)\pmod g .
+\]
+For rows 2--5, set \(P(z)=4F(A+Bz+Dz^2)-(C+Ez)^2\). If \(P(z)\geq0\), the quadratic in \(t\) is nonnegative on the real line. Otherwise take each eligible residue \(j_0\bmod ng\) and choose \(j\equiv j_0\bmod ng\) nearest to \(-n(C+Ez)/(2F)\). This minimizes the lower bound for \(q\) in that residue. The following table gives the remaining checks, in increasing order of \(z\).
+\begin{center}\small
+\begin{tabular}{clrl}\toprule
+Row & \(P(z)\) or literal base & \(z\) to check & Minimum of \(n^2\) times the lower bound\\\midrule
+1 & \(139z^2-440z-156\) & \(0,\ldots,3\) & \(0,43904,0,0\)\\
+2 & \(936z^2-936z-8385\) & \(-2,\ldots,3\) & \(5408,0,0,0,0,5408\)\\
+3 & \(4800z^2-4800z-85600\) & \(-3,\ldots,4\) & \(7500,7500,0,0,0,0,7500,7500\)\\
+4 & \(960z^2-8704\) & \(-3,\ldots,3\) & \(4608,2304,0,0,0,2304,4608\)\\
+5 & \(-124644\) & \(0,1\) & \(0,0\)\\\bottomrule
+\end{tabular}
+\end{center}
+Row 1 uses \(j=11Z-n\beta\). In row 5 the part independent of \(V\) equals \(20+221(z-2t)(z-2t-1)\). The substitution \((z,j)\mapsto(z+2,j+n)\) preserves this expression and \(r\), and \(g=1\). Thus the two displayed values cover every integer \(z\). This proves the claim.
+
+\newpage
+\heading{3. Averaging over pairs gives a contradiction}
+For a mark and a fixed word \(X\), put \(\bar x=|X\cap\{\text{fresh coordinates}\}|/n\).
+Set \(m_0=M\E h_X,\ m_1=M\E(h_X\bar x)\). Uniform choice of the mark makes these independent of \(X\). For a pair of words put \(\bar b=|X\cap Y\cap\{\text{fresh coordinates}\}|/n\), define \(\bar y\) analogously, and set
+\[
+ K(s)=\E\!\left[h_Xh_Y\{D+E\bar y+F\bar x\bar y+G(\bar b-\bar x\bar y)\}\right],\qquad
+ s=|X\cap Y|.
+\]
+Expansion of \(q\) gives \(\E q=L+\sum_{X,Y\in\mathcal C}K(|X\cap Y|)\), where
+\[
+\begin{split}
+ L={}&A+B(m_0-\alpha)+C(m_1-\beta)+D(\alpha^2-2\alpha m_0)\\
+     &+E(\alpha\beta-\alpha m_1-\beta m_0)+F(\beta^2-2\beta m_1).
+\end{split}
+\]
+For example, the kernel for \(V\) follows from \(V=n^{-1}\sum_i U_i^2-\bar U^2\). Thus this identity holds for every possible code, irrespective of its symmetry.
+
+\smallhead{How to evaluate the expectations.} For a pair of overlap \(s\), the four coordinate classes \(11,10,01,00\) have sizes \(N=(s,15-s,15-s,s+2)\). Assign the \(a\) required ones to \(11\), the \(b\) required zeros to \(00\), and each whole block to any one class. If \(u_i\) positions are assigned to class \(i\), the probability is \(\prod_i (N_i)_{u_i}/(32)_{\sum u_i}\), with falling factorials and zero for impossible assignments. Multiply by \((-1)^{d-1}\) for every block of size \(d\) in \(10\) or \(01\). The remaining class sizes give \(\bar x,\bar y,\bar b\) directly. These are exactly the assignments with \(h_Xh_Y\ne0\). The same rule on classes \(1,0\) of sizes \(15,17\), with sign \((-1)^{d-1}\) for an empty block, gives \(m_0,m_1\).
+
+Let \(p_s\) be the fraction of ordered \emph{distinct} codeword pairs of overlap \(s\). Including the \(M\) diagonal pairs of overlap 15 separately, the weighted statistic satisfies
+\[
+ 0\leq\sum_{\text{rows }i}\lambda_i \E q_i=\sum_{s=0}^9 p_s H(s),\qquad
+ H(s)=\sum_i\lambda_i\big[L_i+M K_i(15)+M(M-1)K_i(s)\big].
+\]
+The counting formula above gives these integer ceilings.
+\begin{center}
+\begin{tabular}{rr@{\qquad\qquad}rr}\toprule
+\(s\) & \(\lceil H(s)\rceil\) & \(s\) & \(\lceil H(s)\rceil\) \\\midrule
+0 & $-18{,}981{,}830{,}717$ & 5 & $-66{,}962{,}284$\\
+1 & $-6{,}026{,}179{,}620$ & 6 & $-872$\\
+2 & $-1{,}171{,}907{,}150$ & 7 & $-2{,}752$\\
+3 & $-110{,}148$ & 8 & $-167{,}387{,}314$\\
+4 & $-41{,}036$ & 9 & $-1{,}851$\\\bottomrule
+\end{tabular}
+\end{center}
+The largest exact value is \(H(6)=-91{,}770{,}437/105{,}183<0\). Since \(p_s\geq0\) and \(\sum p_s=1\), this contradicts nonnegativity. Every larger code would contain 2,500 words. Hence \(A(32,12,15)\leq2499\). \(\square\)
+
+\smallhead{Reproduction.} In the accompanying directory, run \texttt{python3 verify.py} with Python 3.10 or later. It checks the raw word list, the integer inequalities and all ten signs using the standard library. Run \texttt{python3 generate\_643.py} to reconstruct the code and verify a second upper-bound certificate. The repository also supplies the \href{https://github.com/blakestone-x/math/tree/main/constant-weight-32-12-15}{source files and certificates}.
+
+\smallhead{Sources.} A.\,E. Brouwer, \href{https://aeb.win.tue.nl/codes/Andw.html}{\emph{Bounds for binary constant weight codes}}, \(d=12,n=32,w=15\), consulted 5 December 2026. D.\ Stapleton, \href{https://aeb.win.tue.nl/codes/cwc/d12/a32.12.15.630H}{630-word seed}. W.\ Echols, \href{https://echo.ls/dots-cwc/}{\emph{My OpenAI Dot made a discovery without me asking}}, 4 December 2026.
+\end{document}

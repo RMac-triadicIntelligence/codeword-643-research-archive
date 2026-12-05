@@ -1,0 +1,10 @@
+visited 565722720
+blockers count_including_seed
+0 0
+1 644
+2 151
+3 804
+4 3644
+5 10569
+6 22351
+7 40882

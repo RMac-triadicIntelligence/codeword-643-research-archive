@@ -1,0 +1,98 @@
+{
+  "screenshot_642.hex": {
+    "size": 642,
+    "weight": 15,
+    "min_distance": 12,
+    "pairs": 205761,
+    "distance_histogram": {
+      "12": 57450,
+      "14": 695,
+      "16": 105495,
+      "18": 455,
+      "20": 40926,
+      "22": 35,
+      "24": 705
+    },
+    "sha256_file": "250cc3d4123357526788a4f689acf9ffcee8dc236167569dab853ff00c7a5797"
+  },
+  "screenshot_440.hex": {
+    "size": 440,
+    "weight": 13,
+    "min_distance": 12,
+    "pairs": 96580,
+    "distance_histogram": {
+      "12": 32110,
+      "14": 55,
+      "16": 49735,
+      "18": 25,
+      "20": 14585,
+      "24": 70
+    },
+    "sha256_file": "b407eec234e6ea948c7581f493a997a7cf3ab8221a1ee4033b670758c5a6b99b"
+  },
+  "aligned_dot_0.hex": {
+    "size": 642,
+    "weight": 15,
+    "min_distance": 12,
+    "pairs": 205761,
+    "distance_histogram": {
+      "12": 57450,
+      "14": 695,
+      "16": 105495,
+      "18": 455,
+      "20": 40926,
+      "22": 35,
+      "24": 705
+    },
+    "sha256_file": "19ce1ffea704e0f2c6473f6a48ad557ffbb8c83037678a65b062a61bf4ea5265"
+  },
+  "alternate114_seed.hex": {
+    "size": 642,
+    "weight": 15,
+    "min_distance": 12,
+    "pairs": 205761,
+    "distance_histogram": {
+      "12": 57135,
+      "14": 755,
+      "16": 105595,
+      "18": 520,
+      "20": 40931,
+      "22": 65,
+      "24": 760
+    },
+    "sha256_file": "b942952520f42479ac587c628c96f78bce593192550e8aecc0c0d4e1a61088f9"
+  },
+  "reference/structure/alternate_642.hex": {
+    "size": 642,
+    "weight": 15,
+    "min_distance": 12,
+    "pairs": 205761,
+    "distance_histogram": {
+      "12": 57424,
+      "14": 709,
+      "16": 105379,
+      "18": 501,
+      "20": 41026,
+      "22": 47,
+      "24": 674,
+      "26": 1
+    },
+    "sha256_file": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  "reference/structure/wide_642.hex": {
+    "size": 642,
+    "weight": 15,
+    "min_distance": 12,
+    "pairs": 205761,
+    "distance_histogram": {
+      "12": 57330,
+      "14": 739,
+      "16": 105398,
+      "18": 515,
+      "20": 41046,
+      "22": 47,
+      "24": 686
+    },
+    "sha256_file": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "seed_size": 640,
+  "max_removed": 3,
+  "realized_blocker_unions_checked": {
+    "0": 1,
+    "1": 4,
+    "2": 156,
+    "3": 1541
+  },
+  "improving_removal_sets": 0,
+  "improvements": []
+}

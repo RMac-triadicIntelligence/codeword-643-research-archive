@@ -1,0 +1,24 @@
+{
+  "construction": "Aleksander Allen, email to Andries E. Brouwer, December 5, 2026",
+  "retrieved_date": "2026-12-05",
+  "source_url": "https://aeb.win.tue.nl/codes/cwc/d12/a32.12.15.640H",
+  "table_url": "https://aeb.win.tue.nl/codes/Andw.html#d12",
+  "original_sha256": "dee87224b741082922658d6a59bb5618bf711abf50df6bf24c484b5ddf95f200",
+  "normalized_sha256": "71b88f6efcfcf8dd8ab44965a0b54a9318cb61d238ee7f3c0a9b3a904b5e539e",
+  "size": 640,
+  "distinct": 640,
+  "length": 32,
+  "constant_weight": 15,
+  "minimum_distance": 12,
+  "pairs": 204480,
+  "distance_histogram": {
+    "12": 56389,
+    "14": 1061,
+    "16": 104411,
+    "18": 887,
+    "20": 40897,
+    "22": 128,
+    "24": 705,
+    "26": 2
+  }
+}

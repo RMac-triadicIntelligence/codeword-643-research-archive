@@ -1,0 +1,262 @@
+{
+  "630": {
+    "best": 631,
+    "first_gain_observation_if_present": {
+      "central": [
+        null,
+        1598,
+        null,
+        927,
+        null,
+        2622,
+        null,
+        null,
+        null,
+        null,
+        927,
+        584,
+        1173,
+        null,
+        null,
+        null
+      ],
+      "private": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sharing": [
+        null,
+        null,
+        null,
+        927,
+        null,
+        2622,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1975,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "sharing_vs": {
+      "central": {
+        "loss": 3,
+        "tie": 13,
+        "win": 0
+      },
+      "private": {
+        "loss": 0,
+        "tie": 13,
+        "win": 3
+      }
+    },
+    "sizes": {
+      "central": {
+        "630": 10,
+        "631": 6
+      },
+      "private": {
+        "630": 16
+      },
+      "sharing": {
+        "630": 13,
+        "631": 3
+      }
+    },
+    "trials_starting_per_arm": 16,
+    "verified_pairs_across_trials": 9516150,
+    "witness_arm": "central",
+    "witness_trial": 2
+  },
+  "633": {
+    "best": 633,
+    "first_gain_observation_if_present": {
+      "central": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "private": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sharing": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "sharing_vs": {
+      "central": {
+        "loss": 0,
+        "tie": 16,
+        "win": 0
+      },
+      "private": {
+        "loss": 0,
+        "tie": 16,
+        "win": 0
+      }
+    },
+    "sizes": {
+      "central": {
+        "633": 16
+      },
+      "private": {
+        "633": 16
+      },
+      "sharing": {
+        "633": 16
+      }
+    },
+    "trials_starting_per_arm": 16,
+    "verified_pairs_across_trials": 9601344,
+    "witness_arm": "private",
+    "witness_trial": 1
+  },
+  "640": {
+    "best": 640,
+    "first_gain_observation_if_present": {
+      "central": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "private": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sharing": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "sharing_vs": {
+      "central": {
+        "loss": 0,
+        "tie": 16,
+        "win": 0
+      },
+      "private": {
+        "loss": 0,
+        "tie": 16,
+        "win": 0
+      }
+    },
+    "sizes": {
+      "central": {
+        "640": 16
+      },
+      "private": {
+        "640": 16
+      },
+      "sharing": {
+        "640": 16
+      }
+    },
+    "trials_starting_per_arm": 16,
+    "verified_pairs_across_trials": 9815040,
+    "witness_arm": "private",
+    "witness_trial": 1
+  }
+}

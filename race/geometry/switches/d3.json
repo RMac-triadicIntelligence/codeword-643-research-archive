@@ -1,0 +1,322 @@
+[
+ {
+  "index": 0,
+  "q": "00000000",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 1,
+  "q": "88888888",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 118,
+  "q": "CAAC0660",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 119,
+  "q": "42248EE8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 150,
+  "q": "3A603A60",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 151,
+  "q": "B2E8B2E8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 224,
+  "q": "F0CC3C00",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 225,
+  "q": "7844B488",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 286,
+  "q": "903ACA60",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 287,
+  "q": "18B242E8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 360,
+  "q": "5A96CC00",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 361,
+  "q": "D21E4488",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 392,
+  "q": "AA5AF000",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 393,
+  "q": "22D27888",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 510,
+  "q": "60F6F660",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 511,
+  "q": "E87E7EE8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 516,
+  "q": "5500AA00",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 517,
+  "q": "DD882288",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 626,
+  "q": "9FACAC60",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 627,
+  "q": "172424E8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 658,
+  "q": "6F609060",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 659,
+  "q": "E7E818E8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 740,
+  "q": "A5CC9600",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 741,
+  "q": "2D441E88",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 794,
+  "q": "C53A6060",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 795,
+  "q": "4DB2E8E8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 876,
+  "q": "0F966600",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 877,
+  "q": "871EEE88",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 908,
+  "q": "FF5A5A00",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 909,
+  "q": "77D2D288",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 1018,
+  "q": "35F65C60",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ },
+ {
+  "index": 1019,
+  "q": "BD7ED4E8",
+  "nonfour": 0,
+  "observed": [
+   12,
+   16,
+   20
+  ]
+ }
+]

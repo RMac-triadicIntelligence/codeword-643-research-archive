@@ -1,0 +1,22 @@
+{
+  "seed_size": 633,
+  "scope": "affine span of fixed seed; tight removal sets, k=1,2,3; one +1 witness per set",
+  "coverage": {
+    "1": {
+      "tight_drop_sets_examined": 30,
+      "replacement_subsets_tested_through_first_witness": 0,
+      "drop_sets_with_improvement": 0
+    },
+    "2": {
+      "tight_drop_sets_examined": 851,
+      "replacement_subsets_tested_through_first_witness": 5,
+      "drop_sets_with_improvement": 0
+    },
+    "3": {
+      "tight_drop_sets_examined": 19770,
+      "replacement_subsets_tested_through_first_witness": 209,
+      "drop_sets_with_improvement": 0
+    }
+  },
+  "witnesses": []
+}

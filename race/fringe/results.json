@@ -1,0 +1,174 @@
+{
+  "all_pairs_check_weight13": {
+    "length": 32,
+    "weight": 13,
+    "required_distance": 12,
+    "size": 441,
+    "checked_pairs": 97020,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 31944,
+      "14": 69,
+      "16": 50112,
+      "18": 31,
+      "20": 14776,
+      "22": 3,
+      "24": 85
+    },
+    "canonical_sorted_hex_sha256": "5d8ee426cb1daf3766a8d4aab965b71a25361b13adbeb6bda74b00a96f206d8f"
+  },
+  "conditional_optimum_for_405": {
+    "fixed": 405,
+    "candidates": 95,
+    "conflict_edges": 300,
+    "exact_free_independence_number": 36,
+    "exact_maximum_containing_all_fixed": 441,
+    "memoized_subproblems": 8443
+  },
+  "heuristic_searches": {
+    "first": {
+      "best": 642,
+      "clique_nodes": 4370492
+    },
+    "dot": {
+      "best": 642,
+      "clique_nodes": 14553322
+    },
+    "global": {
+      "best": 642,
+      "clique_nodes": 28559235
+    },
+    "kick": {
+      "best": 642,
+      "clique_nodes": 31187206
+    },
+    "kick114": {
+      "best": 642,
+      "clique_nodes": 13639320
+    },
+    "gold": {
+      "best": 642,
+      "clique_nodes": 32758856
+    },
+    "mix": {
+      "best": 642,
+      "clique_nodes": 15782688
+    },
+    "w13": {
+      "best": 441,
+      "clique_nodes": 23830657
+    },
+    "w13_follow": {
+      "best": 441,
+      "clique_nodes": 26180509
+    },
+    "w13_global": {
+      "best": 441,
+      "clique_nodes": 22086006
+    },
+    "w13_replay": {
+      "best": 441,
+      "clique_nodes": 6696514
+    },
+    "w13_seed_a": {
+      "best": 441,
+      "clique_nodes": 21625732
+    },
+    "w13_seed_b": {
+      "best": 441,
+      "clique_nodes": 19962690
+    },
+    "w13_seed_c": {
+      "best": 441,
+      "clique_nodes": 16032776
+    }
+  },
+  "global_exact_exchange_checks": {
+    "dot642_trade5": {
+      "seed_size": 642,
+      "exhaustively_excluded_removal_count_through": 5,
+      "connected_blocker_sets_by_size": {
+        "0": 0,
+        "1": 5,
+        "2": 175,
+        "3": 1555,
+        "4": 11215,
+        "5": 94530
+      }
+    },
+    "gold642_trade5": {
+      "seed_size": 642,
+      "exhaustively_excluded_removal_count_through": 5,
+      "connected_blocker_sets_by_size": {
+        "0": 0,
+        "1": 21,
+        "2": 202,
+        "3": 1717,
+        "4": 12606,
+        "5": 111576
+      }
+    },
+    "w13_441_trade3": {
+      "seed_size": 441,
+      "exhaustively_excluded_removal_count_through": 3,
+      "connected_blocker_sets_by_size": {
+        "0": 0,
+        "1": 32,
+        "2": 262,
+        "3": 1820
+      }
+    },
+    "w13_441_trade5": {
+      "seed_size": 441,
+      "exhaustively_excluded_removal_count_through": 5,
+      "connected_blocker_sets_by_size": {
+        "0": 0,
+        "1": 32,
+        "2": 262,
+        "3": 1820,
+        "4": 13963,
+        "5": 130565
+      }
+    },
+    "w15_642_trade3": {
+      "seed_size": 642,
+      "exhaustively_excluded_removal_count_through": 3,
+      "connected_blocker_sets_by_size": {
+        "0": 0,
+        "1": 20,
+        "2": 296,
+        "3": 2208
+      }
+    },
+    "w15_642_trade5": {
+      "seed_size": 642,
+      "exhaustively_excluded_removal_count_through": 5,
+      "connected_blocker_sets_by_size": {
+        "0": 0,
+        "1": 20,
+        "2": 296,
+        "3": 2208,
+        "4": 18024,
+        "5": 176008
+      }
+    },
+    "w15_642_trade6": {
+      "seed_size": 642,
+      "exhaustively_excluded_removal_count_through": 6,
+      "connected_blocker_sets_by_size": {
+        "0": 0,
+        "1": 20,
+        "2": 296,
+        "3": 2208,
+        "4": 18024,
+        "5": 176008,
+        "6": 1927258
+      }
+    }
+  },
+  "cross_weight_translation_counts_per_direction": 1520,
+  "constant_weight_spaces": {
+    "13": 347373600,
+    "15": 565722720
+  }
+}

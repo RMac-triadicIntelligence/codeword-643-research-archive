@@ -1,0 +1,57 @@
+{
+  "630": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 630,
+    "checked_pairs": 198135,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 56459,
+      "14": 384,
+      "16": 101496,
+      "18": 293,
+      "20": 38932,
+      "22": 34,
+      "24": 537
+    },
+    "canonical_sorted_hex_sha256": "0b380b1d4586933b7f95ee494aa94bbd8de006bb0ddcfb0b47491756c9e5420f"
+  },
+  "633": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 633,
+    "checked_pairs": 200028,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 56516,
+      "14": 487,
+      "16": 102478,
+      "18": 378,
+      "20": 39538,
+      "22": 38,
+      "24": 593
+    },
+    "canonical_sorted_hex_sha256": "e5a8c81026f9573e026923c49051e31520653151e77009225a27a12e21e1b527"
+  },
+  "640": {
+    "length": 32,
+    "weight": 15,
+    "required_distance": 12,
+    "size": 640,
+    "checked_pairs": 204480,
+    "minimum_distance": 12,
+    "distance_histogram": {
+      "12": 56389,
+      "14": 1061,
+      "16": 104411,
+      "18": 887,
+      "20": 40897,
+      "22": 128,
+      "24": 705,
+      "26": 2
+    },
+    "canonical_sorted_hex_sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  }
+}

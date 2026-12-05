@@ -1,0 +1,26 @@
+axis_mask=1 initial_core=400 core_rank=10 pool=73840
+epoch 1 score 436 nodes 14495 region 531
+epoch 2 score 437 nodes 36867 region 719
+progress 20 best 437 elite 12 nodes 333809
+epoch 26 score 438 nodes 476116 region 613
+epoch 29 score 439 nodes 510405 region 470
+progress 40 best 439 elite 3 nodes 677898
+progress 60 best 439 elite 4 nodes 993286
+progress 80 best 439 elite 11 nodes 1349947
+progress 100 best 439 elite 13 nodes 1618050
+progress 120 best 439 elite 13 nodes 1913234
+progress 140 best 439 elite 13 nodes 2276965
+progress 160 best 439 elite 16 nodes 2585730
+progress 180 best 439 elite 20 nodes 2909174
+progress 200 best 439 elite 20 nodes 3287289
+progress 220 best 439 elite 22 nodes 3628945
+progress 240 best 439 elite 24 nodes 3940179
+progress 260 best 439 elite 24 nodes 4273556
+progress 280 best 439 elite 24 nodes 4547091
+progress 300 best 439 elite 24 nodes 4882451
+progress 320 best 439 elite 24 nodes 5164022
+progress 340 best 439 elite 24 nodes 5479895
+progress 360 best 439 elite 24 nodes 5842860
+progress 380 best 439 elite 24 nodes 6123161
+progress 400 best 439 elite 24 nodes 6485374
+complete best 439 nodes 6485374

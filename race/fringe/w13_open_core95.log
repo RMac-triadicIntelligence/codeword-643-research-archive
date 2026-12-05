@@ -1,0 +1,2 @@
+fixed 376 eligible 533 conflicts 15600
+{"fixed": 376, "options": 533, "edges": 15600, "cliques": 2711, "start": 441, "best": 441, "milp_incumbent": 440.99999999999994, "dual_upper": 447.0, "status": "Time limit reached. (HiGHS Status 13: Time limit reached)"}

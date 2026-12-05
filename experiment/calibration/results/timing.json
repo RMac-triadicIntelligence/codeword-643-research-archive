@@ -1,0 +1,11 @@
+{
+  "explanation": "Search varies with host; separate common_setup includes exhaustive input compilation, not greedy seed generation.",
+  "seconds": {
+    "common_setup": 1.2400470749889791,
+    "community": 0.6194478360048379,
+    "fixed": 0.3368521339762083,
+    "pooled": 0.569402896995598,
+    "private": 0.4429509679976036,
+    "scrambled": 0.5888547609974921
+  }
+}

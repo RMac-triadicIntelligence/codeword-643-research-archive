@@ -1,0 +1,2 @@
+limit 8 | pruned per round 158986 116 | retained 38062 | dfs states 833951 | gain NO
+limit 9 | pruned per round 401193 110 | retained 76480 | dfs states 3400627 | gain NO

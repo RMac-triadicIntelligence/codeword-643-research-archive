@@ -1,0 +1,14 @@
+exponent 3 minimum 12 same_as_Allen False
+family race/geometry/families/d3 weights {0: 1, 12: 496, 16: 1054, 20: 496, 32: 1} cosets {0: 1048576, 500: 5952, 510: 9920, 516: 992, 522: 9920, 526: 34720, 527: 32, 528: 49600, 532: 128960, 534: 79360, 538: 228160, 540: 54560, 544: 277760, 546: 5952, 550: 124000, 556: 21824, 572: 16864}
+focused 527
+[{'file': 'core_00.hex', 'orbit_size': 31}, {'file': 'core_01.hex', 'orbit_size': 31}, {'file': 'core_02.hex', 'orbit_size': 155}, {'file': 'core_03.hex', 'orbit_size': 155}, {'file': 'core_04.hex', 'orbit_size': 155}]
+exponent 5 minimum 12 same_as_Allen True
+exponent 7 minimum 12 same_as_Allen False
+family race/geometry/families/d7 weights {0: 1, 12: 496, 16: 1054, 20: 496, 32: 1} cosets {0: 1048576, 500: 5952, 510: 9920, 522: 14880, 526: 35712, 527: 32, 528: 39680, 532: 124000, 534: 89280, 538: 238080, 540: 49600, 544: 267840, 546: 6944, 550: 128960, 556: 20832, 572: 16864}
+focused 527
+[{'file': 'core_00.hex', 'orbit_size': 155}, {'file': 'core_01.hex', 'orbit_size': 155}, {'file': 'core_02.hex', 'orbit_size': 155}, {'file': 'core_03.hex', 'orbit_size': 31}, {'file': 'core_04.hex', 'orbit_size': 31}]
+exponent 11 minimum 12 same_as_Allen False
+family race/geometry/families/d11 weights {0: 1, 12: 496, 16: 1054, 20: 496, 32: 1} cosets {0: 1048576, 500: 5952, 510: 9920, 516: 992, 522: 9920, 526: 34720, 527: 32, 528: 49600, 532: 128960, 534: 79360, 538: 228160, 540: 54560, 544: 277760, 546: 5952, 550: 124000, 556: 21824, 572: 16864}
+focused 527
+[{'file': 'core_00.hex', 'orbit_size': 155}, {'file': 'core_01.hex', 'orbit_size': 155}, {'file': 'core_02.hex', 'orbit_size': 31}, {'file': 'core_03.hex', 'orbit_size': 31}, {'file': 'core_04.hex', 'orbit_size': 155}]
+exponent 15 minimum 10 same_as_Allen False

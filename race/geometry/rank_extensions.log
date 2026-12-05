@@ -1,0 +1,4 @@
+d 3 quotient 4194304 extensions 2 distance profiles Counter({(12, 11): 2})
+profiles of valid words Counter({(12, 16, 20): 2})
+d 5 quotient 4194304 extensions 2 distance profiles Counter({(12, 11): 2})
+profiles of valid words Counter({(12, 16, 20): 2})

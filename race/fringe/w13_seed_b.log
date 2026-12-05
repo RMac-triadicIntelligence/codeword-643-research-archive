@@ -1,0 +1,37 @@
+axis_mask=2147483648 initial_core=389 core_rank=10 pool=73840
+progress 20 best 441 elite 2 nodes 512067
+progress 40 best 441 elite 7 nodes 1071628
+progress 60 best 441 elite 9 nodes 1641040
+progress 80 best 441 elite 13 nodes 2294239
+progress 100 best 441 elite 21 nodes 2771897
+progress 120 best 441 elite 22 nodes 3351349
+progress 140 best 441 elite 22 nodes 3902388
+progress 160 best 441 elite 24 nodes 4487405
+progress 180 best 441 elite 24 nodes 5071849
+progress 200 best 441 elite 24 nodes 5632868
+progress 220 best 441 elite 24 nodes 6196476
+progress 240 best 441 elite 24 nodes 6834519
+progress 260 best 441 elite 24 nodes 7449901
+progress 280 best 441 elite 24 nodes 7993206
+progress 300 best 441 elite 24 nodes 8613941
+progress 320 best 441 elite 24 nodes 9109410
+progress 340 best 441 elite 24 nodes 9604918
+progress 360 best 441 elite 24 nodes 10181337
+progress 380 best 441 elite 24 nodes 10715857
+progress 400 best 441 elite 24 nodes 11411093
+progress 420 best 441 elite 24 nodes 11972685
+progress 440 best 441 elite 24 nodes 12573665
+progress 460 best 441 elite 24 nodes 13052933
+progress 480 best 441 elite 24 nodes 13610184
+progress 500 best 441 elite 24 nodes 14130152
+progress 520 best 441 elite 24 nodes 14838966
+progress 540 best 441 elite 24 nodes 15557700
+progress 560 best 441 elite 24 nodes 16167610
+progress 580 best 441 elite 24 nodes 16605274
+progress 600 best 441 elite 24 nodes 17216061
+progress 620 best 441 elite 24 nodes 17698265
+progress 640 best 441 elite 24 nodes 18247196
+progress 660 best 441 elite 24 nodes 18853230
+progress 680 best 441 elite 24 nodes 19373290
+progress 700 best 441 elite 24 nodes 19962690
+complete best 441 nodes 19962690

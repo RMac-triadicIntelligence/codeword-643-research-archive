@@ -1,0 +1,56 @@
+{
+  "from640.hex": {
+    "size": 640,
+    "pairs": 204480,
+    "min_distance": 12,
+    "sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  },
+  "fullcore635.hex": {
+    "size": 635,
+    "pairs": 201295,
+    "min_distance": 12,
+    "sha256": "e215a12e635f23204c5cad022dc8fd0f62665e15ba2e05f1377e4857fe900666"
+  },
+  "probe.hex": {
+    "size": 634,
+    "pairs": 200661,
+    "min_distance": 12,
+    "sha256": "7c887bb7185dfb2a8e1616ff22e9604dbc8e2daf18fab89967272121df3e9b35"
+  },
+  "trade630.hex": {
+    "size": 634,
+    "pairs": 200661,
+    "min_distance": 12,
+    "sha256": "8ab4f9246a51b7eaa0bd7689ea294e4ad24656b0e820d37d7e4e73c71b096bf3"
+  },
+  "trade633.hex": {
+    "size": 634,
+    "pairs": 200661,
+    "min_distance": 12,
+    "sha256": "e657ccd0a5fcc408bd1a7b76ab4d7035435959f3f53bb3a4f6fb4297ef8146a3"
+  },
+  "trade640.hex": {
+    "size": 640,
+    "pairs": 204480,
+    "min_distance": 12,
+    "sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  },
+  "trade641.hex": {
+    "size": 641,
+    "pairs": 205120,
+    "min_distance": 12,
+    "sha256": "7114a1cc6b6deb481d517c3b713c75ccad35596d5dd1a53bb1f8d42fdb2dbd24"
+  },
+  "trade642.hex": {
+    "size": 642,
+    "pairs": 205761,
+    "min_distance": 12,
+    "sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576"
+  },
+  "wide640.hex": {
+    "size": 640,
+    "pairs": 204480,
+    "min_distance": 12,
+    "sha256": "a3526e70606fdc030a3566a9232b85cc96a598eab5b6f68b535eb956db9278c8"
+  }
+}
